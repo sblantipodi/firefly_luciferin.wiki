@@ -24,6 +24,7 @@ some distros requires the appropriate permissions on that folder.
 **NOTE:** In **Firefly Luciferin** Linux version **GStreamer** is not bundled with the installer. Install instructions [here](https://gstreamer.freedesktop.org/documentation/installing/on-linux.html?gi-language=c).
 
 ## How to configure Luciferin autostart
+### Thanks to @patrick-blom for this Wiki
 
 If you are a Gnome user, you can start `Luciferin` after login / boot with a few clicks. The simplest way to run programs on startup is to use
 the gnome-tweaks tool.
