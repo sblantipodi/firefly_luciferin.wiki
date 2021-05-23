@@ -34,7 +34,7 @@ You can simply install it using apt with the following command:
 ~ » sudo apt install gnome-tweaks 
 ```
 
-- Configure `Luciferin` and ensure to enable `Auto start capture`
+- Configure `Luciferin` and ensure to enable `Turn LED ON`
 
 <img width="400" src="data/img/autostart-capture.png">
 
