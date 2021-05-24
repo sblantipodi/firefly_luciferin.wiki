@@ -10,7 +10,8 @@
 Other effects are just static ones and they don't need any screen or audio capture.
 
 `Luciferin` is made with simplicity in mind, less is more.  
-There is no configuration needed to activate the audio mode, select an audio mode to enjoy it.
+
+**There is no configuration needed to activate the audio mode, select an audio mode to enjoy it.**
 
 #### Native audio loopback
 If your operating system has a working audio loopback device, `Luciferin` will use it as the default audio device for recording. 
