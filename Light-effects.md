@@ -8,3 +8,6 @@
 - Music capture: This is a bias light mode with the addition of the music capture to regulate the LED brightness based on the music peaks.
 
 Other effects are just static ones and they don't need any screen or audio capture.
+
+If your operating system has a working audio loopback device, `Luciferin` will use it as the default audio device for recording. (Native loopback)
+If no loopback device is found, `Luciferin` will create a software audio loopback on the default audio output.
