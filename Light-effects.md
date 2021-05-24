@@ -9,5 +9,11 @@
 
 Other effects are just static ones and they don't need any screen or audio capture.
 
-If your operating system has a working audio loopback device, `Luciferin` will use it as the default audio device for recording. (Native loopback)
+`Luciferin` is made with simplicity in mind, less is more.  
+There is no configuration needed to activate the audio mode, select an audio mode to enjoy it.
+
+#### Native audio loopback
+If your operating system has a working audio loopback device, `Luciferin` will use it as the default audio device for recording. 
+
+#### Software audio loopback
 If no loopback device is found, `Luciferin` will create a software audio loopback on the default audio output.
