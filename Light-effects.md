@@ -5,7 +5,7 @@
 `Bias light` capture the screen to read colors and change LED backlights accordingly.  
 `Music mode` has two possible effect:
 - VU Meter: A volume unit (VU) meter is a device displaying a representation of the signal level in audio equipment. Luciferin shows **peaks** and **RMS** information using green color for RMS and red and yellow for the peaks.
-- Music capture: This is a bias light mode with the addition of the music capture to regulate the LED brightness based on the music peaks.
+- Screen capture: This is a bias light mode with the addition of the music capture to regulate the LED brightness based on the music peaks.
 
 Other effects are just static ones and they don't need any screen or audio capture.
 
