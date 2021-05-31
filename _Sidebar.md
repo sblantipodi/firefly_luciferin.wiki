@@ -8,7 +8,7 @@
 [Aspect ratio](https://github.com/sblantipodi/firefly_luciferin/wiki/Aspect-ratio)  
 [Color correction](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-correction-(White-Balance-and-Gamma-Correction))  
 [Light effects](https://github.com/sblantipodi/firefly_luciferin/wiki/Light-effects)  
-[Eye care and night mode](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode)
+[Eye care and night mode](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode)  
 [Supported GPIO and Baud Rate](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)  
 [Linux support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support)  
 [Compatible hardware](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware)  
