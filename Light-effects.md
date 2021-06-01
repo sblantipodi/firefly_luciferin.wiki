@@ -20,4 +20,5 @@ If your operating system has a working audio loopback device, `Luciferin` will u
 #### Software audio loopback
 If no loopback device is found, `Luciferin` will create a software audio loopback on the default audio output.
 
-https://youtu.be/ax9pNscWrT0
+[![IMAGE ALT TEXT HERE](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/yt_music_mode.JPG?raw=true)](https://www.youtube.com/watch?v=ax9pNscWrT0)
+
