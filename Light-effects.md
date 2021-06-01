@@ -19,3 +19,5 @@ If your operating system has a working audio loopback device, `Luciferin` will u
 
 #### Software audio loopback
 If no loopback device is found, `Luciferin` will create a software audio loopback on the default audio output.
+
+https://youtu.be/ax9pNscWrT0
