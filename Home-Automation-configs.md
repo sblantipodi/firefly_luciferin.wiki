@@ -27,11 +27,6 @@ cards:
     type: horizontal-stack
   - cards:
       - entities:
-          - entity: input_number.pc_animation_speed
-        type: entities
-    type: horizontal-stack
-  - cards:
-      - entities:
           - input_select.gamma_select
         type: entities
       - entities:
