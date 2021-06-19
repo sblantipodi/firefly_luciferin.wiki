@@ -19,5 +19,7 @@ Firmware update process runs in background and it supports rollback for error ma
 
 ## Light firmware
 Light firmware must be upgraded manually.
+You can use the [web installer](https://sblantipodi.github.io/glow_worm_luciferin),  
+or if you prefer, you can download the firmware [here](https://github.com/sblantipodi/glow_worm_luciferin/releases) and flash it with your favourite tool.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ligth_firmware_firmware_download.jpg?raw=true">
