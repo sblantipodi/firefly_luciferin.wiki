@@ -1,0 +1,5 @@
+`Firefly Luciferin` PC software has an installer for Windows (.exe) and Linux (.deb or .rpm).  
+`Firefly Luciferin` installers can be downloaded [here](https://github.com/sblantipodi/firefly_luciferin/releases).
+
+`Glow Worm Luciferin` firmware has an easy to use [web installer](https://sblantipodi.github.io/glow_worm_luciferin),  
+if you prefer, you can download the firmware [here](https://github.com/sblantipodi/glow_worm_luciferin/releases).
