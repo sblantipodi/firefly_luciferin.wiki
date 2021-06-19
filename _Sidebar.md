@@ -1,8 +1,7 @@
 ### Basics
 [Quick Start](https://github.com/sblantipodi/firefly_luciferin/wiki/Quick-start)  
 [Settings](https://github.com/sblantipodi/firefly_luciferin/wiki/Settings)  
-[Firefly Luciferin binaries](https://github.com/sblantipodi/firefly_luciferin/releases)   
-[Glow Worm Luciferin binaries](https://github.com/sblantipodi/glow_worm_luciferin/releases)   
+[Installers and binaries](https://github.com/sblantipodi/firefly_luciferin/wiki/Installers-and-binaries)   
 [Update management](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-update-management)  
 [How to set up multiple monitors](https://github.com/sblantipodi/firefly_luciferin/wiki/Multi-monitor-support)  
 [Aspect ratio](https://github.com/sblantipodi/firefly_luciferin/wiki/Aspect-ratio)  
