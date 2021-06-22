@@ -2,14 +2,12 @@
 `Luciferin` supports multi monitor configurations (via USB or Wireless through MQTT).
 You can choose to use **one microcontroller for all the monitors** or **one microcontroller per monitor**.
 
-## Pros of one microcontroller per monitor
-
+## Pros of one microcontroller per monitor (1 LED strip per monitor driven by a dedicated microcontroller)
 - No need for daisy chaining multiple monitors, no flying connection between monitors.
 - No bandwidth restrictions on the microcontroller, higher framerates are possible.
 - Per monitor control, if you have a triple monitor setup, but you want to game on a single monitor, you can do it.
 
-## Pros on one microcontroller for all the monitors
-
+## Pros on one microcontroller for all the monitors (1 single LED strip for all the montitors driven by 1 microcontroller)
 - Light effects like rainbow or similar can be synced along the entire LED strip.
 - Easier wiring and easier to troubleshoot.
 
