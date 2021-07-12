@@ -1,6 +1,6 @@
 `Luciferin` supports various effects.
 
-<img align="center" width="850" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/effects.jpg?raw=true">
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/effects.jpg?raw=true">
 
 `Bias light` capture the screen to read colors and change LED backlights accordingly.  
 `Music mode` has two possible effect:
