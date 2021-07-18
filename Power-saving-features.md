@@ -6,11 +6,11 @@
 
 ## Add a relay to cut power to the LED strip
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/power_saving/data/img/relay.jpg?raw=true">
-
 There is one tiny controller for each LED on the LED strip, this means that the LED strip continue to consume power even when all the LEDs are powered off. A WS2812B LED strip with 300 LEDs consume up to 6W when all the LEDs are powered off.
 
 Including a power relay can prevent this energy being wasted.  
+
+<img align="center" width="250" src="https://github.com/sblantipodi/firefly_luciferin/blob/power_saving/data/img/relay.jpg?raw=true">
 
 You have two options:
 1) Add a relay in the DC path after the LED's power supply.
