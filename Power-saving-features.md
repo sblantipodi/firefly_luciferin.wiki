@@ -19,3 +19,5 @@ You can still power the ESP via a USB cable using a separate power supply like a
 
 - Relay is controlled via GPIO12 on ESP8266
 - Relay is controlled via GPIO23 on ESP32
+
+** PLEASE DOUBLE CHECK YOUR RELAY RATING BEFORE USING IT, __DC RATING IS USUALLY DIFFERENT FROM THE AC RATING__ ** 
