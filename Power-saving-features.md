@@ -1,0 +1,21 @@
+## Turn off LEDs for long inactivity period
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/effects.jpg?raw=true">
+
+`Luciferin` is able to detect inactivity on the LEDs strip, you can choose to turn off LEDs if there is no activity for the configured number of minutes.
+
+## Add a relay to cut power to the LED strip
+
+There is one tiny controller for each LED on the LED strip, this means that the LED strip continue to consume power even when all the LEDs are powered off. A WS2812B LED strip with 300 LEDs consume up to 6W when all the LEDs are powered off.
+
+Including a power relay can prevent this energy being wasted.  
+
+You have two options:
+1) Add a relay in the DC path after the LED's power supply.
+2) Add a relay in the AC path before the LED's power supply.
+You can still power the ESP via a USB cable using a separate power supply like a phone charger.
+
+`Luciferin` sends an HIGH signal to GPIO some milliseconds before the LEDs are turned on and a LOW signal some seconds after the LEDs are powered off.
+
+GPIO12 used on ESP8266
+GPIO23 used on ESP32
