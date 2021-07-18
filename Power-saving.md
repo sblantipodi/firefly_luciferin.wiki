@@ -2,7 +2,7 @@
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/effects.jpg?raw=true">
 
-Turn off LEDs if there is no activity for the configured number of minutes.
+`Luciferin` is able to detect inactivity on the LEDs strip, you can choose to turn off LEDs if there is no activity for the configured number of minutes.
 
 ## Add a relay to cut power to the LED strip
 
