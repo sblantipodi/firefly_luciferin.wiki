@@ -1,7 +1,7 @@
-#### Turn off LEDs for long inactivity period
+## Turn off LEDs for long inactivity period
 
 
-#### Add a relay to cut power to the LED strip
+## Add a relay to cut power to the LED strip
 
 Digital LEDs are basically analog LEDs but each LED has a tiny controller inside of them.  
 That means that even when you turn them off each LED will continue using a little bit of power (6W on WS2812B per 300 LEDs).  
