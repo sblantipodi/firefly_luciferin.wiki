@@ -17,5 +17,5 @@ You can still power the ESP via a USB cable using a separate power supply like a
 
 `Luciferin` sends an HIGH signal to GPIO some milliseconds before the LEDs are turned on and a LOW signal some seconds after the LEDs are powered off.
 
-GPIO12 used on ESP8266
-GPIO23 used on ESP32
+- Relay is controlled via GPIO12 on ESP8266
+- Relay is controlled via GPIO23 on ESP32
