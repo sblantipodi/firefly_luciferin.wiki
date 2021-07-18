@@ -1,10 +1,12 @@
 ## Turn off LEDs for long inactivity period
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/effects.jpg?raw=true">
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/power_saving/data/img/power_saving.jpg?raw=true">
 
 `Luciferin` is able to detect inactivity on the LEDs strip, you can choose to turn off LEDs if there is no activity for the configured number of minutes.
 
 ## Add a relay to cut power to the LED strip
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/power_saving/data/img/relay.jpg?raw=true">
 
 There is one tiny controller for each LED on the LED strip, this means that the LED strip continue to consume power even when all the LEDs are powered off. A WS2812B LED strip with 300 LEDs consume up to 6W when all the LEDs are powered off.
 
