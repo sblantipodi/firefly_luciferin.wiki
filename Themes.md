@@ -1,4 +1,7 @@
-`Firefly Luciferin` supports themes.
+`Firefly Luciferin` supports themes.  
+
+You can change it in the mode tab:
+![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/power_saving/data/img/theme_selector.png?raw=true)
 
 Default theme
 ![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/power_saving/data/img/default_theme.png?raw=true)
