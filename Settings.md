@@ -10,12 +10,12 @@ Small gamma correction values results in brighter LEDs but less accurate colors.
 
 ## Dynamically generated test image
 GUI offers a dynamically generated test image to test the LEDs behind your monitor.  
-
-![](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage_luciferini.jpg?raw=true)
+<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage_luciferini.jpg?raw=true">  
 
 ## Choose "static" colors without external programs
 
-![](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/misc_tab.jpg?raw=true)
-  
-![](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/misc_tab_color.jpg?raw=true)
+<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/misc_tab.jpg?raw=true">  
+
+<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/misc_tab_color.jpg?raw=true">  
+
 
