@@ -18,6 +18,8 @@ A mini wifi board with 4MB flash based on ESP-8266EX.
 
 A wifi&bluetooth board based ESP-32 [Buy it](https://www.aliexpress.com/store/product/WEMOS-LOLIN32-V1-0-0-wifi-bluetooth-board-based-ESP-32-4MB-FLASH/1331105_32808551116.html) 
 
+ESP32-S2 and ESP32-C3 support coming soon.
+  
 Thanks to [Arduino Boostrapper](https://github.com/sblantipodi/arduino_bootstrapper) it can run on a lot of devices but if you want to run of a different board than ESP8266/ESP32, you need to manually compile the firmware.
 
 ## LED Strip WS2812B 5V
@@ -35,7 +37,6 @@ A bigger power supply generally works better and runs less hot than a smaller on
 If you don't want to build your own board, you can use a pre-build board like the [QuinLED-Dig-Uno](https://quinled.info/2018/09/15/quinled-dig-uno).  
 NOTE: QuinLED-Dig-Uno must be used with Glow Worm FULL Firmware because it can't be connected to your PC via USB.
 Those boards uses GPIO2, please double check that you have configured it correctly. [How to here.](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)  
-ESP32-S2 and ESP32-C3 support coming soon.
   
 <img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">
 
