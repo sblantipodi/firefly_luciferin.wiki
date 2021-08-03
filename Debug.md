@@ -1,5 +1,5 @@
-To enable debug mode, please edit the  
-`~\Documents\FireflyLuciferin\FireflyLuciferin.yaml`  
+To enable **debug mode**, please edit the  
+`~\Documents\FireflyLuciferin\FireflyLuciferin.yaml` file  
 go to the bottom of the file and change the extended log option from this:  
 `extendedLog: false`  
 to this:  
