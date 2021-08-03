@@ -1,1 +1,8 @@
-If you have trouble connecting to MQTT/WiFi you can read debug output on serial port with a baud rate of 500000
+To enable debug mode, please edit the 
+`~\Documents\FireflyLuciferin\FireflyLuciferin.yaml`
+go to the bottom of the file and change the extended log option from this:
+`extendedLog: false`
+to this:
+`extendedLog: true`
+
+you'll find extended logs in the `~\Documents\FireflyLuciferin\logs` folder.
