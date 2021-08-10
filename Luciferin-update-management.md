@@ -4,10 +4,14 @@ You can find `Devices` tab under the `Settings` menu, in that screen you can che
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/device_tab.jpg?raw=true">  
 
-As soon as you start Firefly Luciferin it checks for updates for both PC software and connected devices.
+As soon as you start Firefly Luciferin it checks for updates for both PC software and connected devices showing a changelog with the new features.
+  
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/update_changelog.jpg?raw=true">
+
+Download and update takes place automatically.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/downloading.jpg?raw=true">
-  
+
 ## Full firmware
 If you have multiple GlowWorm Luciferin devices connected to Firefly Luciferin PC software, all devices are updated in one shot.  
 

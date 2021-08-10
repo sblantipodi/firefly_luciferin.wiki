@@ -30,16 +30,14 @@
 Note: If you want to use the FULL firmware without using a USB cable you need to connect the 5V microcontroller's PIN to the power supply.
 If you have a low quality microcontroller, capacitor, resistance and logic level converter helps "stabilizing the circuit".
 WS2812B led strip is cheap and easy to use and it looks awesome, 5V is easy to manage with a microcontroller, buy a compatible power supply and you are set.  
-  
-If you don't want to build your own board, you can use a pre-build board like the [QuinLED-Dig-Uno](https://quinled.info/2018/09/15/quinled-dig-uno).  
-NOTE: QuinLED-Dig-Uno must be used with Glow Worm FULL Firmware because it can't be connected to your PC via USB.
+
+If you don't want to design your own PCB you may look at the [compatible hardware section](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware).
 
 ## Install LED strip behind you monitor
 - This is an easy step, a little bit of double sided tape, easy to remove, easy to fix.  
 **NOTE:** If you want to use the automatically generated configuration, **your first LED should be positioned in the bottom half of your monitor**. LED strip can be placed clockwise or anticlockwise.
 
 <img width="500" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/moitorled.png">
-
 
 ## Install Firefly Luciferin Java fast screen capture software on your PC  
 

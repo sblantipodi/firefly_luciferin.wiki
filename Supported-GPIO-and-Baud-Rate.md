@@ -1,9 +1,16 @@
-**Luciferin** supports three different GPIO:
-- **GPIO2**
-- **GPIO5** (recommended for ESP8266, differently from GPIO2, GPIO5 is not shared with built in LED)
-- **GPIO16** 
+**Luciferin** supports three different GPIO per microcontroller:
 
-GPIO can be changed on the fly on both `Full and Light firmware` from the `Firefly Luciferin` settings.
+####ESP8266
+- **GPIO2** (Hardware accelerated GPIO using UART, prefer this GPIO if you want to be able to use both Wireless Stream and the USB Cable)
+- **GPIO3** (Hardware accelerated GPIO using DMA, this is the fastest option for Wireless stream, when using GPIO3 USB will not work)
+- **GPIO5** (Standard GPIO without hardware acceleration, prefer the first two ones)
+
+####ESP32
+- **GPIO2**  (Hardware accelerated GPIO using DMA)
+- **GPIO5**  (Hardware accelerated GPIO using DMA)
+- **GPIO16** (Hardware accelerated GPIO using DMA) 
+
+####GPIO can be changed on the fly on both `Full and Light firmware` from the `Firefly Luciferin` settings.
 
 ## How to change the GPIO in use?
 
@@ -12,8 +19,8 @@ From the "Devices" tab, double click on the GPIO you want to change, **press ent
 <img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio1.jpg?raw=true">  
   
 ---
-`Firefly Luciferin` will reboot your microcontroller.  
 It will take a while for the user interface to register the change.  
+Once the GPIO is changed you can restart the capture.
   
 <img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio2.jpg?raw=true">  
 

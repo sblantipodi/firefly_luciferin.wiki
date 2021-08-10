@@ -1,6 +1,6 @@
 ## Turn off LEDs for long inactivity period
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/power_saving/data/img/power_saving.jpg?raw=true">
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/power_saving.jpg?raw=true">
 
 `Luciferin` is able to detect inactivity on the LEDs strip, you can choose to turn off LEDs if there is no activity for the configured number of minutes.
 
@@ -10,7 +10,7 @@ There is one tiny controller for each LED on the LED strip, this means that the 
 
 Including a power relay can prevent this energy being wasted.  
 
-<img align="center" width="250" src="https://github.com/sblantipodi/firefly_luciferin/blob/power_saving/data/img/relay.jpg?raw=true">
+<img align="center" width="250" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/relay.jpg?raw=true">
 
 You have two options:
 1) Add a relay in the DC path after the LED's power supply.
@@ -22,4 +22,5 @@ You can still power the ESP via a USB cable using a separate power supply like a
 - Relay is controlled via GPIO12 on ESP8266
 - Relay is controlled via GPIO23 on ESP32
 
-**PLEASE DOUBLE CHECK YOUR RELAY RATING BEFORE USING IT, __DC RATING IS USUALLY DIFFERENT FROM THE AC RATING__. USING A RELAY WHEN THE ESP IS CONNECTED TO USB IS NOT RECOMMENDED.** 
+**PLEASE DOUBLE CHECK YOUR RELAY RATING BEFORE USING IT, __DC RATING IS USUALLY DIFFERENT FROM THE AC RATING__.  
+USING A RELAY WHEN THE ESP IS CONNECTED TO USB IS NOT RECOMMENDED.** 

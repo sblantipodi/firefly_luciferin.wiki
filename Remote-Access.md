@@ -46,6 +46,7 @@ Please connect to the AP with your mobile, if you search for WiFi networks you w
 6) **MQTT Server Port:** The port of your MQTT server. 
 7) **MQTT Username:** The username you use to login to your MQTT server.
 8) **MQTT Password:** Your MQTT password.
-9) **GPIO PIN FOR THE LED STRIP:** The GPIO PIN you want to use to drive your LED strip (2 or 5 or 16).
+9) **GPIO PIN FOR THE LED STRIP:** The GPIO PIN you want to use to drive your LED strip (2, 3, 5 or 16).  
+Please read here to understand what is the [best GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) for your use case. 
 
 **Please double check your input before clicking the 'Store config' button. If you enter wrong data you need to erase the ESP memory and reflash the firmware.**

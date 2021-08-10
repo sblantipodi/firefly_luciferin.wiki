@@ -1,0 +1,44 @@
+## Official Printed Circuit Board for Luciferin
+
+<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg?raw=true">
+
+If you don't want to design your own PCB and you have a soldering iron, you might find Luciferin's official PCB interesting.
+
+All you need to do to create your Luciferin PCB is:
+1) Download the GERBER file for [ESP8266](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/Gerber_Luciferin_ESP8266_PCB.zip) or [ESP32](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP32/Gerber_Luciferin_ESP32_PCB.zip).
+2) "Print the GERBER file" using your favourite PCB Fabrication Manufacturer. If you want to use JLCPCB [here a link](https://support.jlcpcb.com/article/21-how-do-i-place-an-order) on how to place the order.
+3) Order all the components from Amazon, Aliexpress, Mouser or Digikey.
+- BOM (bill of material):
+  - D1 Mini board (ESP8266) or Lolin D32 board (ESP32)
+  - 74AHCT125N (logic level converter from 3.3V to 5V) **NOTE: align the notch correctly before soldering**.
+  - 1500uf 16V capacitor
+  - 100nf capacitor
+  - 3x 330 Ohm resistance
+  - WS2812B 5V LED strip
+  - Fuse holder (search for Keystone Electronics 3557-2)
+  - Full size "ATO" fuses. (WS2812B consume up to 0.060A each LED. This means that if you have 100 LEDs your strip needs 6A, you want a fuse value that isn’t too high because it gives less protection but too low values might pop the fuse while nothing is wrong. For example with a load of 6A a 7.5A fuse will be ok).
+  - Header pins (2.54mm)
+  - Jumpers (2.54mm)
+  - 5x 2pin terminal block (5.08mm)
+5) Solder all the components on the PCB. You can't go wrong if you follow the silkscreen on the PCB. 
+6) Enjoy.  
+
+### Parts
+<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts.jpg?raw=true">
+
+### All parts assembled
+<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_assembled.jpg?raw=true">
+
+### How to connect the strip
+- Once all parts are assembled you can connect your power supply to the first terminal block. (+ IN -)
+- LED strip must be connected on both sides. You can use the second and third terminal block for the purpose. (+ OUT -)
+- The digital pin of the LED strip must be connected to the fourth or the fifth terminal block in the relative position.   
+Check it [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) how to choose the right GPIO.
+If you connect the digital pin of the strip to the fourth terminal block in the "ALL" position, you can switch between a GPIO to another simply by moving the jumper to the relative GPIO. 
+- If you want to use a relay, link [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip). Relay is optional.
+- **DO NOT ADD A JUMPER on the USB pins if you want to use USB cable. Put the jumper in case you are not using a USB cable.**
+
+If you have some doubts or questions, feel free to join the community on  
+[![Discord](https://img.shields.io/discord/747247942074892328.svg?label=LUCIFERIN&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/aXf9jeN)  
+It is better ask twice than go wrong and if you like the project.
+

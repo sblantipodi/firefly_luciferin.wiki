@@ -26,7 +26,7 @@ You can choose to use **one microcontroller for all the monitors** or **one micr
 <img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/multi_display/multimonitor_7.jpg?raw=true">  
 
 - If you are using one microcontroller per monitor, you need to configure an output device for each monitor. 
-Please use "COM ports" if you are using a USB cable, use "Device Name" if you are using MQTT Stream.
+Please use "COM ports" if you are using a USB cable, use "Device Name" if you are using Wireless Stream.
 <img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/multi_display/multimonitor_6.jpg?raw=true">  
   
 If you are using a single microcontroller `Firefly Luciferin` will generate a **Gold instance**, gold instance is the master instance that rule them all.
