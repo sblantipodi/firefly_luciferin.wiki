@@ -39,9 +39,11 @@ If you connect the digital pin of the strip to the fourth terminal block in the 
 - **DO NOT ADD A JUMPER on the USB pins if you want to use USB cable. Put the jumper in case you are not using a USB cable.**
 
 ### Max load
-Luciferin PCB has been tested up to 10A when using 1oz and up to 15A when using 2oz. (You can choose 1oz or 2oz when "printing the PCB")  
+Luciferin PCB has been tested up to 10A when using 1oz and up to 15A when using 2oz.  
+(You can choose 1oz or 2oz when "printing the PCB")  
 The tests were done using quality components with an appropriate rating.  
-Thermal testing with a thermal camera in free air showed that with max load, PCB has a temperature raise over ambient of 15°C.  
+Thermal testing with a thermal camera in free air showed that with max load,  
+PCB has a temperature raise over ambient of 15°C.  
 
 <img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
   
