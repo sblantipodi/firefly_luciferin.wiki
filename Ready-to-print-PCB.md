@@ -38,13 +38,15 @@ If you connect the digital pin of the strip to the fourth terminal block in the 
 - If you want to use a relay, link [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip). Relay is optional.
 - **DO NOT ADD A JUMPER on the USB pins if you want to use USB cable. Put the jumper in case you are not using a USB cable.**
 
-## Max load
+### Max load
 Luciferin PCB has been tested up to 10A when using 1oz and up to 15A when using 2oz. (You can choose 1oz or 2oz when "printing the PCB")  
 The tests were done using quality components with an appropriate rating.  
 Thermal testing with a thermal camera in free air showed that with max load, PCB has a temperature raise over ambient of 15°C.  
 
 <img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
-
+  
+---  
+  
 If you have some doubts or questions, feel free to join the community on  
 [![Discord](https://img.shields.io/discord/747247942074892328.svg?label=LUCIFERIN&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/aXf9jeN)  
 It is better ask twice than go wrong and if you like the project.
