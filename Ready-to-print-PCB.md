@@ -49,5 +49,5 @@ Thermal testing with a thermal camera in free air showed that with max load, PCB
   
 If you have some doubts or questions, feel free to join the community on  
 [![Discord](https://img.shields.io/discord/747247942074892328.svg?label=LUCIFERIN&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/aXf9jeN)  
-It is better ask twice than go wrong and if you like the project.
+It is better ask twice than go wrong, if you like the project please cast a star here on GitHub.
 
