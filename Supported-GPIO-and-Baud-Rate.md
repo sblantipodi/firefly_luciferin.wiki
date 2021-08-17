@@ -2,7 +2,7 @@
 
 #### ESP8266
 - **GPIO2** (Hardware accelerated GPIO using UART, prefer this GPIO if you want to be able to use both Wireless Stream and the USB Cable)
-- **GPIO3** (Hardware accelerated GPIO using DMA, this is the fastest and recommended option for wireless stream, when using GPIO3 USB will not work)
+- **GPIO3** (Hardware accelerated GPIO using DMA, this is the fastest and recommended option for wireless stream,  when using GPIO3 USB will not work)
 - **GPIO5** (Standard GPIO without hardware acceleration, prefer the first two ones)
 
 #### ESP32
