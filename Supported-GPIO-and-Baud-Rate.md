@@ -10,7 +10,8 @@
 - **GPIO5**  (Hardware accelerated GPIO using DMA)
 - **GPIO16** (Hardware accelerated GPIO using DMA) 
 
-#### GPIO can be changed on the fly on both `Full and Light firmware` from the `Firefly Luciferin` settings.
+#### GPIO can be changed on the fly on both `Full and Light firmware` from the `Firefly Luciferin` settings.  
+Are you interested in the achievable framerate? Click [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Very-fast-capture).
 
 ## How to change the GPIO in use?
 

@@ -13,15 +13,62 @@ you can see the output as shown in the image below. In that output you can see h
 and how fast your microcontroller is able to process (consume) this data.  
 
 <p align="center">
-  <img width="700" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/framerate_counter_javafx_menu.png">
+  <img width="600" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/dhcp/data/img/info_screen.png">
 </p>
 
-Increase `dataRate` accordingly to your microcontroller's serial speed, 115200 is generally more than enough for 30FPS and 100 LEDs. Producers framerate should not exceed the consuming one, all data that is not consumed in time, is lost.
+Increase `baud rate` accordingly to your microcontroller's serial speed, 500K is generally more than enough for 30FPS. Producers framerate should not exceed the consuming one, all data that is not consumed in time, is lost.
+
+Producer framerate should not exceed the consuming one, all data that is not consumed in time, is lost and may cause stuttering.   
+A good WiFi signal strength is required for wireless stream.  
 
 If you are using the Full Firmware, Wireless stream using UDP stream can be faster than USB cable and it is generally recommended when using the full firmware.
 Please check what is the [best GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) for your use case for increased performance.
 
-`Luciferin` can drive more than 500LEDs at 60+ FPS.
+### ESP8266 performance.
+
+| 100 LEDs           | FPS     |   
+| :---               | :----:  |   
+| **WiFi UDP GPIO2** | 240 FPS |   
+| **WiFi UDP GPIO3** | 250 FPS |   
+| **WiFi UDP GPIO5** | 220 FPS |    
+| **USB GPIO2**      | 85 FPS  |    
+
+| 300 LEDs           | FPS     |   
+| :---               | :----:  |   
+| **WiFi UDP GPIO2** | 70 FPS  |   
+| **WiFi UDP GPIO3** | 100 FPS |   
+| **WiFi UDP GPIO5** | 60 FPS  |    
+| **USB GPIO2**      | 30 FPS  |    
+
+| 500 LEDs           | FPS     |   
+| :---               | :----:  |   
+| **WiFi UDP GPIO2** | 45 FPS  |   
+| **WiFi UDP GPIO3** | 60 FPS  |   
+| **WiFi UDP GPIO5** | 40 FPS  |   
+| **USB GPIO2**      | 20 FPS  |    
+
+### ESP32 performance.  
+GPIO in use does not affect performance on ESP32. 
+
+| 100 LEDs           | FPS     |   
+| :---               | :----:  |   
+| **WiFi UDP**       | 260 FPS |   
+| **USB**            | 120 FPS |    
+
+| 300 LEDs           | FPS     |   
+| :---               | :----:  |   
+| **WiFi UDP**       | 90 FPS  | 
+| **USB**            | 50 FPS  |    
+    
+| 500 LEDs           | FPS     |   
+| :---               | :----:  |   
+| **WiFi UDP**       | 60 FPS  |  
+| **USB**            | 30 FPS  |    
+
+As you can see from the benchmarks **ESP32 is not much faster than ESP8266 when using a single strip and sometimes it's slower than ESP8266**. 
+
+ESP32 uses a full OS that requires it's own time to switch tasks, pass data and do other things, while on ESP8266 you are only waiting for the packet to be received and passed on to LwIP (while yielding).  
+1 task running on single core will always be faster than multiple tasks in OS environment. 
 
 ## GPU Hardware Acceleration using Java Native Access 
 Screen capturing is pretty slow and very CPU intensive in Windows systems (Linux is much more efficient in this regard),
