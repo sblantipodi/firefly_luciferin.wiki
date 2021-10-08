@@ -53,7 +53,7 @@ Luciferin PCB is upgradable via `Luciferin modules`.
 
 <img align="center" width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_modules/tiny_pico/img/luciferin_tiny_pico.png?raw=true">
 
-Your setup will never be old or unsupported. If you have built your Luciferin PCB with ESP8266 and want to upgrade it to ESP32, you can do it with the `Luciferin Module` for `TinyPICO`.  
+Your setup will never be old or unsupported. If you have built your Luciferin PCB with ESP8266 and want to upgrade it to ESP32, you can do it with the `Luciferin Module` for [TinyPICO](https://www.tinypico.com).  
 - [Luciferin module for TinyPICO Gerber file here](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_modules/tiny_pico/Gerber_PCB_Luciferin_TinyPico.zip)  
 
 Other modules will arrive soon.
