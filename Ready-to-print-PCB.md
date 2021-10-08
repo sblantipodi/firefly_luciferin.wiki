@@ -9,7 +9,7 @@ All you need to do to create your Luciferin PCB is:
 2) "Print the GERBER file" using your favourite PCB Fabrication Manufacturer. If you want to use JLCPCB [here a link](https://support.jlcpcb.com/article/21-how-do-i-place-an-order) on how to place the order.
 3) Order all the components from Amazon, Aliexpress, Mouser or Digikey.
 - BOM (bill of material):
-  - D1 Mini board (ESP8266) or Lolin D32 board (ESP32)
+  - D1 Mini board (ESP8266) or Lolin D32 board (ESP32) or TinyPICO (ESP32) with [Luciferin module](#upgradeble-pcb-using-luciferin-modules) for TinyPICO.
   - 74AHCT125N (logic level converter from 3.3V to 5V) **NOTE: align the notch correctly before soldering**.
   - 1500uf 16V capacitor
   - 100nf capacitor
@@ -45,10 +45,21 @@ The tests were done using quality components with an appropriate rating.
 Thermal testing with a thermal camera in free air showed that with max load,  
 PCB has a temperature raise over ambient of 15°C.  
 
-<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
+<img align="center" width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
   
+  
+### Upgradeble PCB using Luciferin modules
+Luciferin PCB is upgradable via `Luciferin modules`.  
+
+<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_modules/tiny_pico/img/luciferin_tiny_pico.png?raw=true">
+
+Your setup will never be old or unsupported. If you have built your Luciferin PCB with ESP8266 and want to upgrade it to ESP32, you can do it with the `Luciferin Module` for `TinyPICO`.  
+- [Luciferin module for TinyPICO Gerber file here](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)  
+
+Other modules will arrive soon.
+
 ---  
-  
+
 If you have some doubts or questions, feel free to join the community on  
 [![Discord](https://img.shields.io/discord/747247942074892328.svg?label=LUCIFERIN&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/aXf9jeN)  
 It is better ask twice than go wrong, if you like the project please cast a star here on GitHub.
