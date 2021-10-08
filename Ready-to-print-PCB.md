@@ -5,7 +5,7 @@
 If you don't want to design your own PCB and you have a soldering iron, you might find Luciferin's official PCB interesting.
 
 All you need to do to create your Luciferin PCB is:
-1) Download the GERBER file for [ESP8266](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/Gerber_Luciferin_ESP8266_PCB.zip) or [ESP32](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP32/Gerber_Luciferin_ESP32_PCB.zip).
+1) Download the GERBER file for [ESP8266](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/PCB_ESP8266/Gerber_Luciferin_ESP8266_PCB.zip) or [ESP32](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/PCB_ESP32/Gerber_Luciferin_ESP32_PCB.zip).
 2) "Print the GERBER file" using your favourite PCB Fabrication Manufacturer. If you want to use JLCPCB [here a link](https://support.jlcpcb.com/article/21-how-do-i-place-an-order) on how to place the order.
 3) Order all the components from Amazon, Aliexpress, Mouser or Digikey.
 - BOM (bill of material):
@@ -54,7 +54,7 @@ Luciferin PCB is upgradable via `Luciferin modules`.
 <img align="center" width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_modules/tiny_pico/img/luciferin_tiny_pico.png?raw=true">
 
 Your setup will never be old or unsupported. If you have built your Luciferin PCB with ESP8266 and want to upgrade it to ESP32, you can do it with the `Luciferin Module` for `TinyPICO`.  
-- [Luciferin module for TinyPICO Gerber file here](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)  
+- [Luciferin module for TinyPICO Gerber file here](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_modules/tiny_pico/Gerber_PCB_Luciferin_TinyPico.zip)  
 
 Other modules will arrive soon.
 
