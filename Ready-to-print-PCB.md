@@ -48,7 +48,7 @@ PCB has a temperature raise over ambient of 15°C.
 <img align="center" width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
   
   
-### Upgradeble PCB using Luciferin modules
+## Upgradeble PCB using Luciferin modules
 Luciferin PCB is upgradable via `Luciferin modules`.  
 
 <img align="center" width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_modules/tiny_pico/img/luciferin_tiny_pico.png?raw=true">
