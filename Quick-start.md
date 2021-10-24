@@ -8,7 +8,7 @@
 ## What you need  
 
 1) A `Windows PC or Linux` for the screen capture (macOS will be supported soon), captured images are sent to the LED strip that should be positioned behind the monitor.
-2) A cheap microcontroler, `ESP8266` is the recommended one.
+2) A cheap microcontroler, `ESP8266` or 'ESP32' are the recommended ones.
 3) A `WS2812B 5V LED strip`
 4) A `power supply` for the LED strip
 5) **[OPTIONAL]** An `MQTT Server` or an Home Automation system ex: `Home Assistant`, `OpenHAB`, ecc. 
@@ -21,7 +21,7 @@
 - Please install the CH340 driver, download [here](https://www.wemos.cc/en/latest/ch340_driver.html).
 - Please install the firmware using the [web browser based installer](https://sblantipodi.github.io/glow_worm_luciferin) or if you prefer, you can 
   download the firmware from [here](https://github.com/sblantipodi/glow_worm_luciferin/releases) and then use your favourite flash tool.  
-**FULL firmware version adds support for remote control, if you flash FULL version you MUST configure** [WiFi and MQTT](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access). With FULL firmware USB connection is optional.  
+**FULL firmware version adds support for remote control, if you flash FULL version you MUST configure** [WiFi or MQTT](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access). With FULL firmware USB connection is optional.  
 **If you flash LIGHT firmware you MUST use USB cable**.  
 
 ## Connect the LED strip to your microcontroller  
@@ -43,11 +43,12 @@ If you don't want to design your own PCB you may look at the [compatible hardwar
 
 - Please download and install `Firefly Luciferin` on your PC, you can download it from [here](https://github.com/sblantipodi/firefly_luciferin/releases)
 - Once installed the software, start it and configure it via the graphical user interface. Defaults are good for most people.  
-
+ 
 ![Luciferin](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/settings_screen.png?raw=true)
 
-- Connect a USB cable to your ESP8266, double click the tray icon of the `Firefly Luciferin` software and **enjoy your bias lighting system**. If you don't want to connect a USB cable you need to continue reading the Wiki for MQTT/Wireless configuration.
-
+- Connect a USB cable to your ESP8266, double click the tray icon of the `Firefly Luciferin` software and **enjoy your bias lighting system**. If you don't want to connect a USB cable you need to continue reading the Wiki for  [MQTT/Wireless configuration](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access).  
+**NOTE: By defaults Glow Worm Luciferin firmware is able drive 100 LED, once you start the `Bias Light` effect, Firefly Luciferin program the firmware with the number od LEDs you configured in the "LEDs config" tab.** 
+ 
 ## Want to use it as a lamp, control it remotely, apply special effects to the LED strip, connect it via Home Assistant or OpenHAB?
 - [Remote control](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)
 - [Home Automation](https://github.com/sblantipodi/firefly_luciferin/wiki/Home-Automation-configs)

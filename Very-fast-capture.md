@@ -17,11 +17,13 @@ and how fast your microcontroller is able to process (consume) this data.
 </p>
 
 Increase `baud rate` accordingly to your microcontroller's serial speed, 500K is generally more than enough for 30FPS. Producers framerate should not exceed the consuming one, all data that is not consumed in time, is lost.
+Higher baud rate allows for higher framerates when driving LEDs using USB cable but it can cause flickering.
 
 Producer framerate should not exceed the consuming one, all data that is not consumed in time, is lost and may cause stuttering.   
 A good WiFi signal strength is required for wireless stream.  
 
-If you are using the Full Firmware, Wireless stream using UDP stream can be faster than USB cable and it is generally recommended when using the full firmware.
+**Wireless stream using UDP stream is faster than USB cable and it is generally recommended when using the FULL firmware.**  
+
 Please check what is the [best GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) for your use case for increased performance.
 
 ### ESP8266 performance.

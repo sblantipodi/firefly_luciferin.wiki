@@ -20,7 +20,7 @@
 [Contribution](https://github.com/sblantipodi/firefly_luciferin/wiki/Contribute)   
 
 ### Advanced
-[Remote access (MQTT)](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)     
+[Remote access (HTTP/MQTT)](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)     
 [Home Assistant integration](https://github.com/sblantipodi/firefly_luciferin/wiki/Home-Automation-configs)   
 [Why is it FAST?](https://github.com/sblantipodi/firefly_luciferin/wiki/Very-fast-capture)   
 [Debug](https://github.com/sblantipodi/firefly_luciferin/wiki/Debug)   
