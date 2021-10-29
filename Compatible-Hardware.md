@@ -14,7 +14,7 @@ A mini wifi board with 4MB flash based on ESP-8266EX.
 ## ESP32
 |  ESP                 |  Board                         |
 |----------------------|--------------------------------|
-|<a href="https://docs.wemos.cc/en/latest/d32/d32.html"><img width="400" src="https://docs.wemos.cc/en/latest/_images/d32_v1.0.0_1_16x16.jpg"></a>|<a href="https://docs.wemos.cc/en/latest/d32/d32.html"><img width="400" src="https://docs.wemos.cc/en/latest/_images/d32_v1.0.0_2_16x16.jpg"></a>|  
+|<a href="https://docs.wemos.cc/en/latest/d32/d32.html"><img width="400" src="https://docs.wemos.cc/en/latest/_images/d32_v1.0.0_1_16x16.jpg"></a>|<a href="https://www.tinypico.com/"><img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/tinypico.jpg"></a>|  
 
 A wifi&bluetooth board based ESP-32 [Buy it](https://www.aliexpress.com/store/product/WEMOS-LOLIN32-V1-0-0-wifi-bluetooth-board-based-ESP-32-4MB-FLASH/1331105_32808551116.html) 
 
