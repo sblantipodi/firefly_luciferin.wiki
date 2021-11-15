@@ -23,7 +23,7 @@ Please connect to the access point, if you search for WiFi networks you will fin
 ## Configure Firefly Luciferin for FULL firmware
 
 If you are using the FULL firmware, you need to enable WiFi on the `Firefly Luciferin` settings, enabling MQTT is optional.  
-If you want to use MQTT, both Firefly and Glow Worm must be configured to use MQTT. If you don't want to use MQTT, please disable MQTT on both Firefly and Glow Worm.
+**If you want to use MQTT, both Firefly and Glow Worm must be configured to use MQTT. If you don't want to use MQTT, please disable MQTT on both Firefly and Glow Worm.**
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/enable_wifi.jpg?raw=true">
 
