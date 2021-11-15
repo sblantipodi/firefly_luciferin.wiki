@@ -4,19 +4,18 @@ If you want to use another microcontroller you can build your own firmware.
 Wemos and Lolin D1 Mini microcontrollers are premium ones and can handle 1 million baud rate without problems, cheaper D1 Minis aren't able to handle that speed.  
  
 ## Lolin D1 Mini ESP8266
-|  ESP                 |  Board                         |
+|  LOLIN               |  ESP8266 D1 Mini               |
 |----------------------|--------------------------------|
 |<a href="https://www.wemos.cc/en/latest/d1/d1_mini.html"><img width="400" src="https://github.com/wemos/docs/raw/master/docs/en/_static/boards/d1_mini_v3.1.0_1_16x16.jpg"></a>|<a href="https://www.wemos.cc/en/latest/d1/d1_mini.html"><img width="400" src="https://github.com/wemos/docs/raw/master/docs/en/_static/boards/d1_mini_v3.1.0_2_16x16.jpg"></a>|
 
 A mini wifi board with 4MB flash based on ESP-8266EX.
-[Buy it](https://www.aliexpress.com/store/product/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266/1331105_32529101036.html)  
 
 ## ESP32
-|  ESP                 |  Board                         |
+|  Lolin ESP32 D32     |  TinyPICO ESP32                |
 |----------------------|--------------------------------|
-|<a href="https://docs.wemos.cc/en/latest/d32/d32.html"><img width="400" src="https://docs.wemos.cc/en/latest/_images/d32_v1.0.0_1_16x16.jpg"></a>|<a href="https://docs.wemos.cc/en/latest/d32/d32.html"><img width="400" src="https://docs.wemos.cc/en/latest/_images/d32_v1.0.0_2_16x16.jpg"></a>|  
+|<a href="https://docs.wemos.cc/en/latest/d32/d32.html"><img width="400" src="https://docs.wemos.cc/en/latest/_images/d32_v1.0.0_1_16x16.jpg"></a>|<a href="https://www.tinypico.com/"><img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/tinypico.jpg"></a>|  
 
-A wifi&bluetooth board based ESP-32 [Buy it](https://www.aliexpress.com/store/product/WEMOS-LOLIN32-V1-0-0-wifi-bluetooth-board-based-ESP-32-4MB-FLASH/1331105_32808551116.html) 
+A wifi&bluetooth board based ESP-32.
 
 **ESP32-S2 and ESP32-C3 support coming soon.**
   
