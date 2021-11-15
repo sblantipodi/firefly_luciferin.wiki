@@ -31,7 +31,7 @@ if you have more than one devices running Glow Worm firmware it is recommended t
 ## Luciferin Web Interface
 Glow Worm Luciferin FULL firmware exposes a `Web Interface` to control your lights from your browser without the needs of the Firefly Luciferin PC client.
 
-<img align="center" width="400" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/full_firmware_wifi_only/assets/img/web_interface.jpg?raw=true">
+<img align="center" width="750" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/web_interface.jpg?raw=true">
 
 If you are on Windows or macOS you can access your device by pointing your browser to:  
 http://your_device_name.local  
