@@ -12,12 +12,13 @@
 [Power saving features](https://github.com/sblantipodi/firefly_luciferin/wiki/Power-saving-features)  
 [Linux support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support)  
 [Compatible hardware](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware)  
-[Official PCBs](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB)  
+[Official PCBs (with Case)](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB)  
 [Themes](https://github.com/sblantipodi/firefly_luciferin/wiki/Themes)  
 [Known issues](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Issues)   
 [YouTube videos](https://github.com/sblantipodi/firefly_luciferin/wiki/YouTube-Videos)  
 [Discord server](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-Discord-server)  
-[Contribution](https://github.com/sblantipodi/firefly_luciferin/wiki/Contribute)   
+[Help improve translations](https://github.com/sblantipodi/firefly_luciferin/wiki/Translations)  
+[Contribution](https://github.com/sblantipodi/firefly_luciferin/wiki/Contribute)
 
 ### Advanced
 [Remote access (HTTP/MQTT)](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)     

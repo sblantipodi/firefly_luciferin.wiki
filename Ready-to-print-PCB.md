@@ -62,6 +62,30 @@ Other modules will arrive soon.
 
 ---  
 
+### Luciferin Case
+This is a case for the Official Printed Circuit Board for Luciferin.
+
+<img align="center" width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/luciferin_case_4_photos.png?raw=true">
+
+The case can be used in WiFi or USB installations and supports the regular ESP8266 and the Tiny Pico upgrade board for ESP32 variants.
+
+The case comes in two variants:
+- Desktop version (DV; without mounting flaps)
+- Regular version (incl. mounting flaps for horizontal mounting)
+The lid is universal and fits on both variants.
+
+Print the lid upside down with a support blocker at the logo to get a clean nice looking logo.
+
+Print details:
+- Material: PLA
+- Infill: 20%
+- Layer height: 0.2mm
+- Supports: Yes
+
+[@pbl0m (Patrick Blom)](https://github.com/patrick-blom) is the designer and the author of this wonderful case, all credits belongs to him.  
+The case can be downloaded on [Thingverse](https://www.thingiverse.com/thing:5220580) or [Thangs](https://thangs.com/pbl0m/Luciferin%2520Case-51051).
+
+---
 If you have some doubts or questions, feel free to join the community on  
 [![Discord](https://img.shields.io/discord/747247942074892328.svg?label=LUCIFERIN&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/aXf9jeN)  
 It is better ask twice than go wrong, if you like the project please cast a star here on GitHub.
