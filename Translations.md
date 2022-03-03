@@ -4,7 +4,7 @@ To help others better understand your language, you can help by translating Luci
 If you are not familiar with GitHub you can join the [Discord community](https://discord.gg/aXf9jeN) and share your translations there.
 
 It's easy, please download the english language file here:  
-https://github.com/sblantipodi/firefly_luciferin/blob/effects/src/main/resources/messagebundle_en.properties
+https://github.com/sblantipodi/firefly_luciferin/blob/master/src/main/resources/messagebundle_en.properties
 
 there are some "words" that doesn't need a translation, in Italian for example there is no reason to translate words like  
 "download", "start", "stop", "letterbox", "pillarbox"...
