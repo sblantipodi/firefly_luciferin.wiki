@@ -8,8 +8,8 @@
 ## What you need  
 
 1) A `Windows PC or Linux` for the screen capture (macOS will be supported soon), captured images are sent to the LED strip that should be positioned behind the monitor.
-2) A cheap microcontroler, `ESP8266` or 'ESP32' are the recommended ones.
-3) A `WS2812B 5V LED strip`
+2) A cheap microcontroler, `ESP8266` or `ESP32` are the recommended ones.
+3) A `WS2812B 5V RGB LED strip or a SK6812 5V RGBW LED strip`
 4) A `power supply` for the LED strip
 5) **[OPTIONAL]** An `MQTT Server` or an Home Automation system ex: `Home Assistant`, `OpenHAB`, ecc. 
 
