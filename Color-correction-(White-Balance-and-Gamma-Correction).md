@@ -11,7 +11,7 @@ Luciferin gives you the possibility to precisely correct the Color Temperature b
 
 <img align="center" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/whitebalance.png?raw=true">  
 
-**If you put the slider in the center, white balance is disabled.**
+**If you put the slider in the center, colore temperature adjustment is disabled.**
 
 ## RGB and RGBW support
 Luciferin supports **RGB strips** (WS2812B) and **RGBW strips** (SK6812).  
