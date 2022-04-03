@@ -1,4 +1,3 @@
-## RGB and RGBW support
 Luciferin supports **RGB strips** (WS2812B) and **RGBW strips** (SK6812).  
 You can choose the type of the LED strip you are using from the settings.
 
