@@ -1,24 +1,27 @@
-## Connect to the WiFi and MQTT network.
-Thanks to [Arduino Bootstrapper](https://github.com/sblantipodi/arduino_bootstrapper), **Glow Worm Luciferin** firmware starts an access point for easy configuration via a web browser.  
-Please connect to the access point, if you search for WiFi networks you will find your ESP **device named GLOW_WORM**, once connected go to http://192.168.4.1 and you will access a GUI where you can enter all the passwords without the needs of hardcoding them.
+## Configure WiFi and MQTT on Glow Worm Luciferin FULL firmware using the Web Installer
 
-<p align="left">
-  <img width="450" src="https://raw.githubusercontent.com/sblantipodi/glow_worm_luciferin/master/assets/img/luciferin_access_point.jpg">
-</p>
+Luciferin Web Installer is available [here](https://sblantipodi.github.io/glow_worm_luciferin).  
 
-1) **Device Name:** The device name you will use in Firefly Luciferin to point to your microcontroller. If you have multiple devices, choose a different device name.
-2) **IP Address:** The IP address that your ESP should use (this field is optional, if you leave it blank it will use DHCP).
-3) **SSID:** Your Wifi SSID, the name of your Wifi.
-4) **Wifi Password:** Your Wifi password
-5) **OTA Password:** You can use this password to update Luciferin via wireless.
-6) **MQTT Server IP:** The IP address of your MQTT server. (MQTT is optional)
-7) **MQTT Server Port:** The port of your MQTT server. (MQTT is optional)
-8) **MQTT Username:** The username you use to login to your MQTT server. (MQTT is optional)
-9) **MQTT Password:** Your MQTT password. (MQTT is optional)
-10) **GPIO PIN FOR THE LED STRIP:** The GPIO PIN you want to use to drive your LED strip (2, 3, 5 or 16).  
-   Please read here to understand what is the [best GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) for your use case.
+Please click the `Install FULL` button
 
-**Please double check your input before clicking the 'Store config' button. If you enter wrong data you need to erase the ESP memory and reflash the firmware.**
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/1_webinstaller.png?raw=true">
+
+The install procedure will ask you the COM port where you want to install the firmware.
+Once the installation is finished you'll be able to enter the WiFi credentials.  
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/4_webinstaller.png?raw=true">
+
+If you entered the right credentials you can visit the device where you can finish the firmware configuration.
+If you entered wrong credentials, please reinstall the firmware and select "erase device" checkbox during the process to clean the stored credentials.
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/5_webinstaller.png?raw=true">
+
+**MQTT is optional but if you want to use MQTT**, you must enable MQTT on the Web Interface settings. 
+Click visit device. Once landed on the Web Interface, click the three lines button on the top right to access the firmware settings. 
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/7_webinstaller.png?raw=true">
+
+There is an alternative way to configure the firmware for people who don't want to use the web installer. More info [here](https://github.com/sblantipodi/firefly_luciferin/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point).
 
 ## Configure Firefly Luciferin for FULL firmware
 

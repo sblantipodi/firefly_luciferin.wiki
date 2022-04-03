@@ -21,12 +21,14 @@ A wifi&bluetooth board based ESP-32.
   
 Thanks to [Arduino Boostrapper](https://github.com/sblantipodi/arduino_bootstrapper) it can run on a lot of devices but if you want to run of a different board than ESP8266/ESP32, you need to manually compile the firmware.
 
-## LED Strip WS2812B 5V
-60 LEDs per meter is generally bright enough for most applications and does not require a lot of power.
+## LED Strip WS2812B/SK6812 5V
+Luciferin supports RGB and RGBW strips. 60 LEDs per meter is generally bright enough for most applications and does not require a lot of power.
 
-<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ledstirp.jpg?raw=true">
+<img width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ledstrip.jpg?raw=true">
 
-[WS2812B 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20200731160829&origin=y&SearchText=WS2812B+5v)
+[WS2812B RGB 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20200731160829&origin=y&SearchText=WS2812B+5v) | [SK6812 RGBW 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20220318143945&SearchText=SK6812B+5v)
+
+You can learn how to configure Luciferin for RGB or RGBW strip [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-correction-(White-Balance-and-Gamma-Correction)).
 
 ## Power supply for the LED strip
 You need to buy a [power supply](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20200731160904&SearchText=5v+power+supply) capable of powering all the LEDs you want. For 60 LEDs a power supply of at least 5V/3A it's recommended, for 120 LEDs you need a 5V/6A power supply, do your math here.
@@ -34,7 +36,7 @@ A bigger power supply generally works better and runs less hot than a smaller on
 
 ## Simple schematic
 ![CIRCUITS](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/ambilight_bb.png)
-**FULL firmware version adds support for remote control, if you flash FULL version you MUST configure** [WiFi and MQTT](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access). With FULL firmware USB connection is optional.  
+**FULL firmware version adds suppmaddaort for remote control, if you flash FULL version you MUST configure** [WiFi and MQTT](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access). With FULL firmware USB connection is optional.  
 **If you flash LIGHT firmware you MUST use USB cable**.  
 Note: If you want to use the FULL firmware without using a USB cable you need to connect the 5V microcontroller's PIN to the power supply.
 
@@ -48,6 +50,5 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 ## Pre-build boards support
 Luciferin supports pre-build board like the [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/).  
 NOTE: QuinLED-Dig-Uno must be used with Glow Worm FULL Firmware because it can't be connected to your PC via USB.
-Those boards uses GPIO2, please double check that you have configured it correctly. [How to here.](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)  
   
 

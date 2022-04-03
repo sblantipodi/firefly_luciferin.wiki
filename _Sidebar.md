@@ -1,11 +1,12 @@
 ### Basics
 [Quick Start](https://github.com/sblantipodi/firefly_luciferin/wiki/Quick-start)  
 [Settings](https://github.com/sblantipodi/firefly_luciferin/wiki/Settings)  
-[Installers and binaries](https://github.com/sblantipodi/firefly_luciferin/wiki/Installers-and-binaries)   
+[Installers and binaries](https://github.com/sblantipodi/firefly_luciferin/wiki/Installers-and-binaries)  
+[Remote access (HTTP/MQTT/Web Interface)](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)  
 [Update management](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-update-management)  
 [How to set up multiple monitors](https://github.com/sblantipodi/firefly_luciferin/wiki/Multi-monitor-support)  
 [Aspect ratio](https://github.com/sblantipodi/firefly_luciferin/wiki/Aspect-ratio)  
-[Color correction](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-correction-(White-Balance-and-Gamma-Correction))  
+[Color temperature](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-correction-(White-Balance-and-Gamma-Correction))  
 [Light effects](https://github.com/sblantipodi/firefly_luciferin/wiki/Light-effects)  
 [Eye care and night mode](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode)  
 [Supported GPIO and Baud Rate](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)  
@@ -21,9 +22,9 @@
 [Contribution](https://github.com/sblantipodi/firefly_luciferin/wiki/Contribute)
 
 ### Advanced
-[Remote access (HTTP/MQTT/Web Interface)](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)     
 [Home Assistant integration](https://github.com/sblantipodi/firefly_luciferin/wiki/Home-Automation-configs)   
-[Why is it FAST?](https://github.com/sblantipodi/firefly_luciferin/wiki/Very-fast-capture)   
+[Why is it FAST?](https://github.com/sblantipodi/firefly_luciferin/wiki/Vry-fast-capture)  
+[Using the Access Point](https://github.com/sblantipodi/firefly_luciferin/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point)  
 [Debug](https://github.com/sblantipodi/firefly_luciferin/wiki/Debug)   
 
 ### Developers corner

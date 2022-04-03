@@ -1,6 +1,9 @@
 ## Connect to the WiFi and MQTT network (FULL firmware only).
 
+This is an alternative way to store WiFi credentials on the microcontroller, the simplest solution is to use the [web installer](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access).
+
 Thanks to [Arduino Bootstrapper](https://github.com/sblantipodi/arduino_bootstrapper), **Glow Worm Luciferin** firmware starts an access point for easy configuration via a web browser.  
+
 Please connect to the access point, if you search for WiFi networks you will find your ESP **device named GLOW_WORM**, once connected go to http://192.168.4.1 and you will access a GUI where you can enter all the passwords without the needs of hardcoding them.
 
 <p align="left">
@@ -20,6 +23,8 @@ Please connect to the access point, if you search for WiFi networks you will fin
    Please read here to understand what is the [best GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) for your use case.
 
 **Please double check your input before clicking the 'Store config' button. If you enter wrong data you need to erase the ESP memory and reflash the firmware.**
+
+**Note:** Access Point stops working when the WiFi credentials are stored into the microcontroller.
 
 Once Glow Worm Luciferin firmware is configured, you need to configure the Firefly Luciferin PC client.
 How to [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)
