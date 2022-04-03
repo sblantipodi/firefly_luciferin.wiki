@@ -8,3 +8,10 @@ You can choose the type of the LED strip you are using from the settings.
 - **RGBW:** white is reproduced only with the white component (lower power consumption)  
 - **RGBW mixed (Brighter):** all four channels are used for white (high power consumption, maxed out brightness)  
 - **RGBW (RGB only):** white is reproducedonly by RGB components (white channel is not used)
+
+## LED Strip WS2812B/SK6812 5V
+Luciferin supports RGB and RGBW strips. 60 LEDs per meter is generally bright enough for most applications and does not require a lot of power.
+
+<img width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ledstrip.jpg?raw=true">
+
+[WS2812B RGB 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20200731160829&origin=y&SearchText=WS2812B+5v) | [SK6812 RGBW 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20220318143945&SearchText=SK6812B+5v)
