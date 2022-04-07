@@ -13,4 +13,4 @@ Luciferin supports RGB and RGBW strips. 60 LEDs per meter is generally bright en
 
 <img width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ledstrip.jpg?raw=true">
 
-[WS2812B RGB 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20200731160829&origin=y&SearchText=WS2812B+5v) | [SK6812 RGBW 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20220318143945&SearchText=SK6812B+5v)
+[WS2812B RGB 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20200731160829&origin=y&SearchText=WS2812B+5v) | [SK6812 RGBW 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20220318143945&SearchText=SK6812+5v)
