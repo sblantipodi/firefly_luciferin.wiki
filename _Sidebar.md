@@ -24,7 +24,7 @@
 
 ### Advanced
 [Home Assistant integration](https://github.com/sblantipodi/firefly_luciferin/wiki/Home-Automation-configs)   
-[Why is it FAST?](https://github.com/sblantipodi/firefly_luciferin/wiki/Vry-fast-capture)  
+[Why is it FAST?](https://github.com/sblantipodi/firefly_luciferin/wiki/Very-fast-capture)  
 [Using the Access Point](https://github.com/sblantipodi/firefly_luciferin/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point)  
 [Debug](https://github.com/sblantipodi/firefly_luciferin/wiki/Debug)   
 
