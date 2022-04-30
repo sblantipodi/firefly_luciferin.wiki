@@ -1,3 +1,5 @@
+**If you want to increase performance in Windows 10/11, be sure to disable the [Windows Hardware GPU scheduler](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Issues#how-to-disable-windows-1011-hardware-gpu-scheduler).**
+
 ## Why is it fast? What is the achievable framerate?
 Firefly Luciferin is written in Java using AWT's Robot class, Robots is the only way to screen capture using Java (without exotic libs).  
 With that thing you can almost never get above 5FPS (in 4K) because as you can see in the OpenJDK implementation, `robot.createScreenCapture()` is synchronized and the native calls it uses are pretty slow.  
@@ -81,4 +83,3 @@ This API captures and delivers captured frames in GPU memory.
 If you are running Windows 8 or Windows 10 you can use `Desktop Duplication API (DDUPL)`, it's the fastest implementation yet, no lag, 
 no stutter, very small usage of resources. DDUPL is accessed via [JNA](https://github.com/java-native-access/jna) using the [GStreamer bindings for Java](https://gstreamer.freedesktop.org/bindings/java.html).  
 
-**If you want to increase performance in Windows 10/11, be sure to disable the [Windows Hardware GPU scheduler](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Issues#how-to-disable-windows-1011-hardware-gpu-scheduler).**
