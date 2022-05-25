@@ -4,8 +4,8 @@ Add and remove profiles for fast switching between modes via tray icon or via th
 
 <img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/new_devices/data/img/profiles.jpg?raw=true">  
 
-Tray icon is available on Windows only and allows for fast switching between profiles.
-You can also change profile by clicking the `✔` button.
+Tray icon is available on Windows only and allows for fast switching between profiles.  
+You can also change profile by clicking the `✔` button in the `Misc` tab.
 
 <img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/new_devices/data/img/tray_icon_profiles.jpg?raw=true">  
 
