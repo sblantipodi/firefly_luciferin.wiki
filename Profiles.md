@@ -17,7 +17,7 @@ once all the settings are set, add a profile name in the text field and click th
 
 If you want to overwrite a profile with new settings, set the settings you want to include in the profile, select the profile name and click the `+` button.
 
-Some profiles can include changes that requires Firefly Luciferin to automatically restart, if a restart is needed, the `✔` button is colored in red.
+Some profiles can include changes that requires Firefly Luciferin to automatically restart, if a restart is needed, the `✔` button is colored in <span color="red">red</span>.
 
 
 
