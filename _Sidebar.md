@@ -16,6 +16,7 @@
 [Compatible hardware](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware)  
 [Official PCBs (with Case)](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB)  
 [Themes](https://github.com/sblantipodi/firefly_luciferin/wiki/Themes)  
+[Profiles](https://github.com/sblantipodi/firefly_luciferin/wiki/Profiles)  
 [Known issues](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Issues)   
 [YouTube videos](https://github.com/sblantipodi/firefly_luciferin/wiki/YouTube-Videos)  
 [Discord server](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-Discord-server)  
