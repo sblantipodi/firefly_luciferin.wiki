@@ -13,6 +13,9 @@ You can choose, between six, the three primary colors (Red, Green and Blue) and 
 
 If you click on the Master channel, all colors will be concerned with changes.
 
+<img width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage.jpg?raw=true">  
+
+
 ## Hue
 The Hue is what we most often think as color. It’s calculated in degrees of the color wheel and it’s refers to a color wheel that goes from red, to yellow, to lime, to cyan, to blue, to magenta, and finally back to red. 
 <p align="center">
