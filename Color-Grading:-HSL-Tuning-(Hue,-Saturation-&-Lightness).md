@@ -41,3 +41,5 @@ Lightness (or brightness) is the amount of white or black mixed in with the colo
 <p align="center">
 <img align="middle" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/lightness_brightness.jpg?raw=true">  
 </p>
+
+**If you want to further improve the color accuracy, take a look at white temperature and gamma correction [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-correction-(White-Balance-and-Gamma-Correction)).**
