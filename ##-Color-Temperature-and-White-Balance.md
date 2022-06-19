@@ -1,4 +1,3 @@
-## Color Temperature and White Balance
 In the simplest possible words, white balance is the setting that allows you to choose the most accurate colours for a scene.
 
 When we talk about colour temperature we are referring to the warmth or coolness of light.  
