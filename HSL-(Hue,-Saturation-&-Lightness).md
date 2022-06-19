@@ -1,4 +1,4 @@
-<img align="right" width="430" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/rgbcym.png?raw=true">  
+<img align="right" width="415" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/rgbcym.png?raw=true">  
 
 HSL stands for Hue, Saturation & Lightness and it’s one of the main ways to represent RGB color values. You’ll also often see HSB, for Hue, Saturation & Brightness, which is essentially the same thing. It can be confusing at first to understand what it all means, so here’s a short post to help you make sense of it all. This should help you when it comes time to play with colors in Photoshop and color toning your photos.
 
