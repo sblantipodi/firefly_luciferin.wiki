@@ -23,5 +23,5 @@ Saturation is how pure the hue is. A full saturation means that the pure base hu
 ## Lightness / Brightness
 Lightness (or brightness) is the amount of white or black mixed in with the color. It’s also calculated as a percentage value between 0% and 100%. 0% lightness will also always be black.
 <p align="center">
-<img align="middle" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/lightness.jpg?raw=true">  
+<img align="middle" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/lightness_brightness.jpg?raw=true">  
 </p>
