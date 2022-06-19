@@ -10,7 +10,7 @@ If you click on the Master channel, all colors will be concerned with changes.
 
 ## Hue
 The Hue is what we most often think as color. It’s calculated in degrees of the color wheel and it’s refers to a color wheel that goes from red, to yellow, to lime, to cyan, to blue, to magenta, and finally back to red. 
-<img align="center" width="600" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/hue.jpg?raw=true">  
+<img align="middle" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/hue.jpg?raw=true">  
 
 ## Saturation
 Saturation is how pure the hue is. A full saturation means that the pure base hue is used. Saturation is calculated as a percentage value between 0% and 100%. 0% saturation will always be black.
