@@ -10,6 +10,8 @@ Intensify a sunset, make a blue sky more vivid, make a green hat grey, and get c
   
 **To access the HSL Tuning control panel go to -> `Settings` -> `Test Image` button.**
 
+As soon as you access the functionality a test image is shown with the tuning control panel in the center.
+
 <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage.jpg?raw=true">  
 
 <p align="center">
