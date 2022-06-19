@@ -21,8 +21,7 @@ All colors have two horizontal sliders, one is used adjust saturation and the ot
 <img align="middle" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_correction_dialog.jpg?raw=true">  
 </p>
 
-The vertical slider is used to adjust the hue of the selected color.    
-This affects test image only and not on the calibration of the RGB strip.  
+The vertical slider is used to adjust the hue of the selected color, this affects test image only and not on the calibration of the RGB strip.  
 If you click on the Master channel, all colors will be concerned with changes.
 
 ## Hue
