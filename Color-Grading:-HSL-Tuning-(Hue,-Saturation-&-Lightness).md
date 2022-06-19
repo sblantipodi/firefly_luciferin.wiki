@@ -1,4 +1,4 @@
-<img align="right" width="350" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/rgbcym.png?raw=true">  
+<img align="right" width="300" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/rgbcym.png?raw=true">  
 
 HSL stands for Hue, Saturation & Lightness and it’s one of the main ways to represent RGB color values. You’ll also often see HSB, for Hue, Saturation & Brightness, which is essentially the same thing. 
 
