@@ -7,8 +7,8 @@ The HSL Tuning control panel contains settings used to adjust the Hue, Saturatio
 HSL tuning comes in handy when you’re looking to make focused changes to specific colors within your screen capture. 
 Intensify a sunset, make a blue sky more vivid, make a green hat grey, and get creative.
 
-**To access the HSL Tuning control panel go to  
--> `Settings` -> `Test Image` button.**
+  
+**To access the HSL Tuning control panel go to -> `Settings` -> `Test Image` button.**
 
 <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage.jpg?raw=true">  
 
