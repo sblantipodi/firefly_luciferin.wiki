@@ -7,7 +7,7 @@
 [How to set up multiple monitors](https://github.com/sblantipodi/firefly_luciferin/wiki/Multi-monitor-support)  
 [Aspect ratio](https://github.com/sblantipodi/firefly_luciferin/wiki/Aspect-ratio)  
 [Color temperature and Gamma](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance)  
-[Color grading: HSL tuning (Hue, Saturation, Lightness)](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue,-Saturation-and-Lightness-tuning))  
+[Color grading: HSL tuning](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue,-Saturation-and-Lightness-tuning))  
 [RGB and RGBW support](https://github.com/sblantipodi/firefly_luciferin/wiki/RGB-and-RGBW-support)    
 [Light effects](https://github.com/sblantipodi/firefly_luciferin/wiki/Light-effects)  
 [Eye care and night mode](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode)  
