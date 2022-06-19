@@ -7,13 +7,15 @@ The HSL Tuning control panel contains settings used to adjust the Hue, Saturatio
 **To access the HSL Tuning control panel go to  
 -> `Settings` -> `Test Image` button.**
 
-The Hue-Saturation-Lightness dialog is used to adjust hue, saturation and lightness levels on a range of color weights for the selected area or active layer.
+<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage.jpg?raw=true">  
+
+<p align="center">
+<img align="middle" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_correction_dialog.jpg?raw=true">  
+</p>
 
 You can choose, between six, the three primary colors (Red, Green and Blue) and the three complementary colors (Cyan, Magenta and Yellow), the color to be modified. 
 
 If you click on the Master channel, all colors will be concerned with changes.
-
-<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage.jpg?raw=true">  
 
 
 ## Hue
