@@ -14,15 +14,15 @@ As soon as you access the functionality a test image is shown with the tuning co
 
 <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage.jpg?raw=true">  
 
-You can choose, between six, the three primary colors (Red, Green and Blue) and the three complementary colors (Cyan, Magenta and Yellow), the color to be modified. 
-All colors have two horizontal sliders, one is used adjust saturation and the other is used to adjust lightness.
-The vertical slider is used to adjust the hue of the selected color.  
-This affects test image only and not on the calibration of the RGB strip.
+You can choose, between six, the three primary colors (Red, Green and Blue) and the three complementary colors (Cyan, Magenta and Yellow), the color to be modified.  
+All colors have two horizontal sliders, one is used adjust saturation and the other is used to adjust lightness.  
 
 <p align="center">
 <img align="middle" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_correction_dialog.jpg?raw=true">  
 </p>
 
+The vertical slider is used to adjust the hue of the selected color.    
+This affects test image only and not on the calibration of the RGB strip.  
 If you click on the Master channel, all colors will be concerned with changes.
 
 ## Hue
