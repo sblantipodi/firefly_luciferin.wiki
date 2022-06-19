@@ -2,7 +2,7 @@
 
 HSL stands for Hue, Saturation & Lightness and it’s one of the main ways to represent RGB color values. You’ll also often see HSB, for Hue, Saturation & Brightness, which is essentially the same thing. 
 
-The HSL Tuning control panel contains settings used to adjust the Hue, Saturation, and Lightness of LED strip. HSL tuning can be used to make slight shifts in hue to individual colors, to desaturate specific colors and to brighten or darken those colors!
+The HSL Tuning control panel contains settings used to adjust the Hue, Saturation, and Lightness of LED strip. HSL tuning can be used to make slight shifts in hue to individual colors, to desaturate specific colors and to brighten or darken those colors.
 
 HSL tuning comes in handy when you’re looking to make focused changes to specific colors within your screen capture. 
 Intensify a sunset, make a blue sky more vivid, make a green hat grey, and get creative.
