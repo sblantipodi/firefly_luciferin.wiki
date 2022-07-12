@@ -18,7 +18,7 @@ You can choose, between six, the three primary colors (Red, Green and Blue) and 
 All colors have three horizontal sliders to adjust hue, saturation and lightness.  
 
 <p align="center">
-<img align="middle" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_correction_dialog.jpg?raw=true">  
+<img align="middle" width="650" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_correction_dialog.jpg?raw=true">  
 </p>
 
 The vertical slider is used to adjust the hue of the selected color, this affects test image only and not the calibration of the RGB strip.  
