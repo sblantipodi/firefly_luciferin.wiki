@@ -1,4 +1,4 @@
-<img align="right" width="300" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/rgbcym.jpg?raw=true">  
+<img align="right" width="350" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/rgbcym_degree.jpg?raw=true">  
 
 HSL stands for Hue, Saturation & Lightness and it’s one of the main ways to represent RGB color values. You’ll also often see HSB, for Hue, Saturation & Brightness, which is essentially the same thing. 
 
@@ -15,7 +15,7 @@ As soon as you access the functionality a test image is shown with the tuning co
 <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage.jpg?raw=true">  
 
 You can choose, between six, the three primary colors (Red, Green and Blue) and the three complementary colors (Cyan, Magenta and Yellow), the color to be modified.  
-All colors have two horizontal sliders, one is used to adjust saturation and the other is used to adjust lightness.  
+All colors have three horizontal sliders to adjust hue, saturation and lightness.  
 
 <p align="center">
 <img align="middle" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_correction_dialog.jpg?raw=true">  
