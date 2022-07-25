@@ -17,6 +17,8 @@
 
 <a href="https://www.wemos.cc/en/latest/d1/d1_mini.html"><img align="right" width="200" src="https://www.wemos.cc/en/latest/_images/d1_mini_v3.1.0_1_16x16.jpg"></a>  
 
+`ESP8266 and ESP32` are the preferred microcontrollers, they are cheap, they are extremely stable, and they have built in WiFi.  
+
 - Please install the firmware using the [web browser based installer](https://sblantipodi.github.io/glow_worm_luciferin) or if you prefer, you can 
   download the firmware from [here](https://github.com/sblantipodi/glow_worm_luciferin/releases) and then use your favourite flash tool.  
 **FULL firmware version adds support for remote control, if you flash FULL version you MUST configure** [WiFi](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access). With FULL firmware USB connection is optional.  
