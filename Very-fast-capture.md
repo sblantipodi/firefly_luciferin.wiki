@@ -69,11 +69,6 @@ GPIO in use does not affect performance on ESP32.
 | **WiFi UDP**       | 60 FPS  |  
 | **USB**            | 30 FPS  |    
 
-As you can see from the benchmarks **ESP32 is not much faster than ESP8266 when using a single strip and sometimes it's slower than ESP8266**. 
-
-ESP32 uses a full OS that requires it's own time to switch tasks, pass data and do other things, while on ESP8266 you are only waiting for the packet to be received and passed on to LwIP (while yielding).  
-1 task running on single core will always be faster than multiple tasks in OS environment. 
-
 ## GPU Hardware Acceleration using Java Native Access 
 Screen capturing is pretty slow and very CPU intensive in Windows systems (Linux is much more efficient in this regard),
 for this reason I wrapped the Windows GDI32 C class using [Java Native Access](https://github.com/java-native-access/jna) to access Windows hardware acceleration.  
