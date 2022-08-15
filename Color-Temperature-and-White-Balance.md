@@ -22,4 +22,4 @@ You can find some basics on Gamma Correction [here.](https://en.wikipedia.org/wi
 ## Conclusion
 Remember, the values in the charts in this article are merely a starting point for your own explorations and experiments. Particularly with the black body illuminants, the color of lighting is all relative, so remember to adjust your values accordingly. 
 
-If you want to further improve the color accuracy, take a look at the other color grading features like the **Color Temperature and Gamma Correction [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue,-Saturation-and-Lightness-tuning)).**
+If you want to further improve the color accuracy, take a look at the Color Grading (Hue Saturation and Lightness tuning) [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning)).**
