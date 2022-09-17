@@ -5,21 +5,23 @@
 If you don't want to design your own PCB and you have a soldering iron, you might find Luciferin's official PCB interesting.
 
 All you need to do to create your Luciferin PCB is:
-1) Download the GERBER file for [ESP8266](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/PCB_ESP8266/Gerber_Luciferin_ESP8266_PCB.zip) or [ESP32](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/PCB_ESP32/Gerber_Luciferin_ESP32_PCB.zip).
+1) Download the GERBER file for [ESP8266](https://github.com/sblantipodi/glow_worm_luciferin/raw/vectors_and_transitions/assets/CAD_schematics/PCB_ESP8266/Gerber_Luciferin_ESP8266_PCB_V1.1_final.zip) or [ESP32](https://github.com/sblantipodi/glow_worm_luciferin/raw/vectors_and_transitions/assets/CAD_schematics/PCB_ESP32/Gerber_Luciferin_ESP32_PCB.zip).
 2) "Print the GERBER file" using your favourite PCB Fabrication Manufacturer. If you want to use JLCPCB [here a link](https://support.jlcpcb.com/article/21-how-do-i-place-an-order) on how to place the order.
-3) Order all the components from Amazon, Aliexpress, Mouser or Digikey.
+3) Order all the components from Amazon, Aliexpress, Mouser, Digikey or where you prefer.
 - BOM (bill of material):
   - D1 Mini board (ESP8266) or Lolin D32 board (ESP32) or TinyPICO (ESP32) with [Luciferin module](#upgradeble-pcb-using-luciferin-modules) for TinyPICO.
   - 74AHCT125N (logic level converter from 3.3V to 5V) **NOTE: align the notch correctly before soldering**.
   - 1500uf 16V capacitor
   - 100nf capacitor
-  - 3x 330 Ohm resistance
+  - 3x 330 Ohm resistance (R1, R2, R3)
   - WS2812B 5V LED strip
   - Fuse holder (search for Keystone Electronics 3557-2)
   - Full size "ATO" fuses. (WS2812B consume up to 0.060A each LED. This means that if you have 100 LEDs your strip needs 6A, you want a fuse value that isn’t too high because it gives less protection but too low values might pop the fuse while nothing is wrong. For example with a load of 6A a 7.5A fuse will be ok).
   - Header pins (2.54mm)
   - Jumpers (2.54mm)
-  - 5x 2pin terminal block (5.08mm)
+  - 5x 2pin terminal block (5.08mm)  
+  - OPTIONAL [for auto brightness](): LDR GL5516 (R5) + 10k Ohm resistance (R4) 
+
 5) Solder all the components on the PCB. You can't go wrong if you follow the silkscreen on the PCB. 
 6) Enjoy.  
 
@@ -54,7 +56,7 @@ Luciferin PCB is upgradable via `Luciferin modules`.
 <img align="center" width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_modules/tiny_pico/img/luciferin_tiny_pico.png?raw=true">
 
 Your setup will never be old or unsupported. If you have built your Luciferin PCB with ESP8266 and want to upgrade it to ESP32, you can do it with the `Luciferin Module` for [TinyPICO](https://www.tinypico.com).  
-- [Luciferin module for TinyPICO Gerber file here](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_modules/tiny_pico/Gerber_PCB_Luciferin_TinyPico.zip)  
+- [Luciferin module for TinyPICO Gerber file here](https://github.com/sblantipodi/glow_worm_luciferin/raw/vectors_and_transitions/assets/CAD_schematics/luciferin_modules/tiny_pico/Gerber_PCB_Luciferin_TinyPico_V1.1_final_2022-07-22.zip)  
 
 When using TinyPICO, please use GPIO5. No need for jumpers on the PCB, just connect your digital pin to the fourth terminal block (from the left).
 
@@ -65,7 +67,7 @@ Other modules will arrive soon.
 ### Luciferin Case
 This is a case for the Official Printed Circuit Board for Luciferin.
 
-<img align="center" width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/luciferin_case_4_photos.png?raw=true">
+<img align="center" width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/vectors_and_transitions/data/img/luciferin_case_4_photos.png?raw=true">
 
 The case can be used in WiFi or USB installations and supports the regular ESP8266 and the Tiny Pico upgrade board for ESP32 variants.
 
