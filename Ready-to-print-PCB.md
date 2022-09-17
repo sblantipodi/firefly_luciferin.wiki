@@ -20,7 +20,7 @@ All you need to do to create your Luciferin PCB is:
   - Header pins (2.54mm)
   - Jumpers (2.54mm)
   - 5x 2pin terminal block (5.08mm)  
-  - OPTIONAL [for auto brightness](): LDR GL5516 (R5) + 10k Ohm resistance (R4) 
+  - OPTIONAL [for auto brightness](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode#automatic-brightness-control-using-ldr): LDR GL5516 (R5) + 10k Ohm resistance (R4) 
 
 5) Solder all the components on the PCB. You can't go wrong if you follow the silkscreen on the PCB. 
 6) Enjoy.  
@@ -56,7 +56,7 @@ Luciferin PCB is upgradable via `Luciferin modules`.
 <img align="center" width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_modules/tiny_pico/img/luciferin_tiny_pico.png?raw=true">
 
 Your setup will never be old or unsupported. If you have built your Luciferin PCB with ESP8266 and want to upgrade it to ESP32, you can do it with the `Luciferin Module` for [TinyPICO](https://www.tinypico.com).  
-- [Luciferin module for TinyPICO Gerber file here](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_modules/tiny_pico/Gerber_PCB_Luciferin_TinyPico_V1.1_final_2022-07-22.zip)  
+- **Luciferin module for TinyPICO.** [Gerber file here.](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_modules/tiny_pico/Gerber_PCB_Luciferin_TinyPico_V1.1_final_2022-07-22.zip)  
 
 When using TinyPICO, please use GPIO5. No need for jumpers on the PCB, just connect your digital pin to the fourth terminal block (from the left).
 
