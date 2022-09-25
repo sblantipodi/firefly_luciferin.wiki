@@ -26,7 +26,7 @@ All you need to do to create your Luciferin PCB is:
 6) Enjoy.  
 
 ### Parts
-[![How to solder the official Firefly Luciferin PCB Video #4](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/pcb_solder_how_to.jpg?raw=true)](https://youtu.be/J4TE75ME86w)  
+[![How to solder the official Firefly Luciferin PCB Video #4](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true)](https://youtu.be/J4TE75ME86w)  
 
 <img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true">
 
