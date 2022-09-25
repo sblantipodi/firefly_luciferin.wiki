@@ -25,7 +25,7 @@ All you need to do to create your Luciferin PCB is:
 5) Solder all the components on the PCB. You can't go wrong if you follow the silkscreen on the PCB. 
 6) Enjoy.  
 
-### Parts (click to show a video on how to solder the PCB)
+### Parts (this video shows how to solder the PCB)
 [<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true">](https://youtu.be/J4TE75ME86w)
 
 ### All parts assembled
