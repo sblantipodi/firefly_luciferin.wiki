@@ -7,6 +7,6 @@ Glow Worm Luciferin + Firefly Luciferin (click to watch it on YouTube)
 #### Luciferin on DooM Eternal, fast gamplay.
 [![Luciferin YouTube Video #3](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/doom_eternal.png?raw=true)](https://youtu.be/oiMIVGKndQs)  
 
-#### How to solder the official Firefly Liciferin.
-[![How to solder the official Firefly Liciferin PCB Video #4](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/pcb_solder_how_to.jpg?raw=true)](https://youtu.be/J4TE75ME86w)  
+#### How to solder the official Firefly Luciferin PCB.
+[![How to solder the official Firefly Luciferin PCB Video #4](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/pcb_solder_how_to.jpg?raw=true)](https://youtu.be/J4TE75ME86w)  
 
