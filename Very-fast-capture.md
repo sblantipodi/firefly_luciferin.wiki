@@ -56,7 +56,7 @@ GPIO in use does not affect performance on ESP32.
 
 | 100 LEDs           | FPS     |   
 | :---               | :----:  |   
-| **WiFi UDP**       | 260 FPS |   
+| **WiFi UDP**       | 300 FPS |   
 | **USB**            | 120 FPS |    
 
 | 300 LEDs           | FPS     |   
