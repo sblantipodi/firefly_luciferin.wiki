@@ -61,12 +61,12 @@ GPIO in use does not affect performance on ESP32.
 
 | 300 LEDs           | FPS     |   
 | :---               | :----:  |   
-| **WiFi UDP**       | 90 FPS  | 
+| **WiFi UDP**       | 100 FPS  | 
 | **USB**            | 50 FPS  |    
     
 | 500 LEDs           | FPS     |   
 | :---               | :----:  |   
-| **WiFi UDP**       | 60 FPS  |  
+| **WiFi UDP**       | 65 FPS  |  
 | **USB**            | 30 FPS  |    
 
 ## GPU Hardware Acceleration using Java Native Access 
