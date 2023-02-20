@@ -4,19 +4,8 @@ If you are using the FULL firmware you must configure [Wifi or MQTT](https://git
 
 ![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/settings_screen.png?raw=true)
 
-## Gamma correction for HDR contents
-Small gamma correction values results in brighter LEDs but less accurate colors.  
-2.2 is generally good for `SDR contents`, a value between 4.0 and 6.0 is generally good for `HDR contents`.
-
 ## Dynamically generated test image
 GUI offers a dynamically generated test image to test the LEDs behind your monitor.  
 ![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage_luciferini.jpg?raw=true)
-
-## Choose "static" colors without external programs
-
-<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/misc_tab.jpg?raw=true">  
-<br>  
-<br>  
-<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/misc_tab_color.jpg?raw=true">  
 
 
