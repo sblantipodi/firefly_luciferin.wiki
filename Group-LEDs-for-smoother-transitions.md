@@ -3,7 +3,7 @@ The more LEDs you group, the smoother the Bias Light effect will be. **Grouping 
 
 <img align="center" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/groupleds.jpg?raw=true">  
   
-GUI offers a dynamically generated test image to test the LEDs behind your monitor. This is the result with no grouping.  
+Luciferin offers a dynamically generated test image to test the LEDs behind your monitor. This is the result with no grouping.  
   
 ![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage_luciferini.jpg?raw=true)
 
