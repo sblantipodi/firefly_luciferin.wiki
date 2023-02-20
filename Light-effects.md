@@ -10,6 +10,8 @@
 
 Other effects are just static ones and they don't need any screen or audio capture.
 
+<img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/misc_tab_color.jpg?raw=true">  
+
 `Luciferin` is made with simplicity in mind, less is more.  
 
 **There is no configuration needed to activate the audio mode, select an audio mode to enjoy it.**
