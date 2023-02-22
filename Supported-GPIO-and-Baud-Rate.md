@@ -17,13 +17,13 @@ Are you interested in the achievable framerate? Click [here](https://github.com/
 
 From the "Devices" tab, double click on the GPIO you want to change, **press enter**.  
   
-<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio1.jpg?raw=true">  
+<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio1.jpg?raw=true">  
   
 ---
 It will take a while for the user interface to register the change.  
 Once the GPIO is changed you can restart the capture.
   
-<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio2.jpg?raw=true">  
+<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio2.jpg?raw=true">  
 
 
 ## Baud rate
