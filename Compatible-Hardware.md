@@ -49,5 +49,6 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 ## Pre-build boards support
 Luciferin supports pre-build board like the [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/).  
-  
+<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">  
+
 
