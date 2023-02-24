@@ -1,6 +1,6 @@
 Add and remove profiles for fast switching between modes via tray icon or via the profile combo box.
 
-<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/profiles.jpg?raw=true">  
+<img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/profiles.jpg?raw=true">  
 
 Tray icon is available on Windows only and allows for fast switching between profiles.  
 You can also change profile by clicking the `✔` button in the `Misc` tab.

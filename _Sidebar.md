@@ -1,6 +1,5 @@
 ### Basics
 [Quick Start](https://github.com/sblantipodi/firefly_luciferin/wiki/Quick-start)  
-[Settings](https://github.com/sblantipodi/firefly_luciferin/wiki/Settings)  
 [Installers and binaries](https://github.com/sblantipodi/firefly_luciferin/wiki/Installers-and-binaries)  
 [Remote access (HTTP/MQTT/Web Interface)](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)  
 [Update management](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-update-management)  
@@ -9,6 +8,7 @@
 [Color temperature and Gamma](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance)  
 [Color grading: HSL tuning](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning))  
 [RGB and RGBW support](https://github.com/sblantipodi/firefly_luciferin/wiki/RGB-and-RGBW-support)    
+[Group LEDs for smoother transitions](https://github.com/sblantipodi/firefly_luciferin/wiki/Group-LEDs-for-smoother-transitions)  
 [Light effects](https://github.com/sblantipodi/firefly_luciferin/wiki/Light-effects)  
 [Eye care and night mode](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode)  
 [Supported GPIO and Baud Rate](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)  

@@ -2,7 +2,9 @@
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/power_saving.jpg?raw=true">
 
-`Luciferin` is able to detect inactivity on the LEDs strip, you can choose to turn off LEDs if there is no activity for the configured number of minutes.
+`Luciferin` is able to detect inactivity on the LEDs strip, you can choose to turn off LEDs if there is no activity on screen for the configured number of minutes.
+The energy saving function is also activated when the screensaver is active.
+If the power saving feature is active, LEDs will be turned off when you turn off the PC.
 
 ## Add a relay to cut power to the LED strip
 

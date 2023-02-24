@@ -26,8 +26,9 @@ There is an alternative way to configure the firmware for people who don't want 
 ## Configure Firefly Luciferin for FULL firmware
 
 You can download Firefly Luciferin [here](https://github.com/sblantipodi/firefly_luciferin/releases).  
-If you are using the FULL firmware, you need to enable WiFi on the `Firefly Luciferin` settings, enabling MQTT is optional.  
+**If you are using the FULL firmware**, you need to enable `FULL firmware` in the `Firefly Luciferin` settings, `WiFi/MQTT` tab, enabling MQTT is optional.  
 **If you want to use MQTT, both Firefly and Glow Worm must be configured to use MQTT. If you don't want to use MQTT, please disable MQTT on both Firefly and Glow Worm.**
+Note: Once Firefly Luciferin is properly paired with a Glow Worm device, any changes made in Firefly are automatically transferred to the Glow Worm device.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/enable_wifi.jpg?raw=true">  
 
@@ -42,6 +43,11 @@ If you are on Windows or macOS you can access your device by pointing your brows
 http://your_device_name.local  
 If you are using Android you need to enter the IP address of your microcontroller, example:  
 http://192.168.1.82
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/webinterfaceaccess.png?raw=true">
+
+If `Firefly Luciferin` is correctly configured, you can see your devices in the "Devices" tab and you can access the web interface
+by clicking on the device's IP.
 
 ## MQTT support  
 
@@ -67,10 +73,13 @@ lights/glowwormluciferin/set
 ```
 
 Those are the supported effects:
-- GlowWorm
-- GlowWormWifi
 - bpm
+- fire
+- twinkle
 - rainbow
+- chase rainbow
 - solid rainbow
 - mixed rainbow
 - solid
+
+If you are using MQTT you can consider adding `Luciferin` to `Home Assistant` in one click via `MQTT Auto Discovery`. 
