@@ -17,5 +17,8 @@ When smoothing feature is enabled Luciferin slow down the capture framerate and 
 
 Inserted frames are computed using a linear interpolation between the starting frame and the ending one, in this way, the transition from one color to another is much more smooth.
 
+When using the smoothing feature you may notice that the Glow Worm Luciferin firmware consumes much more frames than what Firefly Luciferin produces.
+
 <img align="center" width="550" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/smoothing_framerate.jpg?raw=true">  
 
+This is completely normal since the computed frames are not counted in the capture pipeline.
