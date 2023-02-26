@@ -1,5 +1,4 @@
-LEDs can be grouped to smooth transitions between colors.  
-The more LEDs you group, the smoother the Bias Light effect will be. **Grouping LEDs afflicts precision**.
+LEDs can be grouped togheter, this is useful when you have a LED strip with too much LEDs.  
 
 <img align="center" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/groupleds.jpg?raw=true">  
   
