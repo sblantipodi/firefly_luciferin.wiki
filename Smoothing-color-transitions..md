@@ -11,3 +11,5 @@ NOTE: Smoothing feature controls the capture framerate, this is the reason why f
 
 ## How does it works? Linear interpolation with frame insertion.
 
+<img align="center" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linear_interpolation_frame_insertion.jpg?raw=true">  
+
