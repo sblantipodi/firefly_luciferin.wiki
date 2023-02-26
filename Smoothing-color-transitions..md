@@ -22,3 +22,4 @@ When using the smoothing feature you may notice that the Glow Worm Luciferin fir
 <img align="center" width="550" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/smoothing_framerate.jpg?raw=true">  
 
 This is completely normal since the computed frames are not counted in the capture pipeline.
+
