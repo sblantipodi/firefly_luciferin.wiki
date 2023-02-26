@@ -13,6 +13,7 @@ NOTE: Smoothing feature controls the capture framerate, this is the reason why f
 
 <img align="center" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linear_interpolation_frame_insertion.jpg?raw=true">  
 
-When smoothing feature is enabled Luciferin slow down the capture framerate and it starts inserting computed frames between the captured frames.
+When smoothing feature is enabled Luciferin slow down the capture framerate and it starts inserting computed frames between the captured frames.  
+
 Inserted frames are computed using a linear interpolation between the starting frame and the ending one.
 
