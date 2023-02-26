@@ -8,7 +8,7 @@
 [Color temperature and Gamma](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance)  
 [Color grading: HSL tuning](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning))  
 [RGB and RGBW support](https://github.com/sblantipodi/firefly_luciferin/wiki/RGB-and-RGBW-support)    
-[Group LEDs for smoother transitions](https://github.com/sblantipodi/firefly_luciferin/wiki/Group-LEDs-for-smoother-transitions)  
+[Group LEDs](https://github.com/sblantipodi/firefly_luciferin/wiki/Group-LEDs-for-smoother-transitions)  
 [Light effects](https://github.com/sblantipodi/firefly_luciferin/wiki/Light-effects)  
 [Eye care and night mode](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode)  
 [Supported GPIO and Baud Rate](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)  
