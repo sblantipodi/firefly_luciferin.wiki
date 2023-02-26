@@ -17,5 +17,5 @@ When smoothing feature is enabled Luciferin slow down the capture framerate and 
 
 Inserted frames are computed using a linear interpolation between the starting frame and the ending one, in this way, the transition from one color to another is much more smooth.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/smoothing_framerate.jpg?raw=true">  
+<img align="center" width="550" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/smoothing_framerate.jpg?raw=true">  
 
