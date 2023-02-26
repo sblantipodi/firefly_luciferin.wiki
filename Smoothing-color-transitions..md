@@ -15,5 +15,5 @@ NOTE: Smoothing feature controls the capture framerate, this is the reason why f
 
 When smoothing feature is enabled Luciferin slow down the capture framerate and it starts inserting computed frames between the captured frames.  
 
-Inserted frames are computed using a linear interpolation between the starting frame and the ending one.
+Inserted frames are computed using a linear interpolation between the starting frame and the ending one, in this way, the transition from one color to another is much more smooth.
 
