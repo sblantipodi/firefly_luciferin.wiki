@@ -5,4 +5,9 @@ this is particularly useful to reduce eye strain with contents that produces fas
 
 Higher levels will increase the smoothing effect but LEDs will be less responsive to quick changes.
 
-## How does it works?
+If you want the fastest responsiveness from your LEDs, please disable the smoothing features.
+
+NOTE: Smoothing feature controls the capture framerate, this is the reason why framerate option is disabled when smoothing is enabled.
+
+## How does it works? Linear interpolation with frame insertion.
+
