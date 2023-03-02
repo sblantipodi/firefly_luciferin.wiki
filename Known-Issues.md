@@ -8,4 +8,4 @@ To disable the Hardware-accelerated GPU Scheduler, change the following option:
 
 Settings App → System → Display → scroll down to Graphics Settings → Turn "Hardware-accelerated GPU scheduling" to Off.
 
-If you have an RTX4000 series GPU, you may want to leave it enabled since DLSS3 needs HAGS to work, RTX4000 series does not suffers from performance issue, if you have an RTX4000 GPU you can leave HAGS enabled.
+If you have an RTX4000 series GPU, you may want to leave HAGS enabled since DLSS3 needs HAGS to work, RTX4000 series does not suffers from performance issues, if you have an RTX4000 GPU you can leave HAGS enabled.
