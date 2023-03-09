@@ -1,11 +1,5 @@
 **If you want to increase performance in Windows 10/11, be sure to disable the [Windows Hardware GPU scheduler](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Issues#how-to-disable-windows-1011-hardware-gpu-scheduler).**
 
-## Why is it fast? What is the achievable framerate?
-Firefly Luciferin is written in Java using AWT's Robot class, Robots is the only way to screen capture using Java (without exotic libs).  
-With that thing you can almost never get above 5FPS (in 4K) because as you can see in the OpenJDK implementation, `robot.createScreenCapture()` is synchronized and the native calls it uses are pretty slow.  
-Fast enough for screenshots but too slow for screen capture. If one Robot can capture at about 5FPS, what about 2 Robots in a `multi threaded producer/consumer` environment?  
-What about adding `GPU Hardware Acceleration` to the mix?
-
 ## What is the Performance Impact on your System?
 Firefly Luciferin is a very optimized software and it has **nearly no impact on your system performance**.  
 By default Firefly Luciferin captures at 30FPS, if you want you can unlock the framerate.  
