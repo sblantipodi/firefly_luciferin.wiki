@@ -10,6 +10,6 @@ First and last LEDs are shown in orange.
 
 Test image also gives you access to other features such as:
 1) [**Editing Color Grading (Hue Saturation and Lightness tuning)**](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning)).
-2) **Latency Test**. This test animate the test image, color switches 
-
-helps you check if the latency between the image shown on your monitor and the color displayed on the led strip is acceptable to you. You can run this test at 10 different speed. This is also useful when choosing the right [smoothing](smoothing) level for your preferences.
+2) **Latency Test**. This test displays colors in rapid succession and helps you check if the latency between the image shown on your monitor and the color displayed on the led strip is acceptable to you. 
+Highering the framerate helps reducing the latency. You can run this test at 10 different speed. 
+This is also useful when choosing the right [smoothing](smoothing) level for your preferences.
