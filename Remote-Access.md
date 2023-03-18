@@ -39,10 +39,13 @@ Glow Worm Luciferin FULL firmware exposes a `Web Interface` to control your ligh
 
 <img align="center" width="750" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/web_interface.jpg?raw=true">  
 
-If you are on Windows or macOS you can access your device by pointing your browser to:  
+If you are on Windows, macOS or newer Android smartphones you can access your device by pointing your browser to:  
 http://your_device_name.local  
-If you are using Android you need to enter the IP address of your microcontroller, example:  
+another method is to use the IP address of your microcontroller, example:  
 http://192.168.1.82
+
+Web Interface exposes an `Auto save` button, if auto save is enabled, color and brightness information is stored into memory to retain this settings after reboot. If you change color often, **this can stress the small memory on your microcontroller**. In that case it is recommended to disable auto save.
+If you want to save only one color as default, please enable auto save, choose the desired color and then disable auto save.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/webinterfaceaccess.png?raw=true">
 
