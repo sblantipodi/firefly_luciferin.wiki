@@ -24,44 +24,47 @@ Please check what is the [best GPIO](https://github.com/sblantipodi/firefly_luci
 
 ### ESP8266 performance.
 
-| 100 LEDs           | FPS     |   
-| :---               | :----:  |   
-| **WiFi UDP GPIO2** | 240 FPS |   
-| **WiFi UDP GPIO3** | 250 FPS |   
-| **WiFi UDP GPIO5** | 220 FPS |    
-| **USB GPIO2**      | 85 FPS  |    
+| 100 LEDs           | FPS (RGB) | FPS (RGBW) |   
+| :---               |:---------:|:----------:|   
+| **WiFi UDP GPIO2** |  230 FPS  |  185 FPS   |   
+| **WiFi UDP GPIO3** |  255 FPS  |  225 FPS   |   
+| **WiFi UDP GPIO5** |  210 FPS  |  175 FPS   |    
+| **USB GPIO2**      |  145 FPS  |  115 FPS   |    
 
-| 300 LEDs           | FPS     |   
-| :---               | :----:  |   
-| **WiFi UDP GPIO2** | 70 FPS  |   
-| **WiFi UDP GPIO3** | 100 FPS |   
-| **WiFi UDP GPIO5** | 60 FPS  |    
-| **USB GPIO2**      | 30 FPS  |    
+| 300 LEDs           |   FPS   |  FPS   |   
+| :---               |:-------:|:------:|   
+| **WiFi UDP GPIO2** | 70 FPS  | 65 FPS |   
+| **WiFi UDP GPIO3** | 100 FPS | 75 FPS |   
+| **WiFi UDP GPIO5** | 65 FPS  | 60 FPS |    
+| **USB GPIO2**      | 45 FPS  | 40 FPS |    
 
-| 500 LEDs           | FPS     |   
-| :---               | :----:  |   
-| **WiFi UDP GPIO2** | 45 FPS  |   
-| **WiFi UDP GPIO3** | 60 FPS  |   
-| **WiFi UDP GPIO5** | 40 FPS  |   
-| **USB GPIO2**      | 20 FPS  |    
+| 500 LEDs           |  FPS   |  FPS   |   
+| :---               |:------:|:------:|   
+| **WiFi UDP GPIO2** | 45 FPS | 35 FPS |   
+| **WiFi UDP GPIO3** | 60 FPS | 45 FPS |   
+| **WiFi UDP GPIO5** | 45 FPS | 35 FPS |   
+| **USB GPIO2**      | 30 FPS | 25 FPS |    
 
-### ESP32 performance.  
+
+### ESP32 performance.    
 GPIO in use does not affect performance on ESP32. 
 
-| 100 LEDs           | FPS     |   
-| :---               | :----:  |   
-| **WiFi UDP**       | 300 FPS |   
-| **USB**            | 120 FPS |    
+| 100 LEDs           | FPS (RGB) | FPS (RGBW) |   
+| :---               |:---------:|:----------:|   
+| **WiFi UDP**       |  300 FPS  |  225 FPS   |   
+| **USB**            |  100 FPS  |   90 FPS   |    
 
-| 300 LEDs           | FPS     |   
-| :---               | :----:  |   
-| **WiFi UDP**       | 100 FPS  | 
-| **USB**            | 50 FPS  |    
+| 300 LEDs           |   FPS   |  FPS   |   
+| :---               |:-------:|:------:|   
+| **WiFi UDP**       | 105 FPS | 80 FPS | 
+| **USB**            | 10 FPS  | 10 FPS |    
     
-| 500 LEDs           | FPS     |   
-| :---               | :----:  |   
-| **WiFi UDP**       | 65 FPS  |  
-| **USB**            | 30 FPS  |    
+| 500 LEDs           |  FPS   |  FPS   |   
+| :---               |:------:|:------:|   
+| **WiFi UDP**       | 65 FPS | 50 FPS |  
+| **USB**            | 5 FPS  | 5 FPS  |    
+
+Note: USB tests has been done at 1.5 million baudrate on both ESP8266 and ESP32. Both microcontrollers uses CH340 UART chip.
 
 ## GPU Hardware Acceleration using Java Native Access 
 Screen capturing is pretty slow and very CPU intensive in Windows systems (Linux is much more efficient in this regard),
