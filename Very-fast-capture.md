@@ -31,14 +31,14 @@ Please check what is the [best GPIO](https://github.com/sblantipodi/firefly_luci
 | **WiFi UDP GPIO5** |  210 FPS  |  175 FPS   |    
 | **USB GPIO2**      |  145 FPS  |  115 FPS   |    
 
-| 300 LEDs           |   FPS   |  FPS   |   
+| 300 LEDs           |   FPS (RGB)   |  FPS (RGBW)   |   
 | :---               |:-------:|:------:|   
 | **WiFi UDP GPIO2** | 70 FPS  | 65 FPS |   
 | **WiFi UDP GPIO3** | 100 FPS | 75 FPS |   
 | **WiFi UDP GPIO5** | 65 FPS  | 60 FPS |    
 | **USB GPIO2**      | 45 FPS  | 40 FPS |    
 
-| 500 LEDs           |  FPS   |  FPS   |   
+| 500 LEDs           |  FPS (RGB)   |  FPS (RGBW)   |   
 | :---               |:------:|:------:|   
 | **WiFi UDP GPIO2** | 45 FPS | 35 FPS |   
 | **WiFi UDP GPIO3** | 60 FPS | 45 FPS |   
@@ -54,12 +54,12 @@ GPIO in use does not affect performance on ESP32.
 | **WiFi UDP**       |  300 FPS  |  225 FPS   |   
 | **USB**            |  100 FPS  |   90 FPS   |    
 
-| 300 LEDs           |   FPS   |  FPS   |   
+| 300 LEDs           |   FPS (RGB)   |  FPS (RGBW)   |   
 | :---               |:-------:|:------:|   
 | **WiFi UDP**       | 105 FPS | 80 FPS | 
 | **USB**            | 10 FPS  | 10 FPS |    
     
-| 500 LEDs           |  FPS   |  FPS   |   
+| 500 LEDs           |  FPS (RGB)   |  FPS (RGBW)   |   
 | :---               |:------:|:------:|   
 | **WiFi UDP**       | 65 FPS | 50 FPS |  
 | **USB**            | 5 FPS  | 5 FPS  |    
