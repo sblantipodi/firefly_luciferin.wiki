@@ -9,5 +9,7 @@ If this is the case you have 2 options to reset your Glow Worm Luciferin device 
 - Reboot the ESP three times. On every reboot Luciferin will turn the LEDs in a different color (Red, Green, Blu, Orange).
 - Once the LEDs are turned on in orange Luciferin will start a WiFi access point, connect to the Luciferin WiFi network using your PC or your phone.
 - Once connected to the Luciferin network, simply open a browser on [http://192.168.4.1](http://192.168.4.1).
--  Your Luciferin device can now be reset with new settings.
+- Your Luciferin device can now be reset with new settings.
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/7_webinstaller.png?raw=true">  
 
