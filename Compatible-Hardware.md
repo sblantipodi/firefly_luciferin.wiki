@@ -50,5 +50,5 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 ## Pre-build boards support
 Luciferin supports pre-build board like the [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/).  
 <img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">  
-
+DigUno board uses GPIO16 as default pin, so don't forget to [configure the GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) if you choose to use this board.
 
