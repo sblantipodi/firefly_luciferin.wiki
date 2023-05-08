@@ -5,3 +5,5 @@ The pull-up resistor is very common and you’ll see it in digital circuits all 
 </p>
 <br>
 Pull-up resistors are used to make sure you have a HIGH state on the input pin when the button is not pushed. Without one, your input will be floating, and you risk that the input randomly changes between HIGH and LOW as it picks up noise in the air.
+
+Luciferin uses GPIO 0 as default INPUT_PULLUP for the hardware button.
