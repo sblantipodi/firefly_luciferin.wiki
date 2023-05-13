@@ -22,7 +22,8 @@
 - Please install the firmware using the [web browser based installer](https://sblantipodi.github.io/glow_worm_luciferin) or if you prefer, you can 
   download the firmware from [here](https://github.com/sblantipodi/glow_worm_luciferin/releases) and then use your favourite flash tool.  
 **FULL firmware version adds support for remote control, if you flash FULL version you MUST configure** [WiFi](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access). With FULL firmware USB connection is optional.  
-**If you flash LIGHT firmware you MUST use USB cable**.  
+**If you flash LIGHT firmware you MUST use a USB cable**.  
+NOTE: Driving LEDs via WiFi is faster than USB and it is the recommended method if WiFi signal strength is good.
 
 ## Connect the LED strip to your microcontroller  
 

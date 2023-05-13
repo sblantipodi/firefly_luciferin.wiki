@@ -8,6 +8,12 @@ You can choose the type of the LED strip you are using from the settings.
 - **RGBW mixed (Brighter):** all four channels are used for white (high power consumption, maxed out brightness)  
 - **RGBW (RGB only):** white is reproducedonly by RGB components (white channel is not used)
 
+## How to change color order
+
+Luciferin supports various color order, color order can be changed on Firefly Luciferin `Devices` tab or via the [Web Interface](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access#luciferin-web-interface).
+
+<img align="center" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_order.jpg?raw=true">
+
 ## LED Strip WS2812B/SK6812 5V
 Luciferin supports RGB and RGBW strips. 60 LEDs per meter is generally bright enough for most applications and does not require a lot of power.
 

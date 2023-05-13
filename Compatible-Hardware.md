@@ -1,8 +1,8 @@
 [**Glow Worm Luciferin**](https://github.com/sblantipodi/glow_worm_luciferin) is a firmware designed for **ESP8266/ESP32 microcontrollers**.  
 **ESP8266 is the recommended microcontroller for Luciferin**, it's cheap, it's fast, it's small, it has enough memory and built in WiFi, its ecosystem is generally more mature than other microcontrollers.  
 If you want to use another microcontroller you can build your own firmware.  
-Wemos and Lolin D1 Mini microcontrollers are premium ones and can handle 1 million baud rate without problems, cheaper D1 Minis aren't able to handle that speed.  
- 
+Wemos and Lolin D1 Mini microcontrollers are premium ones and can handle 1 million baud rate without problems, cheaper D1 Minis aren't able to handle that speed.
+
 ## Lolin D1 Mini ESP8266
 |  LOLIN               |  ESP8266 D1 Mini               |
 |----------------------|--------------------------------|
@@ -18,7 +18,7 @@ A mini wifi board with 4MB flash based on ESP-8266EX.
 A wifi&bluetooth board based ESP-32.
 
 **ESP32-S2 and ESP32-C3 support coming soon.**
-  
+
 Thanks to [Arduino Boostrapper](https://github.com/sblantipodi/arduino_bootstrapper) it can run on a lot of devices but if you want to run of a different board than ESP8266/ESP32, you need to manually compile the firmware.
 
 ## LED Strip WS2812B/SK6812 5V
@@ -48,7 +48,12 @@ Note: If you want to use the FULL firmware without using a USB cable you need to
 If you don't want to design your own PCB and you have a soldering iron, you might find [Luciferin's official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB) interesting.
 
 ## Pre-build boards support
-Luciferin supports pre-build board like the [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/).  
-<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">  
-DigUno board uses GPIO16 as default pin, so don't forget to [configure the GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) if you choose to use this board.
+Luciferin supports pre-build boards like [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/)
+and [QuinLED dig2go](https://quinled.info/quinled-dig2go/).
+
+| [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/)                                                                                                    | [QuinLED dig2go](https://quinled.info/quinled-dig2go/)                                                                                                    |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">](https://quinled.info/pre-assembled-quinled-dig-uno/) | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dig2go.jpg?raw=true">](https://quinled.info/quinled-dig2go/) | 
+
+DigUno and Dig2Go board uses GPIO16 as default pin, so don't forget to [configure the GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) if you choose to use this board.
 

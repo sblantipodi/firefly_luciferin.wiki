@@ -20,25 +20,26 @@ If you have more than one `Glow Worm Luciferin` device, the entity will contain 
 
 Here are the entities you'll find in your `Home Assistant` setup:
 
-| Entity     | Description                                                                                               |
-|------------|-----------------------------------------------------------------------------------------------------------|
-| `light.glow_worm_luciferin` | Turn on/off light, change color and brightness.                                                           | 
-| `select.luciferin_effect_selector` | Choose your preferred effect.                                                                             |
-| `select.luciferin_aspect_ratio` | Switch aspect ratio between Fullscreen, Pillarbox, Letterbox, Auto.                                       |
-| `select.luciferin_gamma` | Choose the preferred gamma.                                                                               |
-| `number.luciferin_white_temp` | Choose white temperature.                                                                                 |
-| `button.reboot_glow_worm_luciferin` | Reboot Glow Worm device.                                                                                  |
-| `sensor.glow_worm_luciferin_version` | Glow Worm Luciferin version.                                                                              |
-| `sensor.luciferin_number_of_leds` | Number of LEDs in use on the Glow Worm Luciferin device.                                                  |
-| `sensor.luciferin_gpio` | GPIO in use on the Glow Worm Luciferin device.                                                            |
-| `sensor.luciferin_wifi` | Glow Worm Luciferin WiFi signal strength.                                                                 |
-| `sensor.last_update_glow_worm_luciferin` | This sensor shows you the last time Glow Worm device was sighted. Useful to check if the device is alive. |
-| `sensor.firefly_luciferin_producing` | Firefly Luciferin screen capture framerate (FPS).                                                         |
-| `sensor.firefly_luciferin_consuming` | Firefly Luciferin throughput, it shows how fast Luciferin is sending data to the Glow Worm device. (FPS)  |
-| `sensor.glow_worm_luciferin_consuming` | It shows how fast Glow Worm Luciferin is processing the received data. (FPS)                              |
-| `sensor.luciferin_ldr` | It shows the reading of the LDR from 0% to 100%. (Room brightness)                                        |
-| `switch.luciferin_bias_light` | Start and stop the screen capture on Firefly Luciferin.                                                   |
-
+| Entity     | Description                                                                                                        |
+|------------|--------------------------------------------------------------------------------------------------------------------|
+| `light.glow_worm_luciferin` | Turn on/off light, change color and brightness.                                                                    | 
+| `select.luciferin_effect_selector` | Choose your preferred effect.                                                                                      |
+| `select.luciferin_color_mode` | Choose between RGB, RGBW, RGBW mixed (Brighter), RGBW (RGB only) mode.                                            |
+| `select.luciferin_aspect_ratio` | Switch aspect ratio between Fullscreen, Pillarbox, Letterbox, Auto.                                                |
+| `select.luciferin_gamma` | Choose the preferred gamma.                                                                                        |
+| `select.luciferin_smoothing_level` | Higher levels will smooth transitions from one color to another but LEDs will be less responsive to quick changes. |
+| `number.luciferin_white_temp` | Choose white temperature.                                                                                          |
+| `button.reboot_glow_worm_luciferin` | Reboot Glow Worm device.                                                                                           |
+| `sensor.glow_worm_luciferin_version` | Glow Worm Luciferin version.                                                                                       |
+| `sensor.luciferin_number_of_leds` | Number of LEDs in use on the Glow Worm Luciferin device.                                                           |
+| `sensor.luciferin_gpio` | GPIO in use on the Glow Worm Luciferin device.                                                                     |
+| `sensor.luciferin_wifi` | Glow Worm Luciferin WiFi signal strength.                                                                          |
+| `sensor.last_update_glow_worm_luciferin` | This sensor shows you the last time Glow Worm device was sighted. Useful to check if the device is alive.          |
+| `sensor.firefly_luciferin_producing` | Firefly Luciferin screen capture framerate (FPS).                                                                  |
+| `sensor.firefly_luciferin_consuming` | Firefly Luciferin throughput, it shows how fast Luciferin is sending data to the Glow Worm device. (FPS)           |
+| `sensor.glow_worm_luciferin_consuming` | It shows how fast Glow Worm Luciferin is processing the received data. (FPS)                                       |
+| `sensor.luciferin_ldr` | It shows the reading of the LDR from 0% to 100%. (Room brightness)                                                 |
+| `switch.luciferin_bias_light` | Start and stop the screen capture on Firefly Luciferin.                                                            |
 
 ![SCREENSHOT](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/HA_mobile_client_screenshot.jpg?raw=true)
 

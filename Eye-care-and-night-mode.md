@@ -36,3 +36,5 @@ Peak brightness limiter can be used without an LDR, this feature limits peak bri
 To enable `Peak brightness limit` just go to Settings, click the `Eye Care label`, a popup dialog will appear, select the peak brightness limit you prefer.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/peak_brightness.jpg?raw=true">  
+
+If you want to reduce the eye strain even more, please have a look at the [Smoothing feature that uses Linear Interpolation with Frame Insertion](https://github.com/sblantipodi/firefly_luciferin/wiki/Smoothing-color-transitions).
