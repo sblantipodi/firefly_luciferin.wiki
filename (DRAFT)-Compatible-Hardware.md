@@ -1,0 +1,62 @@
+[**Glow Worm Luciferin**](https://github.com/sblantipodi/glow_worm_luciferin) is a firmware designed for **ESP8266/ESP32 microcontrollers**.  
+**ESP8266/ESP32 are the recommended microcontrollers for Luciferin**.
+If you want to use another microcontroller you can build your own firmware.  
+D1 Mini format is compatible with the [Luciferin Official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB).
+
+These are some microcontrollers that are fully tested with Luciferin.
+
+## Lolin D1 Mini ESP8266
+| LOLIN ESP8266 D1 Mini | LOLIN ESP8266 D1 Mini Lite |
+|----------------------|--------------------------------|
+|<a href="https://www.wemos.cc"><img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/d1_mini_v4.0.0_1_16x16.png"></a>|<a href="https://www.wemos.cc"><img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/d1_mini_lite_v1.0.0_1_16x16.jpg"></a>|
+
+A mini wifi board with 4MB flash based on ESP-8266EX.
+
+## ESP32
+|  Lolin ESP32 D32     |  TinyPICO ESP32                |
+|----------------------|--------------------------------|
+|<a href="https://www.wemos.cc"><img width="400" src="https://docs.wemos.cc/en/latest/_images/d32_v1.0.0_1_16x16.jpg"></a>|<a href="https://www.tinypico.com/"><img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/tinypico.jpg"></a>|  
+
+## ESP32-C3, ESP32-S2, ESP32-S3
+| Lolin ESP32-C3 | Lolin ESP32-S2 | Lolin ESP32-S3 |
+|----------------------|----------------------|----------------------|
+|<a href="https://www.wemos.cc"><img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/c3_mini_v2.1.0_1_16x16.jpg"></a>|<a href="https://www.wemos.cc"><img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/s2_mini_v1.0.0_1_16x16.jpg"></a>|<a href="https://www.wemos.cc"><img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/s3_mini_v1.0.0_1_16x16.jpg"></a>|  
+
+Thanks to [Arduino Boostrapper](https://github.com/sblantipodi/arduino_bootstrapper) it can run on a lot of devices but if you want to run of a different board than ESP8266/ESP32, you need to manually compile the firmware.
+
+## LED Strip WS2812B/SK6812 5V
+Luciferin supports RGB and RGBW strips. 60 LEDs per meter is generally bright enough for most applications and does not require a lot of power.
+
+<img width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ledstrip.jpg?raw=true">
+
+[WS2812B RGB 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20200731160829&origin=y&SearchText=WS2812B+5v) | [SK6812 RGBW 5V LED strip](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20220318143945&SearchText=SK6812B+5v)
+
+You can learn how to configure Luciferin for RGB or RGBW strip [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance).
+
+## Power supply for the LED strip
+You need to buy a [power supply](https://it.aliexpress.com/wholesale?catId=0&initiative_id=SB_20200731160904&SearchText=5v+power+supply) capable of powering all the LEDs you want. For 60 LEDs a power supply of at least 5V/3A it's recommended, for 120 LEDs you need a 5V/6A power supply, do your math here.
+A bigger power supply generally works better and runs less hot than a smaller one. **Don't undersize the power supply**.
+
+## Simple schematic
+![CIRCUITS](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/ambilight_bb.png)
+**FULL firmware version adds suppmaddaort for remote control, if you flash FULL version you MUST configure** [WiFi and MQTT](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access). With FULL firmware USB connection is optional.  
+**If you flash LIGHT firmware you MUST use USB cable**.  
+Note: If you want to use the FULL firmware without using a USB cable you need to connect the 5V microcontroller's PIN to the power supply.
+
+## Luciferin Official PCB
+
+<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg?raw=true">
+<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/pre_after.jpg?raw=true">
+
+If you don't want to design your own PCB and you have a soldering iron, you might find [Luciferin's official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB) interesting.
+
+## Pre-build boards support
+Luciferin supports pre-build boards like [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/)
+and [QuinLED dig2go](https://quinled.info/quinled-dig2go/).
+
+| [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/)                                                                                                    | [QuinLED dig2go](https://quinled.info/quinled-dig2go/)                                                                                                    |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">](https://quinled.info/pre-assembled-quinled-dig-uno/) | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dig2go.jpg?raw=true">](https://quinled.info/quinled-dig2go/) | 
+
+DigUno and Dig2Go board uses GPIO16 as default pin, so don't forget to [configure the GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) if you choose to use this board.
+
