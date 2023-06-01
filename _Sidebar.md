@@ -27,12 +27,12 @@
 - [Update management](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-update-management)  
 - [Linux support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support)  
 - [Using the Access Point](https://github.com/sblantipodi/firefly_luciferin/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point)
-- [Known issues](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Issues)  
 - [Home Assistant integration](https://github.com/sblantipodi/firefly_luciferin/wiki/Home-Automation-configs)
 
 ### How to get help
 - [Discord server](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-Discord-server)  
 - [YouTube videos](https://github.com/sblantipodi/firefly_luciferin/wiki/YouTube-Videos)  
+- [Known issues](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Issues)  
 
 ### Contribution
 - [Help improve translations](https://github.com/sblantipodi/firefly_luciferin/wiki/Translations)
