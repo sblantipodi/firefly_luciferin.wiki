@@ -1,27 +1,32 @@
-[**Glow Worm Luciferin**](https://github.com/sblantipodi/glow_worm_luciferin) is a firmware designed for **ESP8266/ESP32 microcontrollers**.  
-**ESP8266 is the recommended microcontroller for Luciferin**, it's cheap, it's fast, it's small, it has enough memory and built in WiFi, its ecosystem is generally more mature than other microcontrollers.  
+[**Glow Worm Luciferin**](https://github.com/sblantipodi/glow_worm_luciferin) is a firmware designed for **ESP microcontrollers**.  
+
+**ESP8266, ESP32, ESP32-C3, ESP32-S2, ESP32-S3 are fully supported**.  
+
 If you want to use another microcontroller you can build your own firmware.  
-Wemos and Lolin D1 Mini microcontrollers are premium ones and can handle 1 million baud rate without problems, cheaper D1 Minis aren't able to handle that speed.
+D1 Mini format is compatible with the [Luciferin Official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB).
+
+These are some microcontrollers that are fully tested with Luciferin.
 
 ## Lolin D1 Mini ESP8266
-|  LOLIN               |  ESP8266 D1 Mini               |
-|----------------------|--------------------------------|
-|<a href="https://www.wemos.cc/en/latest/d1/d1_mini.html"><img width="400" src="https://github.com/wemos/docs/raw/master/docs/en/_static/boards/d1_mini_v3.1.0_1_16x16.jpg"></a>|<a href="https://www.wemos.cc/en/latest/d1/d1_mini.html"><img width="400" src="https://github.com/wemos/docs/raw/master/docs/en/_static/boards/d1_mini_v3.1.0_2_16x16.jpg"></a>|
+| LOLIN ESP8266 D1 Mini | LOLIN ESP8266 D1 Mini Lite                                                                                                                                                 |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|<a href="https://www.wemos.cc"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/d1_mini_v4.0.0_1_16x16.png"></a>| <a href="https://www.wemos.cc"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/d1_mini_lite_v1.0.0_1_16x16.jpg"></a> |
 
 A mini wifi board with 4MB flash based on ESP-8266EX.
 
 ## ESP32
-|  Lolin ESP32 D32     |  TinyPICO ESP32                |
-|----------------------|--------------------------------|
-|<a href="https://docs.wemos.cc/en/latest/d32/d32.html"><img width="400" src="https://docs.wemos.cc/en/latest/_images/d32_v1.0.0_1_16x16.jpg"></a>|<a href="https://www.tinypico.com/"><img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/tinypico.jpg"></a>|  
+|  Lolin ESP32 D32     | TinyPICO ESP32                                                                                                                                               |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|<a href="https://www.wemos.cc"><img width="400" src="https://docs.wemos.cc/en/latest/_images/d32_v1.0.0_1_16x16.jpg"></a>| <a href="https://www.tinypico.com/"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/tinypico.jpg"></a> |  
 
-A wifi&bluetooth board based ESP-32.
-
-**ESP32-S2 and ESP32-C3 support coming soon.**
+## ESP32-C3, ESP32-S2, ESP32-S3
+| Lolin ESP32-C3                                                                                                                                                        | Lolin ESP32-S2                                                                                                                                                        | Lolin ESP32-S3                                                                                                                                                        |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| <a href="https://www.wemos.cc"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/c3_mini_v2.1.0_1_16x16.jpg"></a> | <a href="https://www.wemos.cc"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/s2_mini_v1.0.0_1_16x16.jpg"></a> | <a href="https://www.wemos.cc"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/s3_mini_v1.0.0_1_16x16.jpg"></a> |  
 
 Thanks to [Arduino Boostrapper](https://github.com/sblantipodi/arduino_bootstrapper) it can run on a lot of devices but if you want to run of a different board than ESP8266/ESP32, you need to manually compile the firmware.
 
-## LED Strip WS2812B/SK6812 5V
+## LED Strip WS2812B/SK6812/APA102/SK9812 5V
 Luciferin supports RGB and RGBW strips. 60 LEDs per meter is generally bright enough for most applications and does not require a lot of power.
 
 <img width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ledstrip.jpg?raw=true">

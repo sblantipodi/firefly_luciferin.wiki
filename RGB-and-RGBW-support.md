@@ -10,7 +10,7 @@ You can choose the type of the LED strip you are using from the settings.
 
 ## How to change color order
 
-Luciferin supports various color order, color order can be changed on Firefly Luciferin `Devices` tab or via the [Web Interface](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access#luciferin-web-interface).
+Luciferin supports `GRB, RGB, BRG, RBG, BGR, GBR` color order, it can be changed on Firefly Luciferin `Devices` tab or via the [Web Interface](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access#luciferin-web-interface).
 
 <img align="center" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_order.jpg?raw=true">
 
