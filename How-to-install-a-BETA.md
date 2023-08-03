@@ -1,4 +1,4 @@
-Installing a BETA is not recommended unless you are explicitly want to try a new feature.
+**Installing a BETA is not recommended unless you are explicitly want to try a new feature.**
 
 To install a new BETA you need to do the following:
 1) `Uninstall current Firefly Luciferin software` from your PC.  
