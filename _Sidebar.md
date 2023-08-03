@@ -41,4 +41,5 @@
 ### Tech corner
 - [Build process](https://github.com/sblantipodi/firefly_luciferin/wiki/Manual-build-process) 
 - [Debug](https://github.com/sblantipodi/firefly_luciferin/wiki/Debug)
+- [Use BETA version](https://github.com/sblantipodi/firefly_luciferin/wiki/How-to-install-a-BETA)  
 - [Why is it FAST?](https://github.com/sblantipodi/firefly_luciferin/wiki/Very-fast-capture)
