@@ -1,4 +1,4 @@
-Luciferin supports **RGB strips** (WS2812B) and **RGBW strips** (SK6812).  
+Luciferin supports **RGB strips** and **RGBW strips** (WS2812B,SK6812,APA102,SK9812).  
 You can choose the type of the LED strip you are using from the settings.
 
 <img align="center" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/luciferin_rgb_rgbw.png?raw=true">  
