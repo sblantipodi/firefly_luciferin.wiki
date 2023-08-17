@@ -30,6 +30,7 @@ Satellites will be added to the satellites table.
 Click Ok and you're done.
 
 Satellites works on **Full firmware only and requires WiFi**.  
-Luciferin can handle as much satellites as you want **with no additional performance cost**.
+Luciferin can handle as much satellites as you want **with no additional performance cost**.  
+
 Once satellites has been configured, screen capture begins after all satellites have been engaged by the software.
 
