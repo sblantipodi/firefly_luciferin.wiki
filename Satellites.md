@@ -14,6 +14,6 @@ for example for a left or right channel.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/satellite_2.jpg?raw=true">  
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/sat1.jpg?raw=true">  
+<img align="center" width="650" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/sat1.jpg?raw=true">  
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/sat2.jpg?raw=true">  
+<img align="center" width="650" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/sat2.jpg?raw=true">  
