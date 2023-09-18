@@ -13,6 +13,7 @@ Download and update takes place automatically.
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/downloading.jpg?raw=true">
 
 ## Full firmware
+When Firefly Luciferin starts it searches for firmware updates, if there is an update Firefly Luciferin updates all the connected devices automatically.
 If you have multiple GlowWorm Luciferin devices connected to Firefly Luciferin PC software, all devices are updated in one shot.  
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/new_version.jpg?raw=true">
