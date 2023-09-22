@@ -62,7 +62,7 @@ GPIO in use does not affect performance on ESP32.
 | 500 LEDs           |  FPS (RGB)   |  FPS (RGBW)   |   
 | :---               |:------:|:------:|   
 | **WiFi UDP**       | 65 FPS | 50 FPS |  
-| **USB**            | 5 FPS  | 5 FPS  |    
+| **USB**            | 40 FPS  | 40 FPS  |    
 
 Note: USB tests has been done at 1.5 million baudrate on both ESP8266 and ESP32. Both microcontrollers uses CH340 UART chip.
 
