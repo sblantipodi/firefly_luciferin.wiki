@@ -12,5 +12,4 @@ Once the BETA switches to the stable version, Luciferin will continue to use the
 
 ----
 
-If you want to manually update to a BETA firmware, you can install the new BETA Glow Worm Luciferin firmware using [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin).  
-_To install the BETA firmware you need to select the "BETA Version" in the drop down menu on the web installer page instead of the default "Latest stable version"._
+If you want to manually update to a BETA firmware, you can install the new BETA Glow Worm Luciferin firmware using [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin). _To install the BETA firmware you need to select the "BETA Version" in the drop down menu on the web installer page instead of the default "Latest stable version"._
