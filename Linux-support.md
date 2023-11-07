@@ -50,4 +50,12 @@ On the next login / boot `Luciferin` will start automatically
 
 <sub>(Thanks to @patrick-blom for this Wiki page)</sup>
 
+## Luciferin supports Wayland
+
+If you use Wayland you must use the PIPEWIREXDG capture method,  
+XIMAGESRC instead.
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/wayland.png?raw=true">  
+
+
 
