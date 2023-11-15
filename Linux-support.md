@@ -57,6 +57,7 @@ XIMAGESRC instead.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/wayland.png?raw=true">  
 
+## NVIDIA CUDA
 If you are using an `NVIDIA GPU` you can use the CUDA specific pipeline implemented in the `XIMAGESRC (NVIDIA)` and `PIPEWIREXDG (NVIDIA)` capture methods.  
 If you want to use NVIDIA CUDA you need to have a capable GPU and you need [additional libs from GStreamer](https://gstreamer.freedesktop.org/documentation/installing/on-linux.html?gi-language=c).
 
