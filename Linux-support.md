@@ -55,7 +55,7 @@ On the next login / boot `Luciferin` will start automatically
 If you use Wayland you must use the PIPEWIREXDG capture method,  
 XIMAGESRC instead.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linuxpipelins.jpg?raw=true">  
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linuxpipelines.jpg?raw=true">  
 
 ## NVIDIA CUDA
 
