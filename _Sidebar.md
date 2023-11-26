@@ -12,6 +12,7 @@
 - [How to set up multiple monitors](https://github.com/sblantipodi/firefly_luciferin/wiki/Multi-monitor-support)
 - [Power saving features](https://github.com/sblantipodi/firefly_luciferin/wiki/Power-saving-features)  
 - [Hardware button](https://github.com/sblantipodi/firefly_luciferin/wiki/Hardware-Button)
+- [Surround lighting with satellites](https://github.com/sblantipodi/firefly_luciferin/wiki/Surround-lighting-with-satellites)
 
 ### Features
 - [Color temperature and Gamma](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance)
@@ -25,6 +26,7 @@
 - [Group LEDs](https://github.com/sblantipodi/firefly_luciferin/wiki/Group-LEDs)
 - [Test image and latency test](https://github.com/sblantipodi/firefly_luciferin/wiki/Test-image-and-latency-test)
 - [Update management](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-update-management)  
+- [Static IP and auto discovery](https://github.com/sblantipodi/firefly_luciferin/wiki/Static-IP-and-auto-discovery)  
 - [Linux support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support)  
 - [Using the Access Point](https://github.com/sblantipodi/firefly_luciferin/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point)
 - [Home Assistant integration](https://github.com/sblantipodi/firefly_luciferin/wiki/Home-Automation-configs)
