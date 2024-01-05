@@ -8,11 +8,11 @@ D1 Mini format is compatible with the [Luciferin Official PCB](https://github.co
 These are some microcontrollers that are fully tested with Luciferin.
 
 ## Lolin D1 Mini ESP8266
-| LOLIN ESP8266 D1 Mini | LOLIN ESP8266 D1 Mini Lite                                                                                                                                                 |
+| LOLIN ESP8266 D1 Mini | LOLIN ESP8266 D1 Mini Pro                                                                                                                                 |
 |----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|<a href="https://www.wemos.cc"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/d1_mini_v4.0.0_1_16x16.png"></a>| <a href="https://www.wemos.cc"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/d1_mini_lite_v1.0.0_1_16x16.jpg"></a> |
+|<a href="https://www.wemos.cc"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/d1_mini_v4.0.0_1_16x16.png"></a>| <a href="https://www.wemos.cc"><img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/d1_mini_pro_v2.0.0_1_16x16.jpg"></a> |
 
-A mini wifi board with 4MB flash based on ESP-8266EX.
+A mini wifi board with 4MB flash based on ESP-8266.
 
 ## ESP32
 |  Lolin ESP32 D32     | TinyPICO ESP32                                                                                                                                               |
