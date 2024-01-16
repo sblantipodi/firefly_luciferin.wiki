@@ -51,7 +51,7 @@ On the next login / boot `Luciferin` will start automatically
 <sub>(Thanks to @patrick-blom for this Wiki page)</sup>
 
 ## Firewall
-If you are using full firmware Luciferin uses various ports for devices autodiscovery.
+If you are using the full firmware, Luciferin uses various ports for devices auto discovery.
 If Firefly Luciferin does not find your Glow Worm device, you may need to open this ports on your Firewall:
 - 4210
 - 5001
