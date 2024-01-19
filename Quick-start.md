@@ -47,7 +47,7 @@ If you don't want to design your own PCB you may look at the [compatible hardwar
  
 ![Luciferin](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/settings_screen.png?raw=true)
 
-- Connect a USB cable to your ESP, double click the tray icon of the `Firefly Luciferin` software and **enjoy your bias lighting system**. If you don't want to connect a USB cable you need to continue reading the Wiki for  [MQTT/Wireless configuration](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access).  
+- Connect a USB cable to your ESP, double click the tray icon of the `Firefly Luciferin` software and **enjoy your bias lighting system**. If you don't want to connect a USB cable or you want to use WiFi, you need to continue reading the Wiki for  [MQTT/Wireless configuration](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access).  
 **NOTE: By defaults Glow Worm Luciferin firmware is able drive 100 LED, once you start the `Bias Light` effect, Firefly Luciferin program the firmware with the number od LEDs you configured in the "LEDs config" tab.** 
  
 ## Want to use it as a lamp, control it remotely, apply special effects to the LED strip, connect it via Home Assistant or OpenHAB?
