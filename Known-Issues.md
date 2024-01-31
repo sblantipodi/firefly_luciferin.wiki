@@ -1,3 +1,7 @@
+## DRM (Netflix, Disney Plus, Amazon Prime Video)
+DRM protection prevents Luciferin from capturing the screen.  
+To workaround the problem you can disable `Hardware acceleration` in your browser.
+
 ## How To Disable Windows 10/11 Hardware GPU Scheduler
 The new Windows 10/11 Hardware-accelerated GPU Scheduler ("HAGS") is a new system feature added with Windows 10 version 2004.
 It is available only for specific graphics cards and requires up-to-date drivers.
@@ -10,7 +14,5 @@ To disable the Hardware-accelerated GPU Scheduler, change the following option:
 
 If you have an RTX4000 series GPU, you may want to leave HAGS enabled since DLSS3 needs HAGS to work, RTX4000 series does not suffers from performance issues, if you have an RTX4000 GPU you can leave HAGS enabled.
 
-## DRM (Netflix, Disney Plus, Amazon Prime Video)
-DRM protection prevents Luciferin from capturing the screen.  
-To workaround the problem you can disable `Hardware acceleration` in your browser.
+
 
