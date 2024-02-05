@@ -10,7 +10,7 @@ If you want to use your custom GStreamer SDK you need:
 - GStreamer system plugins
 - GStreamer system plugins for capturing
 
-Wix Toolset binaries is in `/wix311-binaries/` folder.
+Wix Toolset binaries is in `/build_tools/wixtools` folder, add it to the path if you want to create the binaries under Windows using jpackage.
 
 ## Build from source
 - Simply git clone the project.
@@ -23,8 +23,6 @@ Generated jar is executable.
 ## Create binary installer for Windows/Linux
 To create the binary installer, simply run:
 #### For Windows
-`cd wix311-binaries`  
-
 `jpackage -i ./target --type exe --main-class org.dpsoftware.JavaFXStarter --main-jar FireflyLuciferin-jar-with-dependencies.jar --icon ./data/img/luciferin_logo.ico --win-menu --win-menu-group Ambilight --copyright "Davide Perini" --name "Firefly Luciferin"  --vendor DPsoftware --win-dir-chooser --win-shortcut --win-per-user-install --win-shortcut --win-shortcut-prompt --java-options "-XX:+UseZGC -Xms64m -Xmx1024m"`  
 
 #### For Linux
