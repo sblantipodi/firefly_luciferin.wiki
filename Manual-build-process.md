@@ -17,7 +17,8 @@ Wix Toolset binaries is in `/wix311-binaries/` folder.
 - mvn clean
 - mvn package  
 
-Maven will create a `FireflyLuciferin-jar-with-dependencies.jar` that will be bundled with the installer. Generated jar is executable.
+Maven will create a `FireflyLuciferin-jar-with-dependencies.jar` that will be bundled with the installer.  
+Generated jar is executable.
 
 ## Create binary installer for Windows/Linux
 To create the binary installer, simply run:
