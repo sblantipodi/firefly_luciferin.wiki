@@ -1,4 +1,4 @@
-It may happen that you changed your WiFi/MQTT password and Glow Worm Luciferin devie stops responding because it can't connect to the network anymore.
+It may happen that you changed your WiFi/MQTT password and Glow Worm Luciferin device stops responding because it can't connect to the network anymore.
 
 If this is the case you have 2 options to reset your Glow Worm Luciferin device and set a new password.
 1) Connect an USB cable to the ESP and reinstall the firmware using the [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin/).
