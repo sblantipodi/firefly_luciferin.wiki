@@ -6,7 +6,7 @@ Thanks to the MQTT protocol **Luciferin** can be easily integrated into your pre
 <img align="center" width="1000" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ha_luciferin.jpg?raw=true">
 
 Once `Firefly Luciferin` is up and running please follow the steps below.
-- `Settings` -> `WiFi/MQTT tab` -> `MQTT discovery topic`
+- `Settings` -> `Network tab` -> `MQTT discovery topic`
 - Click the `✔` button
 
 Entities will be automatically added to `Home Assistant` via MQTT Auto Discovery.  

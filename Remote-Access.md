@@ -1,4 +1,4 @@
-## Configure WiFi and MQTT on Glow Worm Luciferin FULL firmware using the Web Installer
+## Configure WiFi, Ethernet, MQTT on Glow Worm Luciferin FULL firmware using the Web Installer
 
 Luciferin Web Installer is available [here](https://sblantipodi.github.io/glow_worm_luciferin).  
 
@@ -16,8 +16,9 @@ If you entered wrong credentials, please reinstall the firmware and select "eras
   
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/5_webinstaller.png?raw=true">  
   
-**MQTT is optional but if you want to use MQTT**, you must enable MQTT on the Web Interface settings. 
-Click visit device. Once landed on the Web Interface, click the three lines button on the top right to access the firmware settings. 
+Click visit device. Once landed on the Web Interface, click the three lines button on the top right to access the firmware settings.  
+**MQTT is optional but if you want to use MQTT**, you must enable MQTT on the Web Interface settings.   
+If you are using an [ethernet device](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware#ethernet-devices) in this page you can enable Ethernet.  
   
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/7_webinstaller.png?raw=true">  
   
@@ -26,7 +27,7 @@ There is an alternative way to configure the firmware for people who don't want 
 ## Configure Firefly Luciferin for FULL firmware
 
 You can download Firefly Luciferin [here](https://github.com/sblantipodi/firefly_luciferin/releases).  
-**If you are using the FULL firmware**, you need to enable `FULL firmware` in the `Firefly Luciferin` settings, `WiFi/MQTT` tab, enabling MQTT is optional.  
+**If you are using the FULL firmware**, you need to enable `FULL firmware` in the `Firefly Luciferin` settings, `Network` tab, enabling MQTT is optional.  
 **If you want to use MQTT, both Firefly and Glow Worm must be configured to use MQTT. If you don't want to use MQTT, please disable MQTT on both Firefly and Glow Worm.**
 Note: Once Firefly Luciferin is properly paired with a Glow Worm device, any changes made in Firefly are automatically transferred to the Glow Worm device.
 

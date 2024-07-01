@@ -1,7 +1,7 @@
 ### Basics
 - [Quick Start](https://github.com/sblantipodi/firefly_luciferin/wiki/Quick-start)  
 - [Installers and binaries](https://github.com/sblantipodi/firefly_luciferin/wiki/Installers-and-binaries)  
-- [Remote access (HTTP/MQTT/Web Interface)](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)  
+- [Remote access (Web Interface/HTTP/MQTT/Ethernet)](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)  
 
 ### Hardware support
 - [Compatible hardware](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware)
