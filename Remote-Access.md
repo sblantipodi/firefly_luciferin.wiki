@@ -30,6 +30,7 @@ You can download Firefly Luciferin [here](https://github.com/sblantipodi/firefly
 **If you are using the FULL firmware**, you need to enable `FULL firmware` in the `Firefly Luciferin` settings, `Network` tab, enabling MQTT is optional.  
 **If you want to use MQTT, both Firefly and Glow Worm must be configured to use MQTT. If you don't want to use MQTT, please disable MQTT on both Firefly and Glow Worm.**
 Note: Once Firefly Luciferin is properly paired with a Glow Worm device, any changes made in Firefly are automatically transferred to the Glow Worm device.
+Wireless Stream is the recommended setting and it's generally faster than USB.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/enable_wifi.jpg?raw=true">  
 
