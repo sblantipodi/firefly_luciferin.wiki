@@ -2,7 +2,7 @@
 
 You can easily adapt a 16: 9 video on a 21: 9 monitor by using the specific function. 
 
-<img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/asect_ratio.png?raw=true">  
+<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/asect_ratio.png?raw=true">  
 
 You can change your preferred aspect ratio via the settings menu:  
 

@@ -1,6 +1,6 @@
 LEDs can be grouped togheter, this is useful when you have a LED strip with too much LEDs.  
 
-<img align="center" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/groupleds.jpg?raw=true">  
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/groupleds.jpg?raw=true">  
   
 Luciferin offers a dynamically generated test image to test the LEDs behind your monitor. This is the result with no grouping.  
   

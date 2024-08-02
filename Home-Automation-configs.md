@@ -12,7 +12,7 @@ Once `Firefly Luciferin` is up and running please follow the steps below.
 Entities will be automatically added to `Home Assistant` via MQTT Auto Discovery.  
 You can customize the `MQTT discovery topic` or use the default one for `Home Assistant`. 
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ha_integration_auto.jpg?raw=true">  
+<img align="center" width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ha_integration_auto.jpg?raw=true">  
 
 As soon as you click the button, all the entities will be available in `Home Assistant`, open a dashboard and add them to it.
 Entities name contains the `Luciferin` keyword so it's easy to find them. 

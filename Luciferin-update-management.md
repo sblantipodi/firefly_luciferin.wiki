@@ -6,7 +6,7 @@ You can find `Devices` tab under the `Settings` menu, in that screen you can che
 
 As soon as you start Firefly Luciferin it checks for updates for both PC software and connected devices showing a changelog with the new features.
   
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/update_changelog.jpg?raw=true">
+<img align="center" width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/update_changelog.jpg?raw=true">
 
 Download and update takes place automatically.
 

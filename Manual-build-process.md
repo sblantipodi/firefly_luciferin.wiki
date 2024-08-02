@@ -12,7 +12,7 @@ If you want to use your custom GStreamer SDK you need:
 
 Wix Toolset binaries is in `/build_tools/wixtools` folder, add it to the path if you want to create the binaries under Windows using jpackage.
 
-## Build from source
+## Build Firefly Luciferin from source
 - Simply git clone the project.
 - mvn clean
 - mvn package  
@@ -20,7 +20,7 @@ Wix Toolset binaries is in `/build_tools/wixtools` folder, add it to the path if
 Maven will create a `FireflyLuciferin-jar-with-dependencies.jar` that will be bundled with the installer.  
 Generated jar is executable.
 
-## Create binary installer for Windows/Linux
+## Create Firefly Luciferin binary installer for Windows/Linux
 To create the binary installer, simply run:
 #### For Windows
 `jpackage -i ./target --type exe --main-class org.dpsoftware.JavaFXStarter --main-jar FireflyLuciferin-jar-with-dependencies.jar --icon ./data/img/luciferin_logo.ico --win-menu --win-menu-group Ambilight --copyright "Davide Perini" --name "Firefly Luciferin"  --vendor DPsoftware --win-dir-chooser --win-shortcut --win-per-user-install --win-shortcut --win-shortcut-prompt --java-options "-XX:+UseZGC -Xms64m -Xmx1024m"`  
@@ -30,3 +30,9 @@ To create the binary installer, simply run:
 
 **Firefly Luciferin** has a [continuos integration pipeline](https://github.com/sblantipodi/firefly_luciferin/actions) that creates the Windows Linux installer on every Git Tag.  
 Another pipeline build the **Glow Worm Luciferin** firmware [here](https://github.com/sblantipodi/glow_worm_luciferin/actions).
+
+## Building Glow Worm Luciferin firmware
+
+Glow Worm Luciferin firmware can be built with the [PlatformIO](https://platformio.org/) platform.
+- `pio pkg outdated`
+- `platformio run`
