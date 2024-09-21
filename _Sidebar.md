@@ -27,6 +27,7 @@
 - [Test image and latency test](https://github.com/sblantipodi/firefly_luciferin/wiki/Test-image-and-latency-test)
 - [Update management](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-update-management)  
 - [Static IP and auto discovery](https://github.com/sblantipodi/firefly_luciferin/wiki/Static-IP-and-auto-discovery)  
+- [Tray icon shortcuts](https://github.com/sblantipodi/firefly_luciferin/wiki/Tray-icon-shortcuts)  
 - [Linux support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support)  
 - [Using the Access Point](https://github.com/sblantipodi/firefly_luciferin/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point)
 - [Home Assistant integration](https://github.com/sblantipodi/firefly_luciferin/wiki/Home-Automation-configs)

@@ -14,6 +14,7 @@ and how fast your microcontroller is able to process (consume) this data.
 
 Increase `baud rate` accordingly to your microcontroller's serial speed, 500K is generally more than enough for 30FPS. Producers framerate should not exceed the consuming one, all data that is not consumed in time, is lost.
 Higher baud rate allows for higher framerates when driving LEDs using USB cable but it can cause flickering.
+Increasing baud rate is not required if driving LEDs via WiFi or via Ethernet.
 
 Producer framerate should not exceed the consuming one, all data that is not consumed in time, is lost and may cause stuttering.   
 A good WiFi signal strength is required for wireless stream.  
@@ -66,7 +67,10 @@ GPIO in use does not affect performance on ESP32.
 
 Note: USB tests has been done at 1.5 million baudrate on both ESP8266 and ESP32. Both microcontrollers uses CH340 UART chip.
 
-## GPU Hardware Acceleration using Java Native Access 
+## The use of anti-lag technologies is recommended whenever possible
+When the GPU is under heavy load, for example, when running a video game, using anti-lag technologies like `NVIDIA Reflex-Boost` or `AMD Anti-Lag` can help maximize Luciferin’s response.
+
+## GPU hardware acceleration using Java Native Access 
 Screen capturing is pretty slow and very CPU intensive in Windows systems (Linux is much more efficient in this regard),
 for this reason I wrapped the Windows GDI32 C class using [Java Native Access](https://github.com/java-native-access/jna) to access Windows hardware acceleration.  
 
@@ -75,3 +79,12 @@ This API captures and delivers captured frames in GPU memory.
 If you are running Windows 8 or Windows 10 you can use `Desktop Duplication API (DDUPL)`, it's the fastest implementation yet, no lag, 
 no stutter, very small usage of resources. DDUPL is accessed via [JNA](https://github.com/java-native-access/jna) using the [GStreamer bindings for Java](https://gstreamer.freedesktop.org/bindings/java.html).  
 
+## CPU acceleration using AVX SIMD extensions 
+Firefly Luciferin detects your CPU capabilities and uses the best ones available.
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/dx12_capture/data/img/simd.png?raw=true">
+
+`Advanced Vector Extensions` are `Single Instruction, Multiple Data` extensions to the x86 instruction set architecture for microprocessors from Intel and Advanced Micro Devices (AMD).  
+AVX 512 and AVX 256 offer great performance and resource optimization benefits.  
+Firefly Luciferin is well balanced and will not trigger your AVX offset, this means that the processor will not experience a frequency drop when using AVX.  
+Auto settings is the recommended option.
