@@ -82,7 +82,7 @@ no stutter, very small usage of resources. DDUPL is accessed via [JNA](https://g
 ## CPU acceleration using AVX SIMD extensions 
 Firefly Luciferin detects your CPU capabilities and uses the best ones available.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/dx12_capture/data/img/simd.png?raw=true">
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/simd.png?raw=true">
 
 `Advanced Vector Extensions` are `Single Instruction, Multiple Data` extensions to the x86 instruction set architecture for microprocessors from Intel and Advanced Micro Devices (AMD).  
 AVX 512 and AVX 256 offer great performance and resource optimization benefits.  
