@@ -5,7 +5,7 @@ Add and remove profiles for fast switching between modes via tray icon or via th
 Tray icon is available on Windows only and allows for fast switching between profiles.  
 You can also change profile by clicking the `✔` button in the `Misc` tab.
 
-<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/tray_icon_profiles.jpg?raw=true">  
+<img width="300" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/tray_icon_profiles.png?raw=true">  
 
 When you click the `Save` button in the Firefly Luciferin "Settings" all settings are stored in the `Default` profile,  
 this profile is the one used when starting Firefly Luciferin.
