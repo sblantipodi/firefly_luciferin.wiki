@@ -1,7 +1,7 @@
 **Firefly Luciferin** has a complete Linux support.
 Install packages come in two flavours, **RPM** and **DEB** but you can also get it sandboxed on Flathub and Snap Store.  
 
-![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/linux_ui.png?raw=true)
+![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linux_ui.png?raw=true)
 
 **Install via RPM:**
 ```
@@ -87,14 +87,14 @@ Luciferin supports modern libraries for tray icons by creating a binding to them
 Most Linux distributions bundle `libayatana-appindicator3` or `libappindicator3` libraries.  
 If Luciferin detects either of these libraries, it automatically enables the tray icon feature.  
 
-![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/libayatana_appindicator.png?raw=true)
+![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/libayatana_appindicator.png?raw=true)
 
 ## Native Notifications
 
 Luciferin supports modern libraries for notifications by creating a binding to them.
 If your distribution bundles `libnotify`, Luciferin automatically enables non intrusive notifications.  
 
-![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/libnotify.png?raw=true)
+![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/libnotify.png?raw=true)
 
 
 
