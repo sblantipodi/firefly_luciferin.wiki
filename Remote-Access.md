@@ -49,7 +49,7 @@ http://192.168.1.82
 Web Interface exposes an `Auto save` button, if auto save is enabled, color and brightness information is stored into memory to retain this settings after reboot. If you change color often, **this can stress the small memory on your microcontroller**. In that case it is recommended to disable auto save.
 If you want to save only one color as default, please enable auto save, choose the desired color and then disable auto save.
 
-Via Web Interface you can even choose to "Turn on lights" when ESP reboots.
+Via Web Interface you can even choose to "Turn on lights automatically" when ESP reboots.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/webinterfaceaccess.png?raw=true">
 
