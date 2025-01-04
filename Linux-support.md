@@ -1,5 +1,8 @@
 **Firefly Luciferin** has a complete Linux support.
 Install packages come in two flavours, **RPM** and **DEB** but you can also get it sandboxed on Flathub and Snap Store.  
+There is also an [AUR version](https://aur.archlinux.org/packages/firefly-luciferin-git) for Arch Linux that is built from the official sources but that is maintained by Ape (Lauri Niskanen).   
+
+Due to dependencies, using sandboxed versions like Flatpak and Snap is recommended.
 
 ![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linux_ui.png?raw=true)
 
