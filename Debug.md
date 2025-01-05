@@ -1,4 +1,4 @@
-`Firefly Luciferin` Logs can be found in the `~\Documents\FireflyLuciferin\logs` folder.
+`Firefly Luciferin` Logs can be found in the `~\Documents\FireflyLuciferin\logs` folder or in XDG_CONFIG_HOME for Linux.
 
 To enable **debug mode**, please edit the  
 `~\Documents\FireflyLuciferin\FireflyLuciferin.yaml` file  
