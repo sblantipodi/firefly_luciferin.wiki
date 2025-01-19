@@ -86,5 +86,5 @@ Firefly Luciferin detects your CPU capabilities and uses the best ones available
 
 `Advanced Vector Extensions` are `Single Instruction, Multiple Data` extensions to the x86 instruction set architecture for microprocessors from Intel and Advanced Micro Devices (AMD).  
 AVX 512 and AVX 256 offer great performance and resource optimization benefits.  
-Firefly Luciferin is well balanced and will not trigger your AVX offset, this means that the processor will not experience a frequency drop when using AVX.  
+The Info menu displays the current CPU latency. Lower values indicate better performance. This value can be influenced by your screen resolution, capture area dimensions, CPU/RAM overclocking, and AVX extensions available on the CPU.
 Auto settings is the recommended option.
