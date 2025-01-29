@@ -1,7 +1,8 @@
 `Firefly Luciferin` PC software has an installer for Windows (.exe) and Linux (.deb or .rpm).  
 `Firefly Luciferin` installers can be downloaded [here](https://github.com/sblantipodi/firefly_luciferin/releases).
 
-If you are running Linux, Luciferin is also available on [Flathub](https://flathub.org/apps/org.dpsoftware.FireflyLuciferin) and [Snap Store](https://github.com/sblantipodi/firefly_luciferin/issues/207).
+If you are running Linux, Luciferin is also available on [Flathub](https://flathub.org/apps/org.dpsoftware.FireflyLuciferin) and [Snap Store](https://github.com/sblantipodi/firefly_luciferin/issues/207).  
+There is also an [AUR version](https://aur.archlinux.org/packages/firefly-luciferin-git) for Arch Linux that is built from the official sources but that is maintained by Ape (Lauri Niskanen).
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/setup.png?raw=true">
 
