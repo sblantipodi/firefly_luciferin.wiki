@@ -54,18 +54,24 @@ GPIO in use does not affect performance on ESP32.
 | :---               |:---------:|:----------:|   
 | **WiFi UDP**       |  300 FPS  |  235 FPS   |   
 | **USB**            |  150 FPS  |  150 FPS   |    
+| **Ethernet**       |  160 FPS  |  160 FPS   |   
 
 | 300 LEDs           |   FPS (RGB)   |  FPS (RGBW)   |   
 | :---               |:-------:|:------:|   
 | **WiFi UDP**       | 105 FPS | 80 FPS | 
 | **USB**            | 80 FPS  | 50 FPS |    
-    
+| **Ethernet**       |  100 FPS  |  78 FPS  |    
+
 | 500 LEDs           |  FPS (RGB)   |  FPS (RGBW)   |   
 | :---               |:------:|:------:|   
 | **WiFi UDP**       | 65 FPS | 50 FPS |  
-| **USB**            | 40 FPS  | 40 FPS  |    
+| **USB**            | 40 FPS  | 40 FPS  |
+| **Ethernet**       |  60 FPS  |  47 FPS  |     
 
 Note: USB tests has been done at 1.5 million baudrate on both ESP8266 and ESP32. Both microcontrollers uses CH340 UART chip.
+The Ethernet port guarantees better latency compared to other connection methods; however, at extremely high frame rates, it may have a higher overhead.
+Performance is influenced by the connection method and the CPU performance of the microcontroller.
+These benchmarks can help you understand what is best for your use case.
 
 ## The use of anti-lag technologies is recommended whenever possible
 When the GPU is under heavy load, for example, when running a video game, using anti-lag technologies like `NVIDIA Reflex-Boost` or `AMD Anti-Lag` can help maximize Luciferin’s response.
