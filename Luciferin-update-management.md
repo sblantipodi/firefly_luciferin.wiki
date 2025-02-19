@@ -12,7 +12,7 @@ Download and update takes place automatically.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/downloading.jpg?raw=true">    
   
-NOTE: Updates can be triggered manually via the tray icon's `Update` menu.
+NOTE: Updates can be triggered manually via the tray icon's `Update` menu.  
 If you want, you can disable the automatic update check via the `devices tab` in the `settings` menu.
 
 ## Full firmware
