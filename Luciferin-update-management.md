@@ -10,8 +10,8 @@ As soon as you start Firefly Luciferin it checks for updates for both PC softwar
 
 Download and update takes place automatically.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/downloading.jpg?raw=true">
-
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/downloading.jpg?raw=true">    
+  
 NOTE: Updates can be triggered manually via the tray icon's `Update` menu.
 
 ## Full firmware
