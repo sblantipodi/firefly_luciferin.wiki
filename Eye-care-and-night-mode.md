@@ -36,8 +36,6 @@ If you are using the [Luciferin Official PCB](https://github.com/sblantipodi/fir
 
 Once auto brightness is enabled, brightness can't be adjusted manually.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/pr_feb_2025/data/img/eye_care_dialog.jpg?raw=true">  
-
 If your room is not really bright and you want to use the current brightness of the room as the maximum brightness, you can calibrate the LDR by clicking the `✔` button.
 Current brightness level of the room will be used as the maximum level from which to start adjusting the brightness of the LED strip.
 
