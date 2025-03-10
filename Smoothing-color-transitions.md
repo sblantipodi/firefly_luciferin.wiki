@@ -57,7 +57,7 @@ By combining Frame Generation and EMA, Luciferin delivers an even more natural a
 ## Smoothing levels in detail
 Luciferin offers presets for balancing frame generation with the Exponential Moving Average (EMA).
 
-| Smoothing level  | Capture framerate | Frame Generation | Output framerate | EMA          |
+| Smoothing level  | Capture framerate | Frame Generation | Target framerate | EMA          |
 |------------------|-------------------|------------------|------------------|--------------|
 | No Smoothing     | User defined      | Off              | User defined     | Off          |
 | Level 1          | User defined      | Off              | 60 FPS           | Very fast    |
@@ -76,6 +76,10 @@ If you want, you can customize your smoothing experience by accessing the advanc
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/pr_feb_2025/data/img/smoothing_adv.png?raw=true">  
 
-`Multi Frame generation` supports the following state: `Off`, `2x`, `3x`, `4x`, `6x`, `12x`, `30x`  
+- `Exponential Moving Average (EMA)` supports the following state: `Off`, `Very fast`, `Fast`, `Rapid`, `Moderate`, `Slow`, `Very slow`
 
-`Exponential Moving Average (EMA)` supports the following state: `Off`, `Very fast`, `Fast`, `Rapid`, `Moderate`, `Slow`, `Very slow`
+- `Capture framerate` is read-only. For example, if you are using frame generation `2x` with a target framerate of `60 FPS`, the capture framerate will be `30 FPS`. (30 FPS * 2 = 60 FPS).
+
+- `Multi Frame generation` supports the following state: `Off`, `2x`, `3x`, `4x`, `6x`, `12x`, `30x`  
+
+- `Target framerate` supports the following state: `60 FPS`, `120 FPS`
