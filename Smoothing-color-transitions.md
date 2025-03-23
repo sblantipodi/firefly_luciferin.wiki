@@ -54,6 +54,8 @@ EMA adds an extra layer of smoothing, making brightness and color changes even m
 
 By combining Frame Generation and EMA, Luciferin delivers an even more natural and immersive ambient lighting effect while keeping system performance efficient.
 
+NOTE: The speed of EMA also depends on the target framerate; the higher the target framerate, the faster the transitions calculated by EMA will be.
+
 ## Smoothing levels in detail
 Luciferin offers presets for balancing frame generation with the Exponential Moving Average (EMA).
 
@@ -68,7 +70,7 @@ Luciferin offers presets for balancing frame generation with the Exponential Mov
 | Level 6          | 5  FPS            | 12x              | 60 FPS           | Very Slow    |
 | Custom smoothing | User defined      | User defined     | User defined     | User defined |
 
-NOTE: Frame generation disables the ability to manually control the captured framerate and locks the output framerate at 60FPS.
+Level 3 is considered a well balanced option.
 
 ### Customize your smoothing experience
 
@@ -82,4 +84,4 @@ If you want, you can customize your smoothing experience by accessing the advanc
 
 - `Multi Frame generation` supports the following state: `Off`, `2x`, `3x`, `4x`, `6x`, `12x`, `30x`  
 
-- `Target framerate` supports the following state: `60 FPS`, `120 FPS`
+- `Target framerate` supports the following state: `30 FPS`, `60 FPS`, `120 FPS`
