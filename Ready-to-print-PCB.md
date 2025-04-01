@@ -6,7 +6,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 All you need to do to create your Luciferin PCB is:
 1) Download the GERBER file for the [D1 Mini format](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/PCB_ESP8266/Gerber_Luciferin_ESP8266_PCB_V1.1_final.zip).
-2) "Print the GERBER file" using your favourite PCB Fabrication Manufacturer. If you want to use JLCPCB [here a link](https://support.jlcpcb.com/article/21-how-do-i-place-an-order) on how to place the order.
+2) "Print the GERBER file" using your favourite PCB Fabrication Manufacturer. If you want to use JLCPCB [here a link](https://jlcpcb.com/help/article/how-do-i-place-an-order) on how to place the order.
 3) Order all the components from Amazon, Aliexpress, Mouser, Digikey or where you prefer.
 - BOM (bill of material):
   - D1 Mini board (Lolin ESP8266, Lolin ESP32-C3 Mini, Lolin ESP32-S2 Mini, Lolin ESP32-S3 Mini) or TinyPICO (ESP32, S2, S3) with [Luciferin module](#upgradeble-pcb-using-luciferin-modules) for TinyPICO.
