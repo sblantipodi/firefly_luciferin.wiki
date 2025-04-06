@@ -1,6 +1,6 @@
 The smoothing feature is designed to create seamless transitions between colors, significantly reducing eye strain caused by rapid flashes, such as those in fast-paced games or high-action videos.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/pr_feb_2025/data/img/smoothing_frame_insertion.jpg?raw=true">  
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/smoothing_frame_insertion.jpg?raw=true">  
 
 Increasing the smoothing level enhances the fluidity of color transitions but slightly reduces LED responsiveness to sudden changes.   
 If you prioritize maximum responsiveness, you may want to disable smoothing.
@@ -15,7 +15,7 @@ Let's take a look at what these techniques do.
 
 ## Multi Frame Generation using Linear interpolation
 
-<img align="center" src="https://github.com/sblantipodi/firefly_luciferin/blob/pr_feb_2025/data/img/linear_interpolation_frame_insertion.jpg?raw=true">
+<img align="center" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linear_interpolation_frame_insertion.jpg?raw=true">
 
 When frame generation is enabled, Luciferin reduces the capture framerate and begins inserting interpolated frames between the captured frames.
 
@@ -26,7 +26,7 @@ ___Note: Frame generation works on colors and not on images, making it much easi
 ### Why does the firmware process more frames than the capture system?  
 If you're using the frame generation feature, you may notice that the Glow Worm Luciferin firmware processes more frames than Firefly Luciferin captures.
 
-<img align="center" width="550" src="https://github.com/sblantipodi/firefly_luciferin/blob/pr_feb_2025/data/img/smoothing_framerate.jpg?raw=true">
+<img align="center" width="550" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/smoothing_framerate.jpg?raw=true">
 
 This is completely normal because interpolated frames are generated in software rather than being captured from the screen.
 
@@ -76,7 +76,7 @@ Level 3 is considered a well balanced option.
 
 If you want, you can customize your smoothing experience by accessing the advanced settings through the `☰` button.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/pr_feb_2025/data/img/smoothing_adv.png?raw=true">  
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/smoothing_adv.png?raw=true">  
 
 - `Exponential Moving Average (EMA)` supports the following state: `Off`, `Very fast`, `Fast`, `Rapid`, `Moderate`, `Slow`, `Very slow`
 

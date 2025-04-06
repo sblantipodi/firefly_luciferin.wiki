@@ -2,12 +2,12 @@
 Luciferin offers many features for `eye care`, the first being the `night mode` which can be enabled directly from the `misc tab`.  
 By setting a percentage above 0%, the `night mode` will be activated and will start to reduce the brightness within the time interval set according to the set percentage.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/pr_feb_2025/data/img/night_mode.jpg?raw=true">  
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/night_mode.jpg?raw=true">  
 
 ## Eye care dialog
 If you click the **`☰`** button you can access the `eye care` dialog where you can enable other `eye care` features.  
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/pr_feb_2025/data/img/eye_care_dialog.jpg?raw=true">  
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/eye_care_dialog.jpg?raw=true">  
 
 Eye care dialog offers the following features:
 - **Night light:** Use warmer colors to block blue light. The higher you raise the level, the more blue light will be blocked. The 'Auto' setting syncs with the night light setting in your operating system.
@@ -24,7 +24,7 @@ Eye care dialog offers the following features:
 
 A photoresistor (also known as light-dependent resistor or LDR) is a passive component that decreases resistance with respect to receiving luminosity (light) on the component's sensitive surface.
 
-<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/pr_feb_2025/assets/CAD_schematics/PCB_ESP8266/img/ldr_image.jpg?raw=true">
+<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/ldr_image.jpg?raw=true">
 
 Luciferin can use this cheap component to automatically adjust the brightness of the LED strip according to the brightness of the room.
 
