@@ -95,3 +95,11 @@ If you have some doubts or questions, feel free to join the community on
 [![Discord](https://img.shields.io/discord/747247942074892328.svg?label=LUCIFERIN&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/aXf9jeN)  
 It is better ask twice than go wrong, if you like the project please cast a star here on GitHub.
 
+This PCB and/or electronic kit is provided for educational and hobby use only. It is not a certified commercial product and is not intended for use in safety-critical or industrial applications.
+
+By "printing" this item, you acknowledge that:
+The final assembly and use are your sole responsibility.
+The author is not liable for any damage resulting from improper use, assembly errors, or misuse.
+This kit does not comply with CE/FCC/EMC/RoHS certifications as a finished product.
+Always use proper precautions and tools when working with electronic components.
+If you are unsure about any aspect of assembly or usage, please consult a qualified technician.
