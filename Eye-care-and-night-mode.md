@@ -39,6 +39,8 @@ Once auto brightness is enabled, brightness can't be adjusted manually.
 If your room is not really bright and you want to use the current brightness of the room as the maximum brightness, you can calibrate the LDR by clicking the `✔` button.
 Current brightness level of the room will be used as the maximum level from which to start adjusting the brightness of the LED strip.
 
+Here you can [learn how to change the GPIO in use](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+
 ---
 
 If you want to reduce the eye strain even more, please have a look at the [Smoothing feature that uses Linear Interpolation with Frame Insertion](https://github.com/sblantipodi/firefly_luciferin/wiki/Smoothing-color-transitions).

@@ -12,6 +12,8 @@ There is one tiny controller for each LED on the LED strip, this means that the 
 
 Including a power relay can prevent this energy being wasted.  
 
+Some devices, like the DigUno and certain Gledopto models, have an integrated relay. In these cases, it’s necessary to configure the relay GPIO even if no external relays are used.
+
 <img align="center" width="250" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/relay.jpg?raw=true">
 
 You have two options:
@@ -23,6 +25,11 @@ You can still power the ESP via a USB cable using a separate power supply like a
 
 - Relay is controlled via GPIO12 on ESP8266
 - Relay is controlled via GPIO12 and GPIO22 on ESP32
+
+NOTE: Some devices, like GLEDOPTO ones, need the GPIO signal to be inverted. You can enable this option when configuring the GPIO.  
+
+Here you can [learn how to change the GPIO in use](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+
 
 **PLEASE DOUBLE CHECK YOUR RELAY RATING BEFORE USING IT, __DC RATING IS USUALLY DIFFERENT FROM THE AC RATING__.  
 USING A RELAY WHEN THE ESP IS CONNECTED TO USB IS NOT RECOMMENDED.** 

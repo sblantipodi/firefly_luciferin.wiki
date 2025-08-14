@@ -17,3 +17,5 @@
 - **Relay GPIO9**
 - **Button GPIO0**
 - **LDR GPIO6**
+
+Here you can [learn how to change the GPIO in use](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).

@@ -41,8 +41,7 @@ Are you interested in the achievable framerate? Click [here](https://github.com/
 
 From the "Devices" tab, double click on the GPIO you want to change, **press enter**.  
   
-<img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio1.jpg?raw=true">  
-  
+<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio3.jpg?raw=true">  
 ---
 It will take a while for the user interface to register the change.  
 Once the GPIO is changed you can restart the capture.
@@ -50,6 +49,9 @@ Once the GPIO is changed you can restart the capture.
 <img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio2.jpg?raw=true">  
 
 GPIOs can be even be changed via [Web Interface](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access#luciferin-web-interface) if you are using the FULL firmware.
+
+<img align="center" width="750" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/web_interface_gpio.jpg?raw=true">  
+
 
 ## Baud rate
 If you are experiencing flickering and your hardware connections are properly made, lowering the baud rate may reduce the flicker.
