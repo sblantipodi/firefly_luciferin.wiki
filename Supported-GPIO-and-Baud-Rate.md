@@ -42,7 +42,8 @@ Are you interested in the achievable framerate? Click [here](https://github.com/
 From the "Devices" tab, double click on the GPIO you want to change, **press enter**.  
   
 <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio3.jpg?raw=true">  
----
+---  
+
 It will take a while for the user interface to register the change.  
 Once the GPIO is changed you can restart the capture.
   
