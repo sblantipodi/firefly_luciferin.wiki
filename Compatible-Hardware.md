@@ -78,3 +78,4 @@ Luciferin supports pre-build boards like [QuinLED-Dig-Uno](https://quinled.info/
 
 DigUno and dig2Go board uses GPIO16 as default pin, so don't forget to [configure the GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) if you choose to use this board. dig2go is limited to 5V/3A, brightness can be limited when using a lot of LEDs.
 
+Gledopto boards need the [inverted relay option](Gledopto boards need the inverted relay option to work correctly.) to work correctly.
