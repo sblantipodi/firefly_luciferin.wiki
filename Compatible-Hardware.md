@@ -69,12 +69,12 @@ Note: If you want to use the FULL firmware without using a USB cable you need to
 If you don't want to design your own PCB and you have a soldering iron, you might find [Luciferin's official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB) interesting.
 
 ## Pre-build boards support
-Luciferin supports pre-build boards like [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/)
-and [QuinLED dig2go](https://quinled.info/quinled-dig2go/).
+Luciferin supports pre-build boards like [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/), [QuinLED dig2go](https://quinled.info/quinled-dig2go/) or [Gledopto](https://gledopto.com/).
 
-| [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/)                                                                                                    | [QuinLED dig2go](https://quinled.info/quinled-dig2go/)                                                                                                    |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">](https://quinled.info/pre-assembled-quinled-dig-uno/) | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dig2go.jpg?raw=true">](https://quinled.info/quinled-dig2go/) | 
+| [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/)                                                                                                                                                  | [QuinLED dig2go](https://quinled.info/quinled-dig2go/)                                                                                                              | [GLEDOPTO](https://gledopto.com/)                                                                                                                                 |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">](https://quinled.info/pre-assembled-quinled-dig-uno/) | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dig2go.jpg?raw=true">](https://quinled.info/quinled-dig2go/)  | [<img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/gledopto.png">](https://gledopto.com) |  
+
 
 DigUno and dig2Go board uses GPIO16 as default pin, so don't forget to [configure the GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) if you choose to use this board. dig2go is limited to 5V/3A, brightness can be limited when using a lot of LEDs.
 
