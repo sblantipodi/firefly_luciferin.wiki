@@ -1,3 +1,4 @@
+If you are using NVIDIA Surround or AMD Eyefinity, you don't need to configure Luciferin for multi-monitor, because the monitors are managed as a single display.
 
 `Luciferin` supports multi monitor configurations (via USB or Wireless through MQTT).
 You can choose to use **one microcontroller for all the monitors** or **one microcontroller per monitor**.
