@@ -46,6 +46,8 @@ From the "Devices" tab, double click on the GPIO you want to change, **press ent
 
 It will take a while for the user interface to register the change.  
 Once the GPIO is changed you can restart the capture.
+
+You can also invert the relay action to support some devices that require it, such as [Gledopto](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware#pre-build-boards-support).
   
 <img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio2.jpg?raw=true">  
 
