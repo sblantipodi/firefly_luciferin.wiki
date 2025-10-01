@@ -38,4 +38,12 @@ If you are using a single microcontroller `Firefly Luciferin` will generate a **
 
 <img width="100" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/multi_display/gold_instance.jpg?raw=true">  
 
+## Screen capture quality
+The screen capture quality can be adjusted in the settings under the Mode tab.
+- Balanced (recommended): Best option for most users.
+- High quality: Provides more precision, but uses more system resources.
+- Low quality: Reduces the system load, useful on less powerful machines.
+
+This feature is particularly helpful on lower-end hardware or in multi-screen setups
+with high resolutions.
 
