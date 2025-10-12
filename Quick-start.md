@@ -54,7 +54,7 @@ Luciferin will start an auto discover of your Glow Worm Luciferin device.
 
 - Bias lighting can be started by double clicking `Firefly Luciferin` tray icon.
 - You can continue reading the Wiki to discover more features [configure Firefly Luciferin for FULL firmware](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access).  
-**NOTE: By defaults Glow Worm Luciferin firmware is able drive 100 LED, once you start the `Bias Light` effect, Firefly Luciferin program the firmware with the number od LEDs you configured in the "LEDs config" tab.9** 
+**NOTE: By defaults Glow Worm Luciferin firmware is able drive 50 LED, once you start the `Bias Light` effect, Firefly Luciferin program the firmware with the number od LEDs you configured in the "LEDs config" tab.** 
  
 ## Want to use it as a lamp, control it remotely, apply special effects to the LED strip, connect it via Home Assistant or OpenHAB?
 - [Remote control and FULL firmware configuration](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)
