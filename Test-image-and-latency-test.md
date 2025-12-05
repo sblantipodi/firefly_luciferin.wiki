@@ -4,7 +4,7 @@ When configuring the number of LEDs in use
 
 you can use the test image to verify that all LEDs are positioned correctly. You can also check whether the captured image margins match your desired layout and fine-tune them to your preference.
 
-<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/test_image_anim_color.gif?raw=true">  
+<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/test_image_anim_color.gif?raw=true">  
 
 First and last LEDs are shown in gray.
 
@@ -20,7 +20,7 @@ Using the test image, you can manually define custom LED zones in addition to th
 
 Customizing LED zones can be useful to avoid capturing persistent on-screen overlays (for example, the minimap shown at the bottom left in the image below), or to create specific capture areas that can be assigned to satellite devices.
 
-[<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/test_anim.gif?raw=true">](https://youtu.be/j7IV9rQr7J8)  
+[<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/test_anim.gif?raw=true">](https://youtu.be/j7IV9rQr7J8)  
 
 #### (click the image above to watch it on YouTube)
 

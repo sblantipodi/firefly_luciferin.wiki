@@ -2,7 +2,7 @@
 
 You can change it in the mode tab:
 <br>  
-<img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/themes.gif?raw=true">  
+<img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/themes.gif?raw=true">  
 
 Classic theme
 ![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/default_theme.png?raw=true)

@@ -32,7 +32,7 @@ Firefly Luciferin can provision the firmware directly, letting you configure WiF
 This feature becomes extremely handy if your device suddenly goes offline. for instance, when your WiFi password changes and the device can’t reconnect.
 With Firefly Luciferin, you can bring it back to life in seconds, no reflashing required.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/provisioning.png?raw=true">
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/provisioning.png?raw=true">
 
 ## Configure Firefly Luciferin for FULL firmware
 
