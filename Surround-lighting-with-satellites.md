@@ -16,7 +16,8 @@ Satellite manager is available under the `Devices tab`.
 
 Configuration is straightforward:
 1) Enter the IP of the satellite
-2) Choose the zone of the display that will be managed by the satellite (ex. top, right, left, bottom, all zones)
+2) Choose the display zone that will be managed by the satellite (e.g., top, right, left, bottom, or all zones).  
+   You can configure a custom LED zone in the [Test Image section](https://github.com/sblantipodi/firefly_luciferin/wiki/Test-image-and-latency-test).
 3) Configure the number of LEDs that is attached to the satellite
 4) Choose the algorithm you want to use (average or average on all leds)
 5) Click the **`+`** button 

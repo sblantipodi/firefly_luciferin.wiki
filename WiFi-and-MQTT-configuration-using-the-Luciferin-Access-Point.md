@@ -1,6 +1,8 @@
 ## Connect to the WiFi and MQTT network (FULL firmware only).
 
-This is an alternative way to store WiFi credentials on the microcontroller, the simplest solution is to use the [web installer](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access).
+This is an alternative way to store WiFi credentials on the microcontroller,  
+the simplest solution is to use the [**web installer**](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access),
+or to [**provision directly from Firefly Luciferin**](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access#provision-directly-from-firefly-luciferin).
 
 If you haven't configured WiFi using the Web Installer and thanks to [Arduino Bootstrapper](https://github.com/sblantipodi/arduino_bootstrapper), **Glow Worm Luciferin** firmware starts an access point for easy configuration via a web browser.  
 

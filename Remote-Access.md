@@ -23,7 +23,17 @@ If you are using an [ethernet device](https://github.com/sblantipodi/firefly_luc
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/7_webinstaller.png?raw=true">  
   
 There is an alternative way to configure the firmware for people who don't want to use the web installer. More info [here](https://github.com/sblantipodi/firefly_luciferin/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point).
-  
+
+## Provision directly from Firefly Luciferin
+
+You don’t always need the Web Installer to set up your device.
+Firefly Luciferin can provision the firmware directly, letting you configure WiFi and MQTT without touching the browser.
+
+This feature becomes extremely handy if your device suddenly goes offline. for instance, when your WiFi password changes and the device can’t reconnect.
+With Firefly Luciferin, you can bring it back to life in seconds, no reflashing required.
+
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/provisioning.png?raw=true">
+
 ## Configure Firefly Luciferin for FULL firmware
 
 You can download Firefly Luciferin [here](https://github.com/sblantipodi/firefly_luciferin/releases).  

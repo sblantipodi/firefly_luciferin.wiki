@@ -4,11 +4,11 @@ LEDs can be grouped togheter, this is useful when you have a LED strip with too 
   
 Luciferin offers a dynamically generated test image to test the LEDs behind your monitor. This is the result with no grouping.  
   
-![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage_luciferini.jpg?raw=true)
+![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/test_image_black.gif?raw=true)
 
 This is the results when grouping six LEDs.  
   
-![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/groupleds_ti.jpg?raw=true)
+![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/groupleds_ti.gif?raw=true)
 
 
 

@@ -2,17 +2,15 @@ Add and remove profiles for fast switching between modes via the tray icon or th
 
 <img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/profiles.jpg?raw=true">
 
-The tray icon allows for quick switching between profiles .You can also apply a profile by clicking the `✔` button in the `Misc` tab.
+Profiles can be added using the `+` button and removed using the `-` button.
+
+The tray icon allows for quick switching between profiles. You can also apply a profile by clicking the `✔` button in the `Misc` tab.
 
 <img width="300" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/tray_icon_profiles.png?raw=true">
 
-When you click the `Save` button in Firefly Luciferin's Settings, all settings are stored in the `Default` profile. This profile is the one used when starting Firefly Luciferin.
+The default profile cannot be removed, and it’s the one that loads when the app starts for the first time.
 
-To add a profile with different settings, first configure all the desired options,then enter a profile name in the text field and click the `+` button.
-
-To overwrite an existing profile with new settings, set the desired options, switch the profile name, and click the `+` button.
-
-Some profiles may include changes that require Firefly Luciferin to restart automatically. If a restart is needed, the `✔` button will appear red.
+Some profiles may include changes that require Firefly Luciferin to restart automatically. If a restart is needed, the `✔` or the `Save` button will appear red.
 
 ## Advanced Profile Settings dialog
 (This feature is available on Windows only)</sub>

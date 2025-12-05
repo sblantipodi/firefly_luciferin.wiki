@@ -12,13 +12,13 @@ Intensify a sunset, make a blue sky more vivid, make a green hat grey, and get c
 
 As soon as you access the functionality a test image is shown with the tuning control panel in the center.
 
-<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/testimage.jpg?raw=true">  
+<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/test_image_anim_color.gif?raw=true">  
 
 You can choose, between six, the three primary colors (Red, Green and Blue) and the three complementary colors (Cyan, Magenta and Yellow), the color to be modified.  
 All colors have three horizontal sliders to adjust hue, saturation and lightness.  
 
 <p align="center">
-<img align="middle" width="650" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_correction_dialog.jpg?raw=true">  
+<img align="middle" width="650" src="https://github.com/sblantipodi/firefly_luciferin/blob/main/data/img/color_correction_dialog.jpg?raw=true">  
 </p>
 
 The vertical slider is used to adjust the hue of the selected color, this affects test image only and not the calibration of the RGB strip.  

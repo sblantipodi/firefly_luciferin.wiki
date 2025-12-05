@@ -24,7 +24,7 @@
 - [Themes](https://github.com/sblantipodi/firefly_luciferin/wiki/Themes)
 - [Profiles](https://github.com/sblantipodi/firefly_luciferin/wiki/Profiles)
 - [Group LEDs](https://github.com/sblantipodi/firefly_luciferin/wiki/Group-LEDs)
-- [Test image and latency test](https://github.com/sblantipodi/firefly_luciferin/wiki/Test-image-and-latency-test)
+- [Test image, latency test, custom LED layout](https://github.com/sblantipodi/firefly_luciferin/wiki/Test-image-and-latency-test)
 - [Update management](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-update-management)  
 - [Static IP and auto discovery](https://github.com/sblantipodi/firefly_luciferin/wiki/Static-IP-and-auto-discovery)  
 - [Tray icon shortcuts](https://github.com/sblantipodi/firefly_luciferin/wiki/Tray-icon-shortcuts)  

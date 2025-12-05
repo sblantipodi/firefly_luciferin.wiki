@@ -29,7 +29,8 @@ Here's a [**Quick Start guide**](https://github.com/sblantipodi/firefly_luciferi
 - If you don't want to design your own PCB and you have a soldering iron, there is [**Luciferin's official PCB**](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB).
 - Have a question? [**Get answered on the community**](https://discord.gg/aXf9jeN).
 
-## Glow Worm Luciferin + Firefly Luciferin (click to watch it on YouTube)
+## Firefly Luciferin (PC Software) + Glow Worm Luciferin (Firmware)
 [![IMAGE ALT TEXT HERE](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/pc_ambilight.png?raw=true)](https://www.youtube.com/watch?v=68pnR5HMCTU)
 
+#### (click the image above to watch it on YouTube)
 
