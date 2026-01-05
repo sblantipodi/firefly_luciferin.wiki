@@ -8,16 +8,17 @@
 ## What you need  
 
 1) A `Windows PC or Linux` for the screen capture (macOS will be supported soon), captured images are sent to the LED strip that should be positioned behind the monitor.
-2) A cheap microcontroler, `ESP8266` or `ESP32` are the recommended ones.
-3) A `WS2812B` 5V RGB LED strip or a `SK6812` 5V RGBW LED strip
+2) A cheap microcontroler, `ESP8266` or `ESP32` are the recommended ones. The ESP32-S3 is the preferred option.
+3) An addressable LED strip, the SK6812 is preferable.
 4) A `power supply` for the LED strip
 5) **[OPTIONAL]** An `MQTT Server` or an Home Automation system ex: `Home Assistant`, `OpenHAB`, ecc. 
 
 ## Install Glow Worm Luciferin firmware on your microcontroller  
 
-<a href="https://www.wemos.cc/en/latest/d1/d1_mini.html"><img align="right" width="200" src="https://www.wemos.cc/en/latest/_images/d1_mini_v3.1.0_1_16x16.jpg"></a>  
+<a href="https://www.wemos.cc/en/latest/s3/s3_mini.html"><img align="right" width="200" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/s3_mini_v1.0.0_1_16x16.jpg"></a>  
 
 `ESP8266 and ESP32` are the preferred microcontrollers, they are cheap, they are extremely stable, and they have built in WiFi.  
+If you are buying the components to build your Luciferin now, it is better to purchase a new ESP32-S3.
 
 - Please install the firmware using the [web browser based installer](https://sblantipodi.github.io/glow_worm_luciferin) or if you prefer, you can 
   download the firmware from [here](https://github.com/sblantipodi/glow_worm_luciferin/releases) and then use your favourite flash tool.  
@@ -30,7 +31,6 @@ NOTE: Driving LEDs via WiFi/Ethernet is faster than USB and it is the recommende
 ![CIRCUITS](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/ambilight_bb.png?raw=true)
 Note: If you want to use the FULL firmware without using a USB cable you need to connect the 5V microcontroller's PIN to the power supply.
 If you have a low quality microcontroller, capacitor, resistance and logic level converter helps "stabilizing the circuit".
-WS2812B led strip is cheap and easy to use and it looks awesome, 5V is easy to manage with a microcontroller, buy a compatible power supply and you are set.  
 
 If you don't want to design your own PCB you may look at the [compatible hardware section](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware).
 
