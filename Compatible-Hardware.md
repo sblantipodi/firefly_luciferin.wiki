@@ -1,6 +1,7 @@
 [**Glow Worm Luciferin**](https://github.com/sblantipodi/glow_worm_luciferin) is a firmware designed for **ESP microcontrollers**.  
 
 **ESP8266, ESP32, ESP32-C3, ESP32-S2, ESP32-S3 are fully supported**.  
+The ESP32-S3 is currently the newest and most powerful ESP32 chip.
 
 If you want to use another microcontroller you can build your own firmware.  
 D1 Mini format is compatible with the [Luciferin Official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB).
