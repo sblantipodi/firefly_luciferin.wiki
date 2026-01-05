@@ -44,6 +44,7 @@ Thanks to [Arduino Boostrapper](https://github.com/sblantipodi/arduino_bootstrap
 
 ## LED Strip WS2812B/SK6812/APA102/SK9812 5V
 Luciferin supports RGB and RGBW strips. 60 LEDs per meter is generally bright enough for most applications and does not require a lot of power.
+SK6812 is a good choice if you need to purchase LEDs right now.
 
 <img width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ledstrip.jpg?raw=true">
 
