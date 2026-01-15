@@ -22,8 +22,6 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 3. Order all the required components.
 
----
-
 ## Bill of Materials (BOM)
 
 ### Main Board
@@ -55,8 +53,6 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 - 10 kΩ resistor (R4)  
   👉 [Auto brightness documentation](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode#automatic-brightness-control-using-ldr)
 
----
-
 ## Assembly
 
 4. Solder all components following the PCB silkscreen.  
@@ -71,8 +67,6 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
     <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true">
   </a>
 </p>
-
----
 
 ## Fully Assembled PCB
 
