@@ -63,14 +63,14 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 <p align="center">
   <a href="https://youtu.be/J4TE75ME86w">
-    <img width="800" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true">
+    <img width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true">
   </a>
 </p>
 
 ## Fully Assembled PCB
 
 <p align="center">
-  <img width="800" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_assembled.jpg?raw=true">
+  <img width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_assembled.jpg?raw=true">
 </p>
 
 ---
@@ -82,7 +82,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 - Connect the **data pin** of the LED strip to the **fourth or fifth terminal block**
   - Using the **ALL** position allows GPIO switching via jumper
 - Configure GPIOs: 👉 [documentation here](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)
-- Optional relay support: 👉 [documentation here](https://github.com/sblantipodi/firefly_luciferin/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip)  
+- Optional relay support: 👉 [documentation here](https://github.com/sblantipodi/firefly_luciferin/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip)
 
 ⚠️ **Do NOT place a jumper on USB pins if using a USB cable**. Add the jumper only when USB is not used.
 
@@ -98,7 +98,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
   - Temperature rise: **+15 °C over ambient** at max load
 
 <p align="center">
-  <img width="800" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
+  <img width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
 </p>
 
 ---
@@ -122,7 +122,7 @@ If your original build uses an **ESP8266**, you can later upgrade to:
 ## Luciferin Module for the Official PCB
 
 <p align="center">
-  <img width="800" src="https://www.dpsoftware.org/pcb_noeth.jpg">
+  <img width="900" src="https://www.dpsoftware.org/pcb_noeth.jpg">
 </p>
 
 If you prefer a board that is:
@@ -184,7 +184,7 @@ This adapts the module power routing to your board.
 ## Ethernet Support
 
 <p align="center">
-  <img width="800" src="https://www.dpsoftware.org/pcb_eth.jpg">
+  <img width="900" src="https://www.dpsoftware.org/pcb_eth.jpg">
 </p>
 
 The **Luciferin Ethernet Module** adds Ethernet support to the official PCB.
