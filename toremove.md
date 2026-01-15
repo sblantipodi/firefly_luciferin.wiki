@@ -61,7 +61,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 ## Parts Overview (Soldering Video)
 
-<p align="center">
+<p align="left">
   <a href="https://youtu.be/J4TE75ME86w">
     <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true">
   </a>
@@ -69,7 +69,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 ## Fully Assembled PCB
 
-<p align="center">
+<p align="left">
   <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_assembled.jpg?raw=true">
 </p>
 
@@ -99,7 +99,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 - Thermal testing (free air):
   - Temperature rise: **+15 °C over ambient** at max load
 
-<p align="center">
+<p align="left">
   <img width="800" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
 </p>
 
@@ -123,7 +123,7 @@ If your original build uses an **ESP8266**, you can later upgrade to:
 
 ## Luciferin Module for the Official PCB
 
-<p align="center">
+<p align="left">
   <img width="700" src="https://www.dpsoftware.org/pcb_noeth.jpg">
 </p>
 
@@ -185,7 +185,7 @@ This adapts the module power routing to your board.
 
 ## Ethernet Support
 
-<p align="center">
+<p align="left">
   <img width="700" src="https://www.dpsoftware.org/pcb_eth.jpg">
 </p>
 
@@ -207,7 +207,7 @@ Enable Ethernet from the **Luciferin web interface** and configure:
 
 ## Luciferin Case
 
-<p align="center">
+<p align="left">
   <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/luciferin_case_4_photos.png?raw=true">
 </p>
 
