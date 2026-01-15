@@ -10,7 +10,8 @@ All you need to do to create your Luciferin PCB is:
 2) "Print the GERBER file" using your favourite PCB Fabrication Manufacturer. If you want to use JLCPCB [here a link](https://jlcpcb.com/help/article/how-do-i-place-an-order) on how to place the order.
 3) Order all the components from Amazon, Aliexpress, Mouser, Digikey or where you prefer.
 - BOM (bill of material):
-  - D1 Mini board (Lolin ESP8266, Lolin ESP32-C3 Mini, Lolin ESP32-S2 Mini, Lolin ESP32-S3 Mini) or TinyPICO (ESP32, S2, S3) with [Luciferin module](#upgradeble-pcb-using-luciferin-modules) for TinyPICO.
+  - D1 Mini board (Lolin ESP8266, Lolin ESP32-C3 Mini, Lolin ESP32-S2 Mini, Lolin ESP32-S3 Mini).   
+   For new purchases, preference should be given to chips from the ESP32-S3 or ESP32-C6/C5 families.
   - 74AHCT125N (logic level converter from 3.3V to 5V) **NOTE: align the notch correctly before soldering**.
   - 1500uf 16V capacitor
   - 100nf capacitor
@@ -48,7 +49,7 @@ The tests were done using quality components with an appropriate rating.
 Thermal testing with a thermal camera in free air showed that with max load,  
 PCB has a temperature raise over ambient of 15°C.
 
-<img width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
+<img width="800" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
 
 ## PCB Upgradeability
 
@@ -64,13 +65,16 @@ If you prefer using a board that is **smaller than the D1 Mini**, features a **n
 
 <img width="700" src="https://www.dpsoftware.org/pcb_noeth.jpg">
 
-The Luciferin Module supports a wide range of boards with pin spacing of 6 × 2.54 mm (15.24 mm), provided that the power pins (VCC and GND) are located within the first three pins on either the left or right side of the header.
+The Luciferin Module supports a wide range of boards with pin spacing of **6 × 2.54 mm (15.24 mm)**, such as:
+
 - WaveShare **Zero** series
 - Seeed Studio **XIAO** series
 - ESP32 **Super Mini** series
 - Unexpected Maker **Tiny** series
 - Adafruit **QT Py** series
 - Other compatible boards with similar pin layouts
+
+NOTE: Power pins (VCC and GND) must be located within the first three pins on either the left or right side of the board.
 
 ### Hardware and Software Configuration
 
