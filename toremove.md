@@ -17,9 +17,8 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
    👉 [D1 Mini format](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/PCB_ESP8266/Gerber_Luciferin_ESP8266_PCB_V1.1_final.zip)
 
 2. Upload the GERBER file to your favorite PCB manufacturer.  
-   If you want to use **JLCPCB**, follow this guide:  
-   👉 https://jlcpcb.com/help/article/how-do-i-place-an-order
-
+   If you want to use **JLCPCB**, follow 👉 [this guide](https://jlcpcb.com/help/article/how-do-i-place-an-order).
+  
 3. Order all the required components.
 
 ## Bill of Materials (BOM)
@@ -32,7 +31,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
   - Lolin ESP32-S3 Mini  
 
   **Note:**  
-  For new purchases, preference should be given to chips from the **ESP32-S3** or **ESP32-C6/C5** families.
+  For new purchases, preference should be given to newer chips such as the ESP32-S3 or ESP32-C6/C5 families.
 
 ### Electronic Components
 - 74AHCT125N (logic level converter 3.3V → 5V) ⚠️ **Align the notch correctly before soldering**
