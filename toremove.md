@@ -13,7 +13,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 ## How to Create Your Luciferin PCB
 
-1. Download the GERBER file for the  
+1. Download the GERBER file for the 
    👉 [D1 Mini format](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/PCB_ESP8266/Gerber_Luciferin_ESP8266_PCB_V1.1_final.zip)
 
 2. Upload the GERBER file to your favorite PCB manufacturer.  
@@ -37,8 +37,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
   For new purchases, preference should be given to chips from the **ESP32-S3** or **ESP32-C6/C5** families.
 
 ### Electronic Components
-- 74AHCT125N (logic level converter 3.3V → 5V)  
-  ⚠️ **Align the notch correctly before soldering**
+- 74AHCT125N (logic level converter 3.3V → 5V) ⚠️ **Align the notch correctly before soldering**
 - 1500 µF 16V capacitor
 - 100 nF capacitor
 - 3 × 330 Ω resistors (R1, R2, R3)
@@ -46,9 +45,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 - Fuse holder (Keystone Electronics **3557-2**)
 - Full-size **ATO fuses**
   - WS2812B consumption: up to **0.060 A per LED**
-  - Example:  
-    100 LEDs → ~6 A  
-    Recommended fuse: **7.5 A**
+  - Example: 100 LEDs → ~6 A, Recommended fuse: **7.5 A**
 - Header pins (2.54 mm)
 - Jumpers (2.54 mm)
 - 5 × 2-pin terminal blocks (5.08 mm)
@@ -234,7 +231,7 @@ Enable Ethernet from the **Luciferin web interface** and configure:
 - Layer height: 0.2 mm
 - Supports: Yes
 
-Designed by  
+Luciferin Case is Designed by  
 [@pbl0m (Patrick Blom)](https://github.com/patrick-blom)
 
 Downloads:
