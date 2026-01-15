@@ -1,6 +1,6 @@
 ## Official Printed Circuit Board for Luciferin
 
-<a href="https://raw.githubusercontent.com/sblantipodi/glow_worm_luciferin/refs/heads/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg?raw=true"></a>  
+<a href="https://raw.githubusercontent.com/sblantipodi/glow_worm_luciferin/refs/heads/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg?raw=true"></a>
 (click the image to zoom)  
 
 If you don't want to design your own PCB and you have a soldering iron, you might find Luciferin's official PCB interesting.
@@ -50,7 +50,7 @@ PCB has a temperature raise over ambient of 15°C.
 
 <img width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
 
-## Luciferin Official PCB Upgradeability
+## PCB Upgradeability
 
 Luciferin PCBs are designed to be **future-proof and fully upgradable**.  
 Your setup will never become obsolete or unsupported.
@@ -58,14 +58,13 @@ Your setup will never become obsolete or unsupported.
 If you originally built your Luciferin PCB using an **ESP8266** and later decide to upgrade to a newer microcontroller (ESP32, ESP32-C3, ESP32-S2, ESP32-S3, and others), you can do so simply by **replacing the microcontroller** with a supported one in **full D1 Mini format**.  
 No PCB redesign is required.
 
-## Official Luciferin PCB Module
+## Luciferin Module for the Official PCB
 
 If you prefer using a board that is **smaller than the D1 Mini**, features a **newer chip**, is **cheaper**, or simply fits your personal preference, you can still use it by adopting the **Luciferin Module for the Official PCB**.
 
 <img width="700" src="https://www.dpsoftware.org/pcb_noeth.jpg">
 
-The Luciferin Module supports a wide range of boards with pin spacing of **6 × 2.54 mm (15.24 mm)**, such as:
-
+The Luciferin Module supports a wide range of boards with pin spacing of 6 × 2.54 mm (15.24 mm), provided that the power pins (VCC and GND) are located within the first three pins on either the left or right side of the header.
 - WaveShare **Zero** series
 - Seeed Studio **XIAO** series
 - ESP32 **Super Mini** series
