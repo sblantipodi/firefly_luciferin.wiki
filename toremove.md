@@ -1,6 +1,6 @@
 ## Official Printed Circuit Board for Luciferin
 
-<a href="https://raw.githubusercontent.com/sblantipodi/glow_worm_luciferin/refs/heads/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg?raw=true"></a>
+<a href="https://raw.githubusercontent.com/sblantipodi/glow_worm_luciferin/refs/heads/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg?raw=true"></a>  
 (click the image to zoom)  
 
 If you don't want to design your own PCB and you have a soldering iron, you might find Luciferin's official PCB interesting.
