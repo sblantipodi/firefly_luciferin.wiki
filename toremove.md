@@ -63,14 +63,14 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 <p align="center">
   <a href="https://youtu.be/J4TE75ME86w">
-    <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true">
+    <img width="800" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true">
   </a>
 </p>
 
 ## Fully Assembled PCB
 
 <p align="center">
-  <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_assembled.jpg?raw=true">
+  <img width="800" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_assembled.jpg?raw=true">
 </p>
 
 ---
@@ -122,7 +122,7 @@ If your original build uses an **ESP8266**, you can later upgrade to:
 ## Luciferin Module for the Official PCB
 
 <p align="center">
-  <img width="700" src="https://www.dpsoftware.org/pcb_noeth.jpg">
+  <img width="800" src="https://www.dpsoftware.org/pcb_noeth.jpg">
 </p>
 
 If you prefer a board that is:
@@ -184,7 +184,7 @@ This adapts the module power routing to your board.
 ## Ethernet Support
 
 <p align="center">
-  <img width="700" src="https://www.dpsoftware.org/pcb_eth.jpg">
+  <img width="800" src="https://www.dpsoftware.org/pcb_eth.jpg">
 </p>
 
 The **Luciferin Ethernet Module** adds Ethernet support to the official PCB.
