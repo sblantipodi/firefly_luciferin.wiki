@@ -13,22 +13,22 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 ## How to Create Your Luciferin PCB
 
-1. Download the GERBER file for the 
+1. Download the GERBER file for the
    👉 [D1 Mini format](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/PCB_ESP8266/Gerber_Luciferin_ESP8266_PCB_V1.1_final.zip)
 
 2. Upload the GERBER file to your favorite PCB manufacturer.  
    If you want to use **JLCPCB**, follow 👉 [this guide](https://jlcpcb.com/help/article/how-do-i-place-an-order).
-  
+
 3. Order all the required components.
 
 ## Bill of Materials (BOM)
 
 ### Main Board
 - **D1 Mini–format board**
-  - Lolin ESP8266  
-  - Lolin ESP32-C3 Mini  
-  - Lolin ESP32-S2 Mini  
-  - Lolin ESP32-S3 Mini  
+  - Lolin ESP8266
+  - Lolin ESP32-C3 Mini
+  - Lolin ESP32-S2 Mini
+  - Lolin ESP32-S3 Mini
 
   **Note:**  
   For new purchases, preference should be given to newer chips such as the ESP32-S3 or ESP32-C6/C5 families.
@@ -54,14 +54,14 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 ## Assembly
 
-4. Solder all components following the PCB silkscreen.  
+4. Solder all components following the PCB silkscreen.
 5. Enjoy 🎉
 
 ---
 
 ## Parts Overview (Soldering Video)
 
-<p align="left">
+<p align="center">
   <a href="https://youtu.be/J4TE75ME86w">
     <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_play.jpg?raw=true">
   </a>
@@ -69,7 +69,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 ## Fully Assembled PCB
 
-<p align="left">
+<p align="center">
   <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/all_parts_assembled.jpg?raw=true">
 </p>
 
@@ -99,7 +99,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 - Thermal testing (free air):
   - Temperature rise: **+15 °C over ambient** at max load
 
-<p align="left">
+<p align="center">
   <img width="800" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
 </p>
 
@@ -123,7 +123,7 @@ If your original build uses an **ESP8266**, you can later upgrade to:
 
 ## Luciferin Module for the Official PCB
 
-<p align="left">
+<p align="center">
   <img width="700" src="https://www.dpsoftware.org/pcb_noeth.jpg">
 </p>
 
@@ -185,7 +185,7 @@ This adapts the module power routing to your board.
 
 ## Ethernet Support
 
-<p align="left">
+<p align="center">
   <img width="700" src="https://www.dpsoftware.org/pcb_eth.jpg">
 </p>
 
@@ -207,7 +207,7 @@ Enable Ethernet from the **Luciferin web interface** and configure:
 
 ## Luciferin Case
 
-<p align="left">
+<p align="center">
   <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/luciferin_case_4_photos.png?raw=true">
 </p>
 
