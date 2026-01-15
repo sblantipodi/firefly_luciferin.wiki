@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/sblantipodi/glow_worm_luciferin/refs/heads/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg">
-    <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg?raw=true">
+    <img width="850" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/PCB_front.jpg?raw=true">
   </a><br>
   <em>(click the image to zoom)</em>
 </p>
