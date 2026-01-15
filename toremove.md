@@ -50,8 +50,6 @@ PCB has a temperature raise over ambient of 15°C.
 
 <img width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/thermal_test.png?raw=true">
 
----
-
 ## Luciferin Official PCB Upgradeability
 
 Luciferin PCBs are designed to be **future-proof and fully upgradable**.  
@@ -71,6 +69,8 @@ The Luciferin Module supports a wide range of boards with pin spacing of **6 × 
 - WaveShare **Zero** series
 - Seeed Studio **XIAO** series
 - ESP32 **Super Mini** series
+- Unexpected Maker **Tiny** series
+- Adafruit **QT Py** series
 - Other compatible boards with similar pin layouts
 
 ### Hardware and Software Configuration
@@ -98,7 +98,7 @@ Suppose your board has:
 - **3V3** on the first pin on the left
 
 You would then:
-
+raga
 - Add a solder bridge on **L1 – 5V** (left, first pin)
 - Add a solder bridge on **L2 – GND** (left, second pin)
 - Add a solder bridge on **R1 – 3V3** (right, first pin)
@@ -116,7 +116,7 @@ With the **Luciferin Module for the Official PCB**, you can:
 
 This modular approach ensures **maximum flexibility**, **long-term support**, and **freedom of choice** when building or upgrading your Luciferin setup.
 
-### Ethernet Support
+## Ethernet Support
 
 <img width="700" src="https://www.dpsoftware.org/pcb_eth.jpg">
 
@@ -143,9 +143,7 @@ Simply access the **Luciferin web interface**, enable Ethernet by checking the d
 
 Once configured, the device is ready to operate over Ethernet.
 
----  
-
-### Luciferin Case
+## Luciferin Case
 This is a case for the Official Printed Circuit Board for Luciferin.
 
 <img align="center" width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/luciferin_case_4_photos.png?raw=true">
@@ -168,7 +166,6 @@ Print details:
 [@pbl0m (Patrick Blom)](https://github.com/patrick-blom) is the designer and the author of this wonderful case, all credits belongs to him.  
 The case can be downloaded on [Thingverse](https://www.thingiverse.com/thing:5220580) or [Thangs](https://thangs.com/pbl0m/Luciferin%2520Case-51051).
 
----
 If you have some doubts or questions, feel free to join the community on  
 [![Discord](https://img.shields.io/discord/747247942074892328.svg?label=LUCIFERIN&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/aXf9jeN)  
 It is better ask twice than go wrong, if you like the project please cast a star here on GitHub.
