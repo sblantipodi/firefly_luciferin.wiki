@@ -80,13 +80,11 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 - Connect the power supply to the **first terminal block** (+ IN −)
 - Connect the LED strip power to the **second and third terminal blocks** (+ OUT −)
 - Connect the **data pin** of the LED strip to the **fourth or fifth terminal block**
-  - Supported GPIO list:  
-    👉 https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate
   - Using the **ALL** position allows GPIO switching via jumper
-- Optional relay support:  
-  👉 https://github.com/sblantipodi/firefly_luciferin/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip
-- ⚠️ **Do NOT place a jumper on USB pins if using a USB cable**  
-  Add the jumper only when USB is not used
+- Configure GPIOs: 👉 [documentation here](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)
+- Optional relay support: 👉 [documentation here](https://github.com/sblantipodi/firefly_luciferin/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip)  
+
+⚠️ **Do NOT place a jumper on USB pins if using a USB cable**. Add the jumper only when USB is not used.
 
 ---
 
