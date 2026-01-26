@@ -183,7 +183,7 @@ This adapts the module power routing to your board.
 
 ---
 
-## Ethernet Support
+## Luciferin Ethernet Module for the Official PCB
 
 <p align="center">
   <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/pcb_eth.jpg?raw=true">
