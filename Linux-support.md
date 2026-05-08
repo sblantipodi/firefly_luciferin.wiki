@@ -1,8 +1,8 @@
-**Firefly Luciferin** has a complete Linux support.
-Install packages come in two flavours, **RPM** and **DEB** but you can also get it sandboxed on Flathub and Snap Store.  
-There is also an [AUR version](https://aur.archlinux.org/packages/firefly-luciferin-git) for Arch Linux that is built from the official sources but that is maintained by Ape (Lauri Niskanen).   
+**Firefly Luciferin** has a complete Linux support.  
+Install packages come in two flavours, **RPM** and **DEB**, but you can also get it sandboxed on Flathub and Snap Store.  
+There is also an [AUR version](https://aur.archlinux.org/packages/firefly-luciferin-git) for Arch Linux that is built from the official sources but that is maintained by Ape (Lauri Niskanen).
 
-Due to dependencies, using sandboxed versions like Flatpak and Snap is recommended.
+Due to dependencies, using sandboxed versions like Flatpak or Snap is recommended on Linux.
 
 ![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linux_ui.png?raw=true)
 
@@ -17,11 +17,9 @@ dpkg -i FireflyLuciferinLinux.deb
 ```
 
 Once installed you can find the executable binary in:
-```
 /opt/FireflyLuciferin/bin
-```
 
-**Install via Flathub:**    
+**Install via Flathub:**
 
 <a href='https://flathub.org/apps/org.dpsoftware.FireflyLuciferin'><img width='196' alt='Download on Flathub' src='data/img/flathub-badge-en.svg'/></a>
 
@@ -29,6 +27,7 @@ Once installed you can find the executable binary in:
 
 <a href='https://snapcraft.io/fireflyluciferin'><img width='196' alt='Download on Snap Store' src='data/img/snap-badge.svg'/></a>
 
+---
 
 ## How to configure Luciferin autostart
 
@@ -36,7 +35,6 @@ If you are a Gnome user, you can start `Luciferin` after login / boot with a few
 the gnome-tweaks tool.
 
 <img width="700" src="data/img/gnome-tweaks.png">
-
 
 You can simply install it using apt with the following command:
 
@@ -49,7 +47,6 @@ You can simply install it using apt with the following command:
 <img width="400" src="data/img/autostart-capture.png">
 
 - Start gnome-tweaks and navigate to `Startup Applications`
-
 - Click the large "+"-Button and search for `Firefly Luciferin`
 
 <img width="700" src="data/img/gnome-tweaks-autostart.png">
@@ -58,46 +55,53 @@ You can simply install it using apt with the following command:
 
 On the next login / boot `Luciferin` will start automatically
 
-<sub>(Thanks to @patrick-blom for this Wiki page)</sup>
+<sub>(Thanks to @patrick-blom for this Wiki page)</sub>
+
+---
 
 ## Firewall
-If you are using the full firmware, Luciferin uses various ports for devices auto discovery.
+If you are using the full firmware, Luciferin uses various ports for devices auto discovery.  
 If Firefly Luciferin does not find your Glow Worm device, you may need to open this ports on your Firewall:
 - 4210
 - 5001
 - 5002
 - 5003
 
-## Audio features
-Audio features requires audio capture. Be sure to select the correct audio device for recording in your audio mixer.
+---
 
+## Audio features
+Audio features require audio capture. Be sure to select the correct audio device for recording in your audio mixer.
+
+---
 
 ## Luciferin supports Wayland
 
-If you use Wayland you must use the PIPEWIREXDG capture method,  
-XIMAGESRC instead.
+If you use Wayland you must use the `PIPEWIREXDG` capture method, not `XIMAGESRC`.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linuxpipelines.jpg?raw=true">  
+<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linuxpipelines.jpg?raw=true">
+
+---
 
 ## NVIDIA CUDA
 
-If you are using an `NVIDIA GPU` you can use the CUDA specific pipeline implemented in the `XIMAGESRC (NVIDIA)` and `PIPEWIREXDG (NVIDIA)` capture methods.  
+If you are using an `NVIDIA GPU` you can use the CUDA-specific pipeline implemented in the `XIMAGESRC (NVIDIA)` and `PIPEWIREXDG (NVIDIA)` capture methods.  
 If you want to use NVIDIA CUDA you need to have a capable GPU and you need [additional libs from GStreamer](https://gstreamer.freedesktop.org/documentation/installing/on-linux.html?gi-language=c).
+
+---
 
 ## Native Tray Icon
 
-Luciferin supports modern libraries for tray icons by creating a binding to them.
+Luciferin supports modern libraries for tray icons by creating a binding to them.  
 Most Linux distributions bundle `libayatana-appindicator3` or `libappindicator3` libraries.  
-If Luciferin detects either of these libraries, it automatically enables the tray icon feature.  
+If Luciferin detects either of these libraries, it automatically enables the tray icon feature.
 
 ![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/libayatana_appindicator.png?raw=true)
 
+---
+
 ## Native Notifications
 
-Luciferin supports modern libraries for notifications by creating a binding to them.
-If your distribution bundles `libnotify`, Luciferin automatically enables non intrusive notifications.  
+Luciferin supports modern libraries for notifications by creating a binding to them.  
+If your distribution bundles `libnotify`, Luciferin automatically enables non intrusive notifications.
 
 ![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/libnotify.png?raw=true)
-
-
-

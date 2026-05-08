@@ -1,45 +1,59 @@
 <img align="right" width="350" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/rgbcym_degree.jpg?raw=true">  
 
-HSL stands for Hue, Saturation & Lightness and it’s one of the main ways to represent RGB color values. You’ll also often see HSB, for Hue, Saturation & Brightness, which is essentially the same thing. 
+**HSL** stands for **Hue, Saturation & Lightness** and is one of the main ways to represent RGB color values.  
+You may also see **HSB** (Hue, Saturation & Brightness), which is essentially the same.
 
-The HSL Tuning control panel contains settings used to adjust the Hue, Saturation, and Lightness of LED strip. HSL tuning can be used to make slight shifts in hue to individual colors, to desaturate specific colors and to brighten or darken those colors.
+The **HSL Tuning control panel** allows you to adjust Hue, Saturation, and Lightness of your LED strip.  
+It can be used to:
+- Shift specific colors slightly
+- Desaturate certain colors
+- Brighten or darken specific colors
 
-HSL tuning comes in handy when you’re looking to make focused changes to specific colors within your screen capture. 
-Intensify a sunset, make a blue sky more vivid, make a green hat grey, and get creative.
+HSL tuning is particularly useful when you want to tweak specific colors from your screen capture.  
+For example: intensify a sunset, make a blue sky more vivid, make a green hat grey, or get creative with color adjustments.
 
-  
-**To access the HSL Tuning control panel go to -> `Settings` -> `Test Image` button.**
+---
 
-As soon as you access the functionality a test image is shown with the tuning control panel in the center.
+**To access HSL Tuning:**  
+`Settings` → `Test Image` button
+
+A **test image** will appear with the tuning control panel in the center:
 
 <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/test_image_anim_color.gif?raw=true">  
 
-You can choose, between six, the three primary colors (Red, Green and Blue) and the three complementary colors (Cyan, Magenta and Yellow), the color to be modified.  
-All colors have three horizontal sliders to adjust hue, saturation and lightness.  
+You can select **six colors**: three primary (Red, Green, Blue) and three complementary (Cyan, Magenta, Yellow).  
+Each color has **three horizontal sliders** to adjust Hue, Saturation, and Lightness.
 
 <p align="center">
 <img align="middle" width="650" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/color_correction_dialog.jpg?raw=true">  
 </p>
 
-The vertical slider is used to adjust the hue of the selected color, this affects test image only and not the calibration of the RGB strip.  
-If you click on the Master channel, all colors will be concerned with changes.
+The **vertical slider** adjusts the **hue** of the selected color (affects the test image only).  
 
 ## Hue
-The Hue is what we most often think as color. It’s calculated in degrees of the color wheel and it’s refers to a color wheel that goes from red, to yellow, to lime, to cyan, to blue, to magenta, and finally back to red. 
+Hue corresponds to what we most often think of as “color.”  
+It is calculated in degrees along a color wheel: red → yellow → lime → cyan → blue → magenta → red.
+
 <p align="center">
 <img align="middle" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/hue.jpg?raw=true">  
 </p>
 
 ## Saturation
-Saturation is how pure the hue is. A full saturation means that the pure base hue is used. Saturation is calculated as a percentage value between 0% and 100%. 0% saturation will always be black.
+Saturation determines **how pure a color is**.
+- **100%** → full, pure hue
+- **0%** → black
+
 <p align="center">
 <img align="middle" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/saturation.jpg?raw=true">  
 </p>
 
 ## Lightness / Brightness
-Lightness (or brightness) is the amount of white or black mixed in with the color. It’s also calculated as a percentage value between 0% and 100%. 0% lightness will also always be black.
+Lightness (or brightness) represents the amount of **white or black** mixed with a color.
+- **0%** → always black
+- **100%** → full brightness
+
 <p align="center">
 <img align="middle" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/lightness_brightness.jpg?raw=true">  
 </p>
 
-If you want to further improve the color accuracy, take a look at **white temperature and gamma correction [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance).**
+For further improvement of color accuracy, explore **white temperature and gamma correction** [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance).

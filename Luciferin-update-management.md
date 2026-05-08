@@ -1,32 +1,55 @@
-**Luciferin** is a suite with a PC software (Firefly Luciferin) and a firmware (Glow Worm Luciferin).  
+**Luciferin** is a suite composed of:
+- A PC software: **Firefly Luciferin**
+- A firmware: **Glow Worm Luciferin**
 
-You can find `Devices` tab under the `Settings` menu, in that screen you can check your current version of Firefly and GlowWorm.
+You can find the **Devices** tab under the `Settings` menu.  
+From this screen, you can check the currently installed versions of both Firefly Luciferin and Glow Worm Luciferin.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/device_tab.jpg?raw=true">  
+<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/device_tab.jpg?raw=true">
 
-As soon as you start Firefly Luciferin it checks for updates for both PC software and connected devices showing a changelog with the new features.
-  
+### Automatic Updates
+
+As soon as Firefly Luciferin starts, it automatically checks for updates for:
+- The PC software
+- All connected Glow Worm Luciferin devices
+
+When updates are available, a **changelog** is shown highlighting new features and improvements.
+
 <img align="center" width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/update_changelog.jpg?raw=true">
 
-Download and update takes place automatically.
+The download and update process is handled **automatically**.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/downloading.jpg?raw=true">    
-  
-NOTE: Updates can be triggered manually via the tray icon's `Update` menu.  
-If you want, you can disable the automatic update check via the `devices tab` in the `settings` menu.
+<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/downloading.jpg?raw=true">
 
-## Full firmware
-When Firefly Luciferin starts it searches for firmware updates, if there is an update Firefly Luciferin updates all the connected devices automatically.
-If you have multiple GlowWorm Luciferin devices connected to Firefly Luciferin PC software, all devices are updated in one shot.  
+> **NOTE:**  
+> Updates can also be triggered manually via the tray icon using the `Update` menu.  
+> Automatic update checks can be disabled from the **Devices tab** in the `Settings` menu.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/new_version.jpg?raw=true">
+---
 
-Firmware update process runs in background and it supports rollback for error management, a notification is sent to user when the firmware upgrade is completed.
+## Full Firmware Updates
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/upgrade_success.jpg?raw=true">
+When Firefly Luciferin starts, it also searches for **firmware updates**.  
+If a new firmware version is available, Firefly Luciferin automatically updates **all connected devices**.
 
-## Light firmware
-Light firmware must be upgraded manually.
-You can use the [web installer](https://sblantipodi.github.io/glow_worm_luciferin),  
-or if you prefer, you can download the firmware [here](https://github.com/sblantipodi/glow_worm_luciferin/releases) and flash it with your favourite tool.
+If you have multiple Glow Worm Luciferin devices connected, **all of them are updated in a single operation**.
 
+<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/new_version.jpg?raw=true">
+
+The firmware update process:
+- Runs in the background
+- Supports **rollback** for error management
+- Notifies the user once the update is completed
+
+<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/upgrade_success.jpg?raw=true">
+
+---
+
+## Light Firmware Updates
+
+The **Light firmware** must be upgraded manually.
+
+You can:
+- Use the official web installer  
+[![Web Installer](https://img.shields.io/website/https/sblantipodi.github.io/glow_worm_luciferin.svg?label=Web%20Installer&down_color=red&down_message=offline&up_color=4bc51d&up_message=online&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAD1BMVEUAAAD%2F%2F%2F%2F%2F%2F%2F%2F%2FVyL%2F%2F%2F8bK2t7AAAAA3RSTlMAARYXuUDOAAAAhklEQVR42u3WyQ2AMAwEQAz9lxxCCRCuONHse2XPy3JsS98EAAAAAAAAQDpAfLywAgAADAuoJ716dw4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAwgLcCAACQH%2FB3AAAAAAAAAPoDWovrxYdjBwAAmA7QerAKAADANICnD0sBAADIDjgAPijZuQgZskEAAAAASUVORK5CYII%3D)](https://sblantipodi.github.io/glow_worm_luciferin)  
+- Or download the firmware from the [releases page](https://github.com/sblantipodi/glow_worm_luciferin/releases) and flash it using your favourite tool

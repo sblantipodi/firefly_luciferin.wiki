@@ -6,9 +6,8 @@ To install a new BETA you need to do the following:
 2) `Start Firefly Luciferin software` and enjoy the new BETA features.
 3) If a BETA firmware is available, Firefly Luciferin BETA will update all the connected devices automatically (full firmware only).
 
-NOTE:  
-BETA software and firmware will be automatically updated to the latest stable as soon as a new stable version is available.
-Once the BETA switches to the stable version, Luciferin will continue to use the stable channel ignoring new BETAs.
+> BETA software and firmware will be automatically updated to the latest stable as soon as a new stable version is available.
+> Once the BETA switches to the stable version, Luciferin will continue to use the stable channel ignoring new BETAs.
 
 ----
 

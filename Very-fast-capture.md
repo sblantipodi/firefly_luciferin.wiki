@@ -1,15 +1,13 @@
-**If you want to increase performance in Windows 10/11, be sure to disable the [Windows Hardware GPU scheduler](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Issues#how-to-disable-windows-1011-hardware-gpu-scheduler).**
-
 ## What is the Performance Impact on your System?
 Firefly Luciferin is a very optimized software and it has **nearly no impact on your system performance**.  
-By default Firefly Luciferin captures at 30FPS, if you want you can unlock the framerate.  
-  
+By default Firefly Luciferin captures at 30FPS, if you want you can unlock the framerate.
+
 If you are using a slow microcontroller, capturing at a very high framerate will not help. If you right click the tray icon and then click `FPS`,
 you can see the output as shown in the image below. In that output you can see how fast the software is capturing the screen (producing)
-and how fast your microcontroller is able to process (consume) this data.  
+and how fast your microcontroller is able to process (consume) this data.
 
 <p align="center">
-  <img width="600" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/info_screen.png">
+  <img width="450" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/info_screen.png">
 </p>
 
 Increase `baud rate` accordingly to your microcontroller's serial speed, 500K is generally more than enough for 30FPS. Producers framerate should not exceed the consuming one, all data that is not consumed in time, is lost.
@@ -17,9 +15,9 @@ Higher baud rate allows for higher framerates when driving LEDs using USB cable 
 Increasing baud rate is not required if driving LEDs via WiFi or via Ethernet.
 
 Producer framerate should not exceed the consuming one, all data that is not consumed in time, is lost and may cause stuttering.   
-A good WiFi signal strength is required for wireless stream.  
+A good WiFi signal strength is required for wireless stream.
 
-**Wireless stream using UDP stream is faster than USB cable and it is generally recommended when using the FULL firmware.**  
+**Wireless stream using UDP stream is faster than USB cable and it is generally recommended when using the FULL firmware.**
 
 Please check what is the [best GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) for your use case for increased performance.
 
@@ -46,15 +44,14 @@ Please check what is the [best GPIO](https://github.com/sblantipodi/firefly_luci
 | **WiFi UDP GPIO5** | 45 FPS | 35 FPS |   
 | **USB GPIO2**      | 30 FPS | 25 FPS |    
 
-
-### ESP32 performance.    
-GPIO in use does not affect performance on ESP32. 
+### ESP32 performance.
+GPIO in use does not affect performance on ESP32.
 
 | 100 LEDs           | FPS (RGB) | FPS (RGBW) |   
 | :---               |:---------:|:----------:|   
 | **WiFi UDP**       |  300 FPS  |  235 FPS   |   
 | **USB**            |  150 FPS  |  150 FPS   |    
-| **Ethernet**       |  160 FPS  |  160 FPS   |   
+| **Ethernet**       |  160 FPS  |  160 FPS   |    
 
 | 300 LEDs           |   FPS (RGB)   |  FPS (RGBW)   |   
 | :---               |:-------:|:------:|   
@@ -68,7 +65,7 @@ GPIO in use does not affect performance on ESP32.
 | **USB**            | 40 FPS  | 40 FPS  |
 | **Ethernet**       |  60 FPS  |  47 FPS  |     
 
-Note: USB tests has been done at 1.5 million baudrate on both ESP8266 and ESP32. Both microcontrollers uses CH340 UART chip.
+Note: USB tests have been done at 1.5 million baudrate on both ESP8266 and ESP32. Both microcontrollers use CH340 UART chip.
 The Ethernet port guarantees better latency compared to other connection methods; however, at extremely high frame rates, it may have a higher overhead.
 Performance is influenced by the connection method and the CPU performance of the microcontroller.
 These benchmarks can help you understand what is best for your use case.
@@ -76,19 +73,19 @@ These benchmarks can help you understand what is best for your use case.
 ## The use of anti-lag technologies is recommended whenever possible
 When the GPU is under heavy load, for example, when running a video game, using anti-lag technologies like `NVIDIA Reflex-Boost` or `AMD Anti-Lag` can help maximize Luciferin’s response.
 
-## GPU hardware acceleration using Java Native Access 
+## GPU hardware acceleration using Java Native Access
 Screen capturing is pretty slow and very CPU intensive in Windows systems (Linux is much more efficient in this regard),
-for this reason I wrapped the Windows GDI32 C class using [Java Native Access](https://github.com/java-native-access/jna) to access Windows hardware acceleration.  
+for this reason I wrapped the Windows GDI32 C class using [Java Native Access](https://github.com/java-native-access/jna) to access Windows hardware acceleration.
 
-This API captures and delivers captured frames in GPU memory. 
+This API captures and delivers captured frames in GPU memory.
 
-If you are running Windows 8 or Windows 10/11 you can use `Desktop Duplication API (DDUPL)`, it's the fastest implementation yet, no lag, 
-no stutter, very small usage of resources. DDUPL is accessed via [JNA](https://github.com/java-native-access/jna) using the [GStreamer bindings for Java](https://gstreamer.freedesktop.org/bindings/java.html).  
+If you are running Windows 8 or Windows 10/11 you can use `Desktop Duplication API (DDUPL)`, it's the fastest implementation yet, no lag,
+no stutter, very small usage of resources. DDUPL is accessed via [JNA](https://github.com/java-native-access/jna) using the [GStreamer bindings for Java](https://gstreamer.freedesktop.org/bindings/java.html).
 
-## CPU acceleration using AVX SIMD extensions 
+## CPU acceleration using AVX SIMD extensions
 Firefly Luciferin detects your CPU capabilities and uses the best ones available.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/simd.png?raw=true">
+<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/simd.png?raw=true">
 
 `Advanced Vector Extensions` are `Single Instruction, Multiple Data` extensions to the x86 instruction set architecture for microprocessors from Intel and Advanced Micro Devices (AMD).  
 AVX 512 and AVX 256 offer great performance and resource optimization benefits.  

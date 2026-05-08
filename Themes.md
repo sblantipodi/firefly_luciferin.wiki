@@ -1,11 +1,13 @@
-`Firefly Luciferin` supports themes.  
+`Firefly Luciferin` supports multiple themes to match your preferred look and environment.
 
-You can change it in the mode tab:
-<br>  
-<img width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/themes.gif?raw=true">  
+You can change the theme directly from the **Mode** tab:
 
-Classic theme
-![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/default_theme.png?raw=true)
+<img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/themes.gif?raw=true">  
 
-Dark theme
-![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dark_theme.png?raw=true)
+### Classic Theme
+
+![Classic theme](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/default_theme.png?raw=true)
+
+### Dark Theme
+
+![Dark theme](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dark_theme.png?raw=true)

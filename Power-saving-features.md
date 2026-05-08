@@ -1,35 +1,47 @@
-## Turn off LEDs for long inactivity period
+## Turn off LEDs during long inactivity periods
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/power_saving.jpg?raw=true">
+<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/power_saving.jpg?raw=true">
 
-`Luciferin` is able to detect inactivity on the LEDs strip, you can choose to turn off LEDs if there is no activity on screen for the configured number of minutes.
-The energy saving function is also activated when the screensaver is active.
-If the power saving feature is active, LEDs will be turned off when you turn off the PC.
+`Luciferin` can detect inactivity on the LED strip and automatically turn off the LEDs after a configurable number of minutes.  
+The **energy-saving feature** is also activated when the screensaver is on.  
+If this feature is enabled, LEDs will automatically turn off when you turn off the PC.
+
+---
 
 ## Add a relay to cut power to the LED strip
 
-There is one tiny controller for each LED on the LED strip, this means that the LED strip continue to consume power even when all the LEDs are powered off. A WS2812B LED strip with 300 LEDs consume up to 6W when all the LEDs are powered off.
+Each LED on the strip has its own tiny controller, meaning the strip **still consumes power even when all LEDs are off**.  
+For example, a WS2812B LED strip with 300 LEDs consumes up to **6W** when off.
 
-Including a power relay can prevent this energy being wasted.  
+Including a **power relay** can prevent this energy waste.
 
-Some devices, like the DigUno and certain Gledopto models, have an integrated relay. In these cases, it’s necessary to configure the relay GPIO even if no external relays are used.
+Some devices, like **DigUno** and certain **Gledopto models**, have an integrated relay.  
+Even with an integrated relay, you must configure the **relay GPIO** in Luciferin.
 
 <img align="center" width="250" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/relay.jpg?raw=true">
 
-You have two options:
-1) Add a relay in the DC path after the LED's power supply.
-2) Add a relay in the AC path before the LED's power supply.
-You can still power the ESP via a USB cable using a separate power supply like a phone charger.
+### Relay installation options
 
-`Luciferin` sends an HIGH signal to GPIO some milliseconds before the LEDs are turned on and a LOW signal some seconds after the LEDs are powered off.
+1. Add a relay in the **DC path** after the LED power supply.
+2. Add a relay in the **AC path** before the LED power supply.
 
-- Relay is controlled via GPIO12 on ESP8266
-- Relay is controlled via GPIO12 and GPIO22 on ESP32
+> You can still power the ESP via USB using a separate power supply (e.g., a phone charger).
 
-NOTE: Some devices, like GLEDOPTO ones, need the GPIO signal to be inverted. You can enable this option when configuring the GPIO.  
+`Luciferin` controls the relay as follows:
 
-Here you can [learn how to change the GPIO in use](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+- Sends a **HIGH signal** to the GPIO a few milliseconds **before** the LEDs are turned on
+- Sends a **LOW signal** a few seconds **after** the LEDs are turned off
 
+Default relay GPIOs:
+- **ESP8266:** GPIO12
+- **ESP32:** GPIO12 and GPIO22
 
-**PLEASE DOUBLE CHECK YOUR RELAY RATING BEFORE USING IT, __DC RATING IS USUALLY DIFFERENT FROM THE AC RATING__.  
-USING A RELAY WHEN THE ESP IS CONNECTED TO USB IS NOT RECOMMENDED.** 
+> Note: Some devices, like certain **GLEDOPTO** models, require the GPIO signal to be **inverted**.  
+> You can enable this option in the GPIO settings.
+
+Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+
+---
+
+**⚠️ PLEASE DOUBLE-CHECK YOUR RELAY RATING BEFORE USING IT**
+- DC rating is usually different from AC rating

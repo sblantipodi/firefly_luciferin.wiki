@@ -1,46 +1,58 @@
-## Night mode 
-Luciferin offers many features for `eye care`, the first being the `night mode` which can be enabled directly from the `misc tab`.  
-By setting a percentage above 0%, the `night mode` will be activated and will start to reduce the brightness within the time interval set according to the set percentage.
+## Night Mode
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/night_mode.jpg?raw=true">  
+Luciferin offers several **eye care** features, starting with **Night Mode**, which can be enabled directly from the **Misc** tab.
 
-## Eye care dialog
-If you click the **`☰`** button you can access the `eye care` dialog where you can enable other `eye care` features.  
+By setting a percentage above **0%**, Night Mode becomes active and gradually reduces brightness within the configured time interval, based on the selected percentage.
 
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/eye_care_dialog.jpg?raw=true">  
+<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/night_mode.jpg?raw=true">  
 
-Eye care dialog offers the following features:
-- **Night light:** Use warmer colors to block blue light. The higher you raise the level, the more blue light will be blocked. The 'Auto' setting syncs with the night light setting in your operating system.
-- **Luminosity threshold:** If enabled LEDs will never turn off in black scenes, a soft and gentle light is used instead.
-- **Peak brightness limit:** Limit peak brightness without affecting lower brightness scenes.
-- **Light dependent resistor (LDR):** Brightness will be controlled by your [LDR sensor](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode#automatic-brightness-control-using-ldr). The following functionalities require the LDR sensor. 
-    - **Room brightness:** Current brightness level read by the LDR sensor.
-    - **LDR reading interval:** Interval in minutes between LDR readings.
-    - **Turn off LEDs during readings:** Turn off LEDs between readings, this is useful if you have the LDR near the LEDs
-    - **Minimum LED brigthness:** Use a minimum brightness level when the room is very dark.
-    - **Calibrate LDR:** Current brightness level of the room will be used as the maximum level from which to start adjusting the brightness of the LED strip. Calibration takes up to 5 seconds.
+## Eye Care Dialog
 
-## Automatic brightness control using LDR 
+By clicking the **`☰`** button, you can access the **Eye Care** dialog, where additional eye care features can be enabled.
 
-A photoresistor (also known as light-dependent resistor or LDR) is a passive component that decreases resistance with respect to receiving luminosity (light) on the component's sensitive surface.
+<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/eye_care_dialog.jpg?raw=true">  
 
-<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/PCB_ESP8266/img/ldr_image.jpg?raw=true">
+The Eye Care dialog provides the following features:
 
-Luciferin can use this cheap component to automatically adjust the brightness of the LED strip according to the brightness of the room.
+- **Night light:** Uses warmer colors to reduce blue light exposure. Increasing the level blocks more blue light. The **Auto** option synchronizes with your operating system’s night light setting.
+- **Luminosity threshold:** Prevents LEDs from turning completely off during black scenes, using a soft and gentle light instead.
+- **Peak brightness limit:** Limits peak brightness without affecting low-brightness scenes.
+- **Light Dependent Resistor (LDR):** Automatically adjusts LED brightness based on ambient light using an external sensor.  
+  The following options require an LDR sensor:
+  - **Room brightness:** Current brightness level detected by the LDR.
+  - **LDR reading interval:** Time interval (in minutes) between brightness readings.
+  - **Turn off LEDs during readings:** Temporarily turns off LEDs during LDR readings, useful when the sensor is close to the LEDs.
+  - **Minimum LED brightness:** Ensures a minimum brightness level when the room is very dark.
+  - **Calibrate LDR:** Uses the current room brightness as the maximum reference level for brightness adjustment. Calibration takes up to 5 seconds.
 
-This feature is optional but requires an LDR paired with a 10K Ohm resistor once enabled. GL5516 LDR is good ones for the purpose.  
+## Automatic Brightness Control Using LDR
 
-If you are using a custom PCB you can connect the LDR to `GPIO36 or GPIO33 if using ESP32`, and to `A0 if using an ESP8266`.
+A photoresistor, also known as a **Light Dependent Resistor (LDR)**, is a passive component whose resistance decreases as the amount of incoming light increases.
 
-If you are using the [Luciferin Official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB), just connect the LDR on the R5 silkscreen and the 10K Ohm resistor on the R4 silkscreen.
+<img align="center" width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/ldr_image.jpg?raw=true">
 
-Once auto brightness is enabled, brightness can't be adjusted manually.
+Luciferin can use this inexpensive component to automatically adjust LED strip brightness based on the ambient light level in the room.
 
-If your room is not really bright and you want to use the current brightness of the room as the maximum brightness, you can calibrate the LDR by clicking the `✔` button.
-Current brightness level of the room will be used as the maximum level from which to start adjusting the brightness of the LED strip.
+This feature is optional but requires an LDR paired with a **10 kΩ resistor**.  
+The **GL5516** LDR is a good choice for this purpose.
 
-Here you can [learn how to change the GPIO in use](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+### Wiring
+
+If you are using the [Luciferin Official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB), simply connect:
+- the LDR to the **R5** silkscreen
+- the 10 kΩ resistor to the **R4** silkscreen
+
+Once automatic brightness control is enabled, **manual brightness adjustment is disabled**.
+
+If your room is not particularly bright and you want to use the current ambient light as the maximum brightness reference, you can calibrate the LDR by clicking the **`✔`** button.  
+The current room brightness will then be used as the maximum reference level for LED brightness adjustment.
+
+> NOTE: If your microcontroller supports an ADC (Analog-to-Digital Converter) on the pin where you connect the LDR resistor, you will get very accurate readings, with up to 4096 distinct levels.
+> If the pin you use for the LDR does not support ADC, then you will only get two possible readings: high brightness or low brightness.
+
+Learn more about [how to change the GPIO in use for LDR](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
 
 ---
 
-If you want to reduce the eye strain even more, please have a look at the [Smoothing feature that uses Linear Interpolation with Frame Insertion](https://github.com/sblantipodi/firefly_luciferin/wiki/Smoothing-color-transitions).
+If you want to reduce eye strain even further, take a look at the  
+[Smoothing feature using Linear Interpolation with Frame Insertion](https://github.com/sblantipodi/firefly_luciferin/wiki/Smoothing-color-transitions).
