@@ -182,6 +182,11 @@ Solder bridges:
 
 This adapts the module power routing to your board.
 
+The LDR hole (top-right of the PCB) is a flexible connection point for the LDR sensor's ADC pin.
+
+If you solder the solder joint → the LDR sensor is automatically connected to the default ADC pin (the one printed on the silkscreen). No extra wiring needed.
+If you leave the solder joint open → the default connection is broken, and you can run a wire from any ADC pin you prefer to that LDR hole. This lets you choose a different ADC pin than the default one.
+
 ---
 
 ## Luciferin Ethernet Module for the Official PCB
