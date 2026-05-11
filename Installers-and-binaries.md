@@ -16,9 +16,10 @@ You can download the latest installers from the release page:
 
 - <a href='https://flathub.org/apps/org.dpsoftware.FireflyLuciferin'><img width='150' alt='Download on Flathub' src='data/img/flathub-badge-en.svg'/></a>
 - <a href='https://snapcraft.io/fireflyluciferin'><img width='150' alt='Download on Snap Store' src='data/img/snap-badge.svg'/></a>
-- **Arch Linux**: [AUR package](https://aur.archlinux.org/packages/firefly-luciferin-git) maintained by Ape (Lauri Niskanen), built from official sources.
 
 Due to dependencies, using sandboxed versions like Flatpak or Snap is recommended on Linux.
+
+NOTE: Arch Linux [AUR package](https://aur.archlinux.org/packages/firefly-luciferin-git) is built from official sources but it's not an official supported package.
 
 ---
 
