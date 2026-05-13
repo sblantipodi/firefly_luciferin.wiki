@@ -6,6 +6,9 @@ You can choose to use:
 - **One microcontroller for all monitors**
 - **One microcontroller per monitor**
 
+Note: driving a large number of LEDs on a single microcontroller can be problematic.  
+Please take a look at [these benchmarks](https://github.com/sblantipodi/firefly_luciferin/wiki/Very-fast-capture) to get an idea of how many LEDs your microcontroller can realistically handle.
+
 ---
 
 ## Pros of one microcontroller per monitor
