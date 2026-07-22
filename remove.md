@@ -46,7 +46,7 @@ Users can also set a starting base gamma value, which defaults to 2.2, on top of
 
 ---
 
-In recent updates `Luciferin` upgraded its internal color processing and frame interpolation pipeline from 8 bit integers to high precision 32 bit floating point math. Prevents intermediate rounding loss, delivering flawlessly smooth color fades, rich dark scene contrast, and artifact free LED rendering.
+Firefly Luciferin (v2.29.5) upgraded its internal color‑processing and frame‑interpolation pipeline from 8‑bit integer math to high‑precision 32‑bit floating‑point computation. This transition eliminated intermediate rounding loss and delivered perfectly smooth color fades, richer dark‑scene contrast, and artifact‑free LED rendering.
 
 <img align="center" src="https://github.com/sblantipodi/firefly_luciferin/blob/rle-map_tofix/data/img/adaptive_gamma_8_32bit.gif?raw=true">  
 
