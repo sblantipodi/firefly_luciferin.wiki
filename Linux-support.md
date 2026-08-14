@@ -75,20 +75,34 @@ Audio features require audio capture. Be sure to select the correct audio device
 
 ---
 
-## Luciferin supports Wayland
+## Wayland support and Hardware Acceleration
 
-If you use Wayland you must use the `PIPEWIREXDG` capture method, not `XIMAGESRC`.
+If you use Wayland you must use the `PIPEWIREXDG` capture method.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linuxpipelines.jpg?raw=true">
 
+The capture pipeline can run in two modes:
+
+- **CPU (XIMAGESRC/PIPEWIRESRC):** all scaling and format conversion happens on the CPU, in system memory. This is the most portable mode, working on any hardware with no special requirements, at the cost of higher CPU load.
+
+- **GPU (XIMAGESRC/PIPEWIRESRC with NVIDIA, AMD or Intel acceleration):** the frame is uploaded to GPU memory and all operations (scale, convert) happen directly there, in DMA (Direct Memory Access), without round tripping through system RAM between stages. This drastically reduces CPU load and improves efficiency, especially at higher resolutions/framerates but requires a GPU.
+
+In short: CPU = universal compatibility, GPU = efficiency via DMA processing on the graphics card.
+
 ---
 
-## NVIDIA CUDA
+## NVIDIA CUDA optimizations
 
 If you are using an `NVIDIA GPU` you can use the CUDA-specific pipeline implemented in the `XIMAGESRC (NVIDIA)` and `PIPEWIREXDG (NVIDIA)` capture methods.  
 If you want to use NVIDIA CUDA you need to have a capable GPU and you need [additional libs from GStreamer](https://gstreamer.freedesktop.org/documentation/installing/on-linux.html?gi-language=c).
 
-You need to install the NVIDIA CUDA Toolkit before proceeding.
+You need to install the NVIDIA CUDA Toolkit before proceeding. Flatpak version bundles the required CUDA libraries.
+
+---
+
+## AMD and Intel optimizations
+
+If you are using an `AMD or Intel GPU/iGPU` you can use the `PIPEWIREXDG (AMD/INTEL)` capture methods.
 
 ---
 

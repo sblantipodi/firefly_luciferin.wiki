@@ -15,6 +15,10 @@ This example shows the result when **six LEDs are grouped together**:
 ![settings_screen](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/groupleds_ti.gif?raw=true)
 
 LED grouping helps:
+- LED grouping transmits only the minimal set of color values (e.g., 100 LEDs with group size 2 send only 50 values). The microcontroller expands the grouped data locally for optimal efficiency and latency.
 - Reduce visual noise caused by very dense LED strips
 - Improve color uniformity
 - Reduce processing load when using a large number of LEDs
+
+> For more information on how compression works, see [Lossless compression and overlay](https://github.com/sblantipodi/firefly_luciferin/wiki/Lossless-compression-and-overlay).
+

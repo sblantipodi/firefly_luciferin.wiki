@@ -15,10 +15,11 @@
 - [Surround lighting with satellites](https://github.com/sblantipodi/firefly_luciferin/wiki/Surround-lighting-with-satellites)
 
 ### Features
-- [Color temperature and Gamma](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance)
+- [Color temperature and Adaptive Gamma](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance)
 - [Color grading: HSL tuning](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning))
 - [Light effects](https://github.com/sblantipodi/firefly_luciferin/wiki/Light-effects)
 - [Smoothing color transitions](https://github.com/sblantipodi/firefly_luciferin/wiki/Smoothing-color-transitions)
+- [Lossless compression and Overlay](https://github.com/sblantipodi/firefly_luciferin/wiki/Lossless-compression-and-overlay)  
 - [Aspect ratio](https://github.com/sblantipodi/firefly_luciferin/wiki/Aspect-ratio)
 - [Eye care and night mode](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode)
 - [Themes](https://github.com/sblantipodi/firefly_luciferin/wiki/Themes)
@@ -30,6 +31,7 @@
 - [Tray icon shortcuts](https://github.com/sblantipodi/firefly_luciferin/wiki/Tray-icon-shortcuts)  
 - [Linux support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support)  
 - [Using the Access Point](https://github.com/sblantipodi/firefly_luciferin/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point)
+- [MCP and AI Agents](https://github.com/sblantipodi/firefly_luciferin/wiki/MCP-and-AI-Agents)
 - [Home Assistant integration](https://github.com/sblantipodi/firefly_luciferin/wiki/Home-Automation-configs)
 
 ### How to get help

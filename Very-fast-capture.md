@@ -91,3 +91,29 @@ Firefly Luciferin detects your CPU capabilities and uses the best ones available
 AVX 512 and AVX 256 offer great performance and resource optimization benefits.  
 The Info menu displays the current CPU latency. Lower values indicate better performance. This value can be influenced by your screen resolution, capture area dimensions, CPU/RAM overclocking, and AVX extensions available on the CPU.
 Auto settings is the recommended option.
+
+# SIMD Benchmark
+
+At startup, the system benchmarks two SIMD (vectorized) processing strategies on real frames and picks the fastest one for the host CPU. After selection, only the winner is used.
+
+#### Why
+
+Processing every captured frame is the single biggest CPU bottleneck. SIMD (AVX2 / AVX-512) processes **16–32 pixels at once** instead of one at a time, but different CPUs execute different vector strategies at different speeds. A static choice would be suboptimal on some hardware - so the system measures and decides at runtime.
+
+#### How
+
+| Phase | What happens |
+|-------|-------------|
+| **Detect** | Checks if the CPU supports SIMD. Falls back to a scalar loop if not. |
+| **Benchmark** | For a few milliseconds, processes frames with **both** strategies - `FULL_VECTOR` (one vector per iteration) and `DOUBLE_VECTOR` (two vectors per iteration) - and accumulates nanoseconds per LED. |
+| **Select** | Picks the strategy with the lowest average time. |
+| **Run** | Uses the winner for the rest of the session. |
+
+#### Override
+
+| Environment variable | Effect |
+|----------------------|--------|
+| `LUCIFERIN_SIMD_STRATEGY_OVERRIDE=FULL_VECTOR` | Skip benchmark, always use FULL_VECTOR |
+| `LUCIFERIN_SIMD_STRATEGY_OVERRIDE=DOUBLE_VECTOR` | Skip benchmark, always use DOUBLE_VECTOR |
+| (not set) | Runtime benchmark runs normally |
+
