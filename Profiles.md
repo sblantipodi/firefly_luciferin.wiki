@@ -28,3 +28,18 @@ You can configure the following triggers:
 - Monitor a running process (for example `steam.exe`) and apply the profile when it is detected
 - Monitor the active window and apply the profile when it enters fullscreen mode
 - Monitor CPU and GPU load and apply the profile when a specified threshold is exceeded
+
+### Starting a profile from the command line
+
+You can start Luciferin with a specific profile directly from the command line:
+
+```text
+FireflyLuciferin.exe 1 "profilename" -h
+```
+
+Where:
+
+* `FireflyLuciferin.exe` is the Luciferin executable
+* `1` is the instance number (1,2 or 3 for the three monitors)
+* `"profilename"` is the profile name
+* `-h` starts Luciferin in headless mode

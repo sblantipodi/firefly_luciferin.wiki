@@ -3,6 +3,8 @@ Install packages come in two flavours, **RPM** and **DEB**, but you can also get
 
 Due to dependencies, using sandboxed versions like Flatpak or Snap is recommended on Linux.
 
+The supported architectures are `x86-64` and `ARM64`.
+
 ![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linux_ui.png?raw=true)
 
 **Install via RPM:**
@@ -85,9 +87,13 @@ The capture pipeline can run in two modes:
 
 - **CPU (XIMAGESRC/PIPEWIRESRC):** all scaling and format conversion happens on the CPU, in system memory. This is the most portable mode, working on any hardware with no special requirements, at the cost of higher CPU load.
 
-- **GPU (XIMAGESRC/PIPEWIRESRC with NVIDIA, AMD or Intel acceleration):** the frame is uploaded to GPU memory and all operations (scale, convert) happen directly there, in DMA (Direct Memory Access), without round tripping through system RAM between stages. This drastically reduces CPU load and improves efficiency, especially at higher resolutions/framerates but requires a GPU.
+- **GPU (PIPEWIRESRC with OpenGL NVIDIA, AMD or Intel acceleration):** the frame is uploaded to GPU memory and all operations (scale, convert) happen directly there, in DMA (Direct Memory Access), without round tripping through system RAM between stages. This drastically reduces CPU load and improves efficiency, especially at higher resolutions/framerates but requires a GPU.
 
 In short: CPU = universal compatibility, GPU = efficiency via DMA processing on the graphics card.
+
+**If you have properly installed and fully working GPU drivers, you should prefer the GPU‑specific accelerated backend for your graphics card.**  
+If you experience issues, switch to the generic OpenGL backend.  
+If none of the GPU paths work, fall back to the CPU‑compatible version, which offers the highest level of reliability across all hardware.  
 
 ---
 
@@ -96,7 +102,7 @@ In short: CPU = universal compatibility, GPU = efficiency via DMA processing on 
 If you are using an `NVIDIA GPU` you can use the CUDA-specific pipeline implemented in the `XIMAGESRC (NVIDIA)` and `PIPEWIREXDG (NVIDIA)` capture methods.  
 If you want to use NVIDIA CUDA you need to have a capable GPU and you need [additional libs from GStreamer](https://gstreamer.freedesktop.org/documentation/installing/on-linux.html?gi-language=c).
 
-You need to install the NVIDIA CUDA Toolkit before proceeding. Flatpak version bundles the required CUDA libraries.
+You need to install the [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda/toolkit) before proceeding. Flatpak version bundles the required CUDA libraries.
 
 ---
 
@@ -104,7 +110,14 @@ You need to install the NVIDIA CUDA Toolkit before proceeding. Flatpak version b
 
 If you are using an `AMD or Intel GPU/iGPU` you can use the `PIPEWIREXDG (AMD/INTEL)` capture methods.
 
+You may need additionl libs for example:  
+`sudo apt install --reinstall intel-media-va-driver libigdgmm12 libva2 libva-drm2 vainfo` for Intel or  
+`sudo apt install --reinstall mesa-va-drivers libva2 libva-drm2 vainfo` for AMD
 ---
+
+## OpenGL optimizations
+
+If the other optimizations specific to your GPU don't work, you can try the OpenGL optimization instead.
 
 ## Native Tray Icon
 
