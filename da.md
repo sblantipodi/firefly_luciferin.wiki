@@ -4,4 +4,4 @@
 
 <img alt="Untitled" src="https://github.com/user-attachments/assets/76476a10-69b7-4039-9da4-2a4bcfbd6333" />
 
-<img width="1920" height="800" alt="lutt" src="https://github.com/user-attachments/assets/29c97d45-42f6-469a-8444-204d438a3784" />
+<img  alt="lutt" src="https://github.com/user-attachments/assets/29c97d45-42f6-469a-8444-204d438a3784" />
