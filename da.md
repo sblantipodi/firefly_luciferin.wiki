@@ -6,4 +6,4 @@
 
 <img  alt="lutt" src="https://github.com/user-attachments/assets/29c97d45-42f6-469a-8444-204d438a3784" />
 
-<img  alt="luttt" src="https://github.com/user-attachments/assets/dfa29e95-b2b7-471d-95e2-57f5f28e4101" />
+<img  alt="luttt_cube" src="https://github.com/user-attachments/assets/d8bcd3aa-878e-4f54-a160-973993f9eefd" />
