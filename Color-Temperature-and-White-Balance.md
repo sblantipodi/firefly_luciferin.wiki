@@ -29,6 +29,6 @@ The corresponding gamma controls are also available in the web interface.
 
 <!-- Screenshot: base Gamma control and automatic-gamma dialog showing Low, Medium, and High. -->
 
-For a fixed curve, disable automatic gamma and adjust the base value manually. For HDR color conversion, use the separate [HDR to SDR and LUT](https://github.com/sblantipodi/toremove/wiki/HDR-to-SDR-and-LUT) settings; gamma is not a replacement for tone mapping.
+For a fixed curve, disable automatic gamma and adjust the base value manually. For HDR color conversion, use the separate [HDR to SDR and LUT](https://github.com/sblantipodi/firefly_luciferin/wiki/HDR-to-SDR-and-LUT) settings; gamma is not a replacement for tone mapping.
 
-For correcting specific colors, see [Color Grading](https://github.com/sblantipodi/toremove/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning)).
+For correcting specific colors, see [Color Grading](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning)).

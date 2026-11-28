@@ -59,11 +59,11 @@ Firefly's tuning sliders apply **adjustments** to captured colors rather than re
 <img align="middle" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/lightness_brightness.jpg?raw=true">  
 </p>
 
-For further improvement of color accuracy, explore **white temperature and gamma correction** [here](https://github.com/sblantipodi/toremove/wiki/Color-Temperature-and-White-Balance).
+For further improvement of color accuracy, explore **white temperature and gamma correction** [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance).
 
 ## Calibration order
 
-First check [white balance and gamma](https://github.com/sblantipodi/toremove/wiki/Color-Temperature-and-White-Balance). For a captured HDR signal or a dedicated calibration profile, also consider [HDR to SDR and LUT](https://github.com/sblantipodi/toremove/wiki/HDR-to-SDR-and-LUT). Then use HSL tuning for individual color ranges.
+First check [white balance and gamma](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance). For a captured HDR signal or a dedicated calibration profile, also consider [HDR to SDR and LUT](https://github.com/sblantipodi/firefly_luciferin/wiki/HDR-to-SDR-and-LUT). Then use HSL tuning for individual color ranges.
 
 <!-- Screenshot: current color-grading controls, including the corresponding settings in the Firefly web interface. -->
 

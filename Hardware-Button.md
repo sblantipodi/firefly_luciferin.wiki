@@ -4,7 +4,7 @@ A hardware button lets you turn **Glow Worm FULL** lighting on or off directly a
 
 Use a momentary button between the configured **button GPIO** and **GND**. Glow Worm uses **INPUT_PULLUP**: the input is high when released and low when pressed.
 
-The default pin depends on the chip and board. Check [Supported GPIO and Baud Rate](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate) and any prebuilt board wiring rather than assuming GPIO0 applies to every controller.
+The default pin depends on the chip and board. Check [Supported GPIO and Baud Rate](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) and any prebuilt board wiring rather than assuming GPIO0 applies to every controller.
 
 ## Why a pull up is needed
 

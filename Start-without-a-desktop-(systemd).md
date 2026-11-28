@@ -1,6 +1,6 @@
 Run Firefly as a **user service** when you want HDMI capture to start on a Linux host without logging into a desktop. This suits a Raspberry Pi beside the TV, controlled through Firefly's web interface.
 
-For PC screen capture, use [desktop autostart](https://github.com/sblantipodi/toremove/wiki/Linux-support#how-to-configure-luciferin-autostart) instead: capturing a desktop requires an active graphical session.
+For PC screen capture, use [desktop autostart](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support#how-to-configure-luciferin-autostart) instead: capturing a desktop requires an active graphical session.
 
 ## Prepare the setup
 
@@ -84,7 +84,7 @@ systemctl --user stop luciferin.service
 systemctl --user restart luciferin.service
 ```
 
-From your phone or another computer on the same network, open `http://HOST_IP:8091`. If it does not open, check the service logs and the [firewall ports](https://github.com/sblantipodi/toremove/wiki/Linux-support#firewall).
+From your phone or another computer on the same network, open `http://HOST_IP:8091`. If it does not open, check the service logs and the [firewall ports](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support#firewall).
 
 ## Disable the service
 

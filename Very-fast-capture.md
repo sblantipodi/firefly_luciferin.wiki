@@ -16,10 +16,10 @@ A higher capture target helps only if the host, connection, and controller can k
 
 - **USB serial:** use a baud rate supported by the controller and serial adapter.
 - **WiFi/Ethernet:** baud rate does not control the network stream. Keep the connection stable and check controller throughput.
-- **Large strips:** [grouping](https://github.com/sblantipodi/toremove/wiki/Group-LEDs) and [lossless compression](https://github.com/sblantipodi/toremove/wiki/Lossless-compression-and-overlay) reduce processing or transmitted data in different ways.
+- **Large strips:** [grouping](https://github.com/sblantipodi/firefly_luciferin/wiki/Group-LEDs) and [lossless compression](https://github.com/sblantipodi/firefly_luciferin/wiki/Lossless-compression-and-overlay) reduce processing or transmitted data in different ways.
 - **Smoothing:** an independent output worker can generate LED updates between captured frames; this is separate from browser live preview.
 
-For controller wiring, see [Supported GPIO and Baud Rate](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate).
+For controller wiring, see [Supported GPIO and Baud Rate](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate).
 
 ### ESP8266 performance.
 
@@ -77,7 +77,7 @@ When the GPU is under heavy load, for example, when running a video game, using 
 
 Windows desktop capture uses native Desktop Duplication backends, including **DX12 GPU** and **DX11 GPU**. GDI based capture is a separate compatibility path, not the same GPU capture API.
 
-On Linux, available accelerated methods depend on X11/Wayland or USB capture and the installed drivers/media libraries. See [Linux support](https://github.com/sblantipodi/toremove/wiki/Linux-support#wayland-support-and-hardware-acceleration).
+On Linux, available accelerated methods depend on X11/Wayland or USB capture and the installed drivers/media libraries. See [Linux support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support#wayland-support-and-hardware-acceleration).
 
 ## CPU acceleration using AVX SIMD extensions
 

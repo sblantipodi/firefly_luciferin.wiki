@@ -4,7 +4,7 @@ Use a **BETA/development build** when you want to test an upcoming feature or he
 
 Back up your Firefly configuration folder, including profiles and custom `cube_lut` files. Installation normally keeps your configuration, but a development build can migrate settings.
 
-Find the folder through [Debug](https://github.com/sblantipodi/toremove/wiki/Debug#find-configuration-and-logs). Check the build's notes for any required Glow Worm firmware update.
+Find the folder through [Debug](https://github.com/sblantipodi/firefly_luciferin/wiki/Debug#find-configuration-and-logs). Check the build's notes for any required Glow Worm firmware update.
 
 ## Install a development build
 
@@ -19,7 +19,7 @@ For Flatpak or Snap, follow the distribution's available channels rather than as
 
 The [Glow Worm Web Installer](https://sblantipodi.github.io/glow_worm_luciferin) lets you select a BETA version when one is available.
 
-FULL firmware may also be updated through Firefly when the build selects that firmware channel and the controller supports automatic updates. LIGHT firmware is updated manually. See [Update management](https://github.com/sblantipodi/toremove/wiki/Luciferin-update-management).
+FULL firmware may also be updated through Firefly when the build selects that firmware channel and the controller supports automatic updates. LIGHT firmware is updated manually. See [Update management](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-update-management).
 
 ## Return to stable
 

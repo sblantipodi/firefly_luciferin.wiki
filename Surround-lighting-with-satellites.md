@@ -19,7 +19,7 @@ flowchart LR
     Sat2 --> LEDs2["Satellite 2 LEDs"]
 ```
 
-See the [connection overview in Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start#1-choose-your-capture-mode) for an illustrated setup.
+See the [connection overview in Quick start](https://github.com/sblantipodi/firefly_luciferin/wiki/Quick-start#1-choose-your-capture-mode) for an illustrated setup.
 
 <!-- Optional illustration: add a crop of the satellite section from data/img/luciferin-capture-overview-v4.png. -->
 
@@ -30,7 +30,7 @@ See the [connection overview in Quick start](https://github.com/sblantipodi/tore
 Open **Devices → Satellite Manager** in Firefly's dedicated desktop interface, or the satellite settings in its web interface.
 
 1. Enter the satellite controller's **IP address**.
-2. Choose its **display zone**, such as left, right, top, bottom, or all zones. For a named custom zone, configure it in the [Test Image](https://github.com/sblantipodi/toremove/wiki/Test-image-and-latency-test).
+2. Choose its **display zone**, such as left, right, top, bottom, or all zones. For a named custom zone, configure it in the [Test Image](https://github.com/sblantipodi/firefly_luciferin/wiki/Test-image-and-latency-test).
 3. Enter the **number of LEDs** connected to that controller.
 4. Choose the algorithm:
    - **Average:** preserves color variation across the selected zone, adapting it to the satellite's LED count.

@@ -7,7 +7,7 @@ MQTT is **optional**. Configure it only if you want broker based control or Home
 This is an alternative way to store WiFi credentials on the microcontroller.  
 The simplest solution is to use the web installer    
 [![Web Installer](https://img.shields.io/website/https/sblantipodi.github.io/glow_worm_luciferin.svg?label=Web%20Installer&down_color=red&down_message=offline&up_color=4bc51d&up_message=online&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAD1BMVEUAAAD%2F%2F%2F%2F%2F%2F%2F%2F%2FVyL%2F%2F%2F8bK2t7AAAAA3RSTlMAARYXuUDOAAAAhklEQVR42u3WyQ2AMAwEQAz9lxxCCRCuONHse2XPy3JsS98EAAAAAAAAQDpAfLywAgAADAuoJ716dw4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAwgLcCAACQH%2FB3AAAAAAAAAPoDWovrxYdjBwAAmA7QerAKAADANICnD0sBAADIDjgAPijZuQgZskEAAAAASUVORK5CYII%3D)](https://sblantipodi.github.io/glow_worm_luciferin)  
-or to [**provision directly from Firefly Luciferin**](https://github.com/sblantipodi/toremove/wiki/Remote-Access#provision-directly-from-firefly-luciferin).
+or to [**provision directly from Firefly Luciferin**](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access#provision-directly-from-firefly-luciferin).
 
 If you haven't configured WiFi using the Web Installer, thanks to [Arduino Bootstrapper](https://github.com/sblantipodi/arduino_bootstrapper),  
 **Glow Worm Luciferin** firmware starts an access point for easy configuration via a web browser.
@@ -25,12 +25,12 @@ Once connected, go to [http://192.168.4.1](http://192.168.4.1) and you will acce
 8) **MQTT Username:** The username for your MQTT server (optional).
 9) **MQTT Password:** Your MQTT password (optional).
 10) **GPIO PIN FOR THE LED STRIP:** Choose the data pin matching your controller and wiring; supported pins and defaults differ by chip and board.
-    Please read here to understand what is the [best GPIO](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate) for your use case.
+    Please read here to understand what is the [best GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) for your use case.
 
 **Please double check your input before clicking the 'Store config' button.**  
-If the connection settings are wrong, update them through [USB provisioning or Access Point recovery](https://github.com/sblantipodi/toremove/wiki/Device-reset) before considering reflashing.
+If the connection settings are wrong, update them through [USB provisioning or Access Point recovery](https://github.com/sblantipodi/firefly_luciferin/wiki/Device-reset) before considering reflashing.
 
 **Note:** The Access Point stops working once WiFi credentials are stored into the microcontroller.
 
 Once the controller is connected, configure Firefly on your PC or Raspberry Pi using its desktop or web interface.
-How to [here](https://github.com/sblantipodi/toremove/wiki/Remote-Access)
+How to [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)

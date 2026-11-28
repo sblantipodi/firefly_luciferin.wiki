@@ -1,4 +1,4 @@
-Firefly uses **Run Length Encoding (RLE)** to remove repeated LED values without changing the resulting colors. This page describes the encoding; for practical setup, see [Lossless compression and overlay](https://github.com/sblantipodi/toremove/wiki/Lossless-compression-and-overlay).
+Firefly uses **Run Length Encoding (RLE)** to remove repeated LED values without changing the resulting colors. This page describes the encoding; for practical setup, see [Lossless compression and overlay](https://github.com/sblantipodi/firefly_luciferin/wiki/Lossless-compression-and-overlay).
 
 <a name="step-1---leader--follower-assignment"></a>
 
@@ -77,4 +77,4 @@ For example, ten LEDs with ten different colors provide no repeated color saving
 
 Grouping is configured by the user and makes several physical LEDs share a logical color. For example, 100 LEDs grouped by 5 require 20 logical colors before any additional RLE savings.
 
-Unlike RLE, grouping changes spatial detail. See [Group LEDs](https://github.com/sblantipodi/toremove/wiki/Group-LEDs) to choose a suitable group size.
+Unlike RLE, grouping changes spatial detail. See [Group LEDs](https://github.com/sblantipodi/firefly_luciferin/wiki/Group-LEDs) to choose a suitable group size.

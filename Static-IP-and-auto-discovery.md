@@ -4,7 +4,7 @@ Firefly discovers Glow Worm FULL controllers through local network broadcasts. O
 
 Broadcasts normally stay within their network segment. A separate VLAN, routed subnet, guest WiFi, or client isolation setting can prevent discovery even when a controller has a working connection.
 
-Check the controller's IP address and the [firewall ports](https://github.com/sblantipodi/toremove/wiki/Linux-support#firewall). If Firefly can reach the controller but cannot discover it, enter its address manually using Firefly's static IP setting.
+Check the controller's IP address and the [firewall ports](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support#firewall). If Firefly can reach the controller but cannot discover it, enter its address manually using Firefly's static IP setting.
 
 <img width="400" alt="Manual controller IP setting" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/static_ip.jpg?raw=true">
 
@@ -16,7 +16,7 @@ Entering an address in Firefly **does not assign that address to the controller*
 
 For a manually selected address, a **DHCP reservation** in your router keeps the same IP for the controller while it continues using DHCP.
 
-Alternatively, configure a static address in the controller's own [Glow Worm web interface](https://github.com/sblantipodi/toremove/wiki/Remote-Access#luciferin-web-interface), with the correct gateway and network settings.
+Alternatively, configure a static address in the controller's own [Glow Worm web interface](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access#luciferin-web-interface), with the correct gateway and network settings.
 
 ## MQTT as an alternative discovery path
 

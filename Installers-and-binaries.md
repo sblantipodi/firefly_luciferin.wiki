@@ -1,6 +1,6 @@
 Install **Firefly Luciferin** on the PC or Raspberry Pi that captures the image, and **Glow Worm Luciferin** firmware on the controller connected to your LED strip.
 
-For PC gaming, run Firefly directly on your gaming PC and capture its screen. For a TV, console, or TV stick, a Raspberry Pi can capture HDMI through a splitter and USB capture card, so you do not need a PC beside the TV. See [Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start) for the connection diagrams.
+For PC gaming, run Firefly directly on your gaming PC and capture its screen. For a TV, console, or TV stick, a Raspberry Pi can capture HDMI through a splitter and USB capture card, so you do not need a PC beside the TV. See [Quick start](https://github.com/sblantipodi/firefly_luciferin/wiki/Quick-start) for the connection diagrams.
 
 ## Firefly Luciferin application
 
@@ -46,7 +46,7 @@ snap install fireflyluciferin
 
 The Arch Linux [AUR package](https://aur.archlinux.org/packages/firefly-luciferin-git) is built from the official sources but is not an officially supported package.
 
-For installation commands, capture options, and desktop integration, see [Linux support](https://github.com/sblantipodi/toremove/wiki/Linux-support).
+For installation commands, capture options, and desktop integration, see [Linux support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support).
 
 ### Raspberry Pi: with or without a desktop
 
@@ -57,7 +57,7 @@ Firefly automatically detects how to start:
 
 The web interface is available in both cases. If your Raspberry Pi has limited RAM, an installation without a desktop leaves more memory available for capture. With enough RAM, a desktop also gives you access to additional customization options through the dedicated interface.
 
-There is no separate application version to choose for these two modes. See [Remote Access](https://github.com/sblantipodi/toremove/wiki/Remote-Access) to connect from your browser.
+There is no separate application version to choose for these two modes. See [Remote Access](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access) to connect from your browser.
 
 ## Glow Worm Luciferin Firmware
 
@@ -68,6 +68,6 @@ The Luciferin Web Installer
 
 provides a guided installation over USB. 
 
-For manual flashing, download the binaries from [Glow Worm Luciferin releases](https://github.com/sblantipodi/glow_worm_luciferin/releases) and follow the [esptool guide](https://github.com/sblantipodi/toremove/wiki/How-to-flash-Glow-Worm-Luciferin-firmware-via-esptool).
+For manual flashing, download the binaries from [Glow Worm Luciferin releases](https://github.com/sblantipodi/glow_worm_luciferin/releases) and follow the [esptool guide](https://github.com/sblantipodi/firefly_luciferin/wiki/How-to-flash-Glow-Worm-Luciferin-firmware-via-esptool).
 
-After installation, follow [Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start) to configure capture and your LEDs, or [Remote Access](https://github.com/sblantipodi/toremove/wiki/Remote-Access) to set up the controller's network connection.
+After installation, follow [Quick start](https://github.com/sblantipodi/firefly_luciferin/wiki/Quick-start) to configure capture and your LEDs, or [Remote Access](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access) to set up the controller's network connection.

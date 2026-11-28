@@ -1,4 +1,4 @@
-This guide is for developers building **Firefly Luciferin** from source. For a normal installation, use [Installers and binaries](https://github.com/sblantipodi/toremove/wiki/Installers-and-binaries).
+This guide is for developers building **Firefly Luciferin** from source. For a normal installation, use [Installers and binaries](https://github.com/sblantipodi/firefly_luciferin/wiki/Installers-and-binaries).
 
 ## Requirements
 

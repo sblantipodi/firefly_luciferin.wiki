@@ -108,4 +108,4 @@ google_assistant:
       name: "glowworm"
       room: 'Roomname'
 ```
-Be sure that your `ESP` is connected to WiFi/MQTT network, [quick guide here](https://github.com/sblantipodi/toremove/wiki/Remote-Access).
+Be sure that your `ESP` is connected to WiFi/MQTT network, [quick guide here](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access).
