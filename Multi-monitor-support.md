@@ -2,14 +2,14 @@ If you are using **NVIDIA Surround** or **AMD Eyefinity**, you **do not need** t
 
 Luciferin supports **dual and triple monitor PC setups** with USB or network connected controllers. Network streaming can use UDP; **MQTT is optional**.
 
-This page describes multiple PC displays. For external HDMI sources on a PC or Raspberry Pi, follow [Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start).
+This page describes multiple PC displays. For external HDMI sources on a PC or Raspberry Pi, follow [Quick start](https://github.com/sblantipodi/master/wiki/Quick-start).
 You can choose to use:
 
 - **One microcontroller for all monitors**
 - **One microcontroller per monitor**
 
 Note: driving a large number of LEDs on a single microcontroller can be problematic.  
-Please take a look at [these benchmarks](https://github.com/sblantipodi/toremove/wiki/Very-fast-capture) to get an idea of how many LEDs your microcontroller can realistically handle.
+Please take a look at [these benchmarks](https://github.com/sblantipodi/master/wiki/Very-fast-capture) to get an idea of how many LEDs your microcontroller can realistically handle.
 
 ---
 
@@ -74,4 +74,4 @@ Adjust the screen capture quality in the **Mode** tab:
 
 <!-- Screenshot: current multi-monitor and Single device settings, plus Output device selection in Devices. -->
 
-When using one controller, the coordinating instance combines the monitor colors into the configured strip layout. Check each monitor's LED order with the [Test Image](https://github.com/sblantipodi/toremove/wiki/Test-image-and-latency-test).
+When using one controller, the coordinating instance combines the monitor colors into the configured strip layout. Check each monitor's LED order with the [Test Image](https://github.com/sblantipodi/master/wiki/Test-image-and-latency-test).

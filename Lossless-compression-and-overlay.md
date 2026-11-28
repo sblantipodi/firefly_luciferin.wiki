@@ -14,7 +14,7 @@ Savings depend on the scene. A solid color frame compresses well; a frame with d
 
 ## Grouping is a separate choice
 
-[LED grouping](https://github.com/sblantipodi/toremove/wiki/Group-LEDs) deliberately makes several LEDs share one logical color. It reduces spatial detail and the number of values to process and send.
+[LED grouping](https://github.com/sblantipodi/master/wiki/Group-LEDs) deliberately makes several LEDs share one logical color. It reduces spatial detail and the number of values to process and send.
 
 RLE then removes repetition from those transmitted values. Grouping and compression can work together, but neither guarantees a fixed compression ratio.
 
@@ -32,4 +32,4 @@ The overlay shows the processed LED palette, frame rate information, gamma, and 
 
 On a host without a desktop, use Firefly's web interface and live preview to inspect capture; the floating desktop overlay requires a graphical session.
 
-For the encoding details and numerical examples, see [Run Length Encoding Algorithm](https://github.com/sblantipodi/toremove/wiki/Run-Length-Encoding-Algorithm).
+For the encoding details and numerical examples, see [Run Length Encoding Algorithm](https://github.com/sblantipodi/master/wiki/Run-Length-Encoding-Algorithm).

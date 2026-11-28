@@ -1,6 +1,6 @@
 Keep **Web / MCP server** enabled in Firefly's **Mode** settings to use AI integration. Firefly must be running, with or without a desktop, and your AI client must support MCP over **Streamable HTTP**.
 
-The MCP endpoint is **local to the machine running Firefly**: `http://127.0.0.1:33555/mcp`. A client on your PC cannot use its own `127.0.0.1` to reach Firefly running on a Raspberry Pi. For phone or browser control over the local network, use the separate [Firefly web interface](https://github.com/sblantipodi/toremove/wiki/Remote-Access) on port **8091**.
+The MCP endpoint is **local to the machine running Firefly**: `http://127.0.0.1:33555/mcp`. A client on your PC cannot use its own `127.0.0.1` to reach Firefly running on a Raspberry Pi. For phone or browser control over the local network, use the separate [Firefly web interface](https://github.com/sblantipodi/master/wiki/Remote-Access) on port **8091**.
 
 ## What is MCP?
 

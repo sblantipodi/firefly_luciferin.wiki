@@ -1,4 +1,4 @@
-A Luciferin setup has four parts: **a capture host**, **a LED controller**, **an addressable strip**, and **a suitable power supply**. This page covers the controllers and supporting hardware; follow [Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start) for the connections.
+A Luciferin setup has four parts: **a capture host**, **a LED controller**, **an addressable strip**, and **a suitable power supply**. This page covers the controllers and supporting hardware; follow [Quick start](https://github.com/sblantipodi/master/wiki/Quick-start) for the connections.
 
 ## LED controllers
 
@@ -10,8 +10,8 @@ A Luciferin setup has four parts: **a capture host**, **a LED controller**, **an
 > The ESP32-C5 supports 5 GHz WiFi 6 and offers higher WiFi performance compared to the other variants.  
 > Ethernet requires a supported controller and the appropriate external Ethernet hardware; the chip alone does not provide an Ethernet connector.
 
-The **D1 Mini format** is compatible with the [Luciferin Official PCB](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB).
-[Luciferin modules](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB#luciferin-module-for-the-official-pcb) for the Official PCB add support for smaller boards than the D1 Mini.
+The **D1 Mini format** is compatible with the [Luciferin Official PCB](https://github.com/sblantipodi/master/wiki/Ready-to-print-PCB).
+[Luciferin modules](https://github.com/sblantipodi/master/wiki/Ready-to-print-PCB#luciferin-module-for-the-official-pcb) for the Official PCB add support for smaller boards than the D1 Mini.
 
 Below is a list of high quality microcontrollers from reputable manufacturers, all fully tested with Luciferin.
 
@@ -75,7 +75,7 @@ Luciferin supports **RGB and RGBW strips**.
 - SK6812 RGBW 5V LED strip
 - WS2812B RGB 5V LED strip
 
-Learn how to configure RGB or RGBW strips [here](https://github.com/sblantipodi/toremove/wiki/RGB-and-RGBW-support).
+Learn how to configure RGB or RGBW strips [here](https://github.com/sblantipodi/master/wiki/RGB-and-RGBW-support).
 
 ---
 
@@ -94,7 +94,7 @@ Choose a power supply matching the strip voltage and its maximum intended load. 
 
 <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/ambilight_bb.png?raw=true">
 
-- **FULL firmware** adds network control and the controller web interface. Configure [WiFi or Ethernet](https://github.com/sblantipodi/toremove/wiki/Remote-Access); **MQTT is optional**. USB can also be used.
+- **FULL firmware** adds network control and the controller web interface. Configure [WiFi or Ethernet](https://github.com/sblantipodi/master/wiki/Remote-Access); **MQTT is optional**. USB can also be used.
 - **LIGHT firmware** requires USB cable.
 - For FULL firmware without USB, connect **5V pin** to the power supply.
 
@@ -105,10 +105,10 @@ Choose a power supply matching the strip voltage and its maximum intended load. 
 
 #### Unlike other prebuilt boards, the official PCB is **upgradable**!
 
-<a href="https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/PCB_front.jpg?raw=true"></a>  
-<a href="https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/pre_after.jpg?raw=true"></a>
+<a href="https://github.com/sblantipodi/master/wiki/Ready-to-print-PCB"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/PCB_front.jpg?raw=true"></a>  
+<a href="https://github.com/sblantipodi/master/wiki/Ready-to-print-PCB"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/pre_after.jpg?raw=true"></a>
 
-- If you prefer building your own controller to using a prebuilt board, [Luciferin's official PCB](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB) lets you assemble it with a soldering iron without designing a PCB.
+- If you prefer building your own controller to using a prebuilt board, [Luciferin's official PCB](https://github.com/sblantipodi/master/wiki/Ready-to-print-PCB) lets you assemble it with a soldering iron without designing a PCB.
 
 ---
 
@@ -122,7 +122,7 @@ Luciferin supports prebuilt boards such as [QuinLED-Dig-Uno](https://quinled.inf
 |--------------------------------------------------------------------------|--------------------------------------------------------|----------------------------------|
 | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">](https://quinled.info/pre-assembled-quinled-dig-uno/) | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dig2go.jpg?raw=true">](https://quinled.info/quinled-dig2go/) | [<img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/gledopto.png">](https://gledopto.com) |
 
-- **GPIO notes:** DigUno and dig2Go use **GPIO16** by default. Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+- **GPIO notes:** DigUno and dig2Go use **GPIO16** by default. Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/master/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
 - Dig2go is limited to 5V / 3A; brightness may be limited with many LEDs.
 
 > Note: Some devices, like certain **GLEDOPTO** models, require the GPIO signal to be **inverted**.  
@@ -133,7 +133,7 @@ Luciferin supports prebuilt boards such as [QuinLED-Dig-Uno](https://quinled.inf
 | Hardware | Description |
 |----------|-------------|
 | <img width="300" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ezcoo_splitter.jpg?raw=true"> | **EZCOO HDMI Splitters**<br> are generally considered reliable, rock-solid options. |
-| <img width="300" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/hdmi_capture.jpg?raw=true"> | **MS2130 USB HDMI Capture Devices**<br> are very affordable and, thanks to Firefly Luciferin's [HDR to SDR tone mapping](https://github.com/sblantipodi/toremove/wiki/HDR-to-SDR-and-LUT), offer excellent value for this use case. |
+| <img width="300" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/hdmi_capture.jpg?raw=true"> | **MS2130 USB HDMI Capture Devices**<br> are very affordable and, thanks to Firefly Luciferin's [HDR to SDR tone mapping](https://github.com/sblantipodi/master/wiki/HDR-to-SDR-and-LUT), offer excellent value for this use case. |
 
 # Raspberry PI
 

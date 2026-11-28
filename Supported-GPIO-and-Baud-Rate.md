@@ -69,11 +69,11 @@ Choose pins supported by the specific board. This page concerns the LED controll
 
 ---
 
-> Using the [Luciferin Module for the Official PCB](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB)?  
-> Check [Supported GPIO on Modules](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-on-Modules).
+> Using the [Luciferin Module for the Official PCB](https://github.com/sblantipodi/master/wiki/Ready-to-print-PCB)?  
+> Check [Supported GPIO on Modules](https://github.com/sblantipodi/master/wiki/Supported-GPIO-on-Modules).
 
 > **Tip:** GPIOs can be changed on the fly on both **Full** and **Light firmware** from the **Firefly Luciferin** settings.  
-> Curious about achievable framerate? See [Very Fast Capture](https://github.com/sblantipodi/toremove/wiki/Very-fast-capture).
+> Curious about achievable framerate? See [Very Fast Capture](https://github.com/sblantipodi/master/wiki/Very-fast-capture).
 
 ---
 
@@ -88,11 +88,11 @@ Choose pins supported by the specific board. This page concerns the LED controll
 > It may take a moment for the UI to register the change.
 > Once changed, restart the capture for it to take effect.
 
-You can also **invert the relay GPIO** for devices that require it, e.g., [Gledopto](https://github.com/sblantipodi/toremove/wiki/Compatible-Hardware#pre-built-boards-support).
+You can also **invert the relay GPIO** for devices that require it, e.g., [Gledopto](https://github.com/sblantipodi/master/wiki/Compatible-Hardware#pre-built-boards-support).
 
 <img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gpio2.jpg?raw=true">  
 
-GPIOs can also be changed via the **[Web Interface](https://github.com/sblantipodi/toremove/wiki/Remote-Access#luciferin-web-interface)** if you are using the **FULL firmware**.
+GPIOs can also be changed via the **[Web Interface](https://github.com/sblantipodi/master/wiki/Remote-Access#luciferin-web-interface)** if you are using the **FULL firmware**.
 
 <img align="center" width="750" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/web_interface_gpio.jpg?raw=true">
 

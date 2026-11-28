@@ -3,7 +3,7 @@
 DRM protection prevents Luciferin from capturing the screen.  
 To workaround the problem you can disable `Hardware acceleration` in your browser.
 
-Alternatively, capture the HDMI output using an **HDMI splitter and a USB capture card** to bypass the screen capture DRM problem. See [Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start) for the wiring. The splitter must provide a signal the capture card can receive; compatibility depends on the source and HDMI protection.
+Alternatively, capture the HDMI output using an **HDMI splitter and a USB capture card** to bypass the screen capture DRM problem. See [Quick start](https://github.com/sblantipodi/master/wiki/Quick-start) for the wiring. The splitter must provide a signal the capture card can receive; compatibility depends on the source and HDMI protection.
 
 ## How To Disable Windows 10/11 Hardware GPU Scheduler
 

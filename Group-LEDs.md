@@ -27,5 +27,5 @@ Firefly distributes physical LEDs across the logical zones of each layout segmen
 
 Grouping deliberately shares colors; **lossless compression** preserves the processed colors and only removes repetition from their encoding.
 
-> For more information on how compression works, see [Lossless compression and overlay](https://github.com/sblantipodi/toremove/wiki/Lossless-compression-and-overlay).
+> For more information on how compression works, see [Lossless compression and overlay](https://github.com/sblantipodi/master/wiki/Lossless-compression-and-overlay).
 

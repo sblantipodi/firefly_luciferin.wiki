@@ -2,7 +2,7 @@ If your Glow Worm controller goes offline after a WiFi or MQTT password change, 
 
 ### 1) Provision directly from Firefly Luciferin
 
-Connect the controller by USB and open **Network → Provisioning** in Firefly. Follow the [USB provisioning guide](https://github.com/sblantipodi/toremove/wiki/Remote-Access#provision-directly-from-firefly-luciferin) to update WiFi and MQTT settings.
+Connect the controller by USB and open **Network → Provisioning** in Firefly. Follow the [USB provisioning guide](https://github.com/sblantipodi/master/wiki/Remote-Access#provision-directly-from-firefly-luciferin) to update WiFi and MQTT settings.
 
 ### 2) Using the ESP WiFi Access Point (no USB required)
 
@@ -18,7 +18,7 @@ The initial red state is followed by three recovery reboots; the colors are the 
 
 <img width="450" alt="Controller connection settings" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/7_webinstaller.png?raw=true">
 
-See [Access Point configuration](https://github.com/sblantipodi/toremove/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point) for the available settings.
+See [Access Point configuration](https://github.com/sblantipodi/master/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point) for the available settings.
 
 ### 3) Using USB and Web Installer
 

@@ -40,7 +40,7 @@ The **GL5516** LDR is a good choice for this purpose.
 
 ### Wiring
 
-If you are using the [Luciferin Official PCB](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB), simply connect:
+If you are using the [Luciferin Official PCB](https://github.com/sblantipodi/master/wiki/Ready-to-print-PCB), simply connect:
 - the LDR to the **R5** silkscreen
 - the 10 kΩ resistor to the **R4** silkscreen
 
@@ -51,11 +51,11 @@ The current room brightness will then be used as the maximum reference level for
 
 > Connect the LDR circuit to an **ADC capable pin** supported by your board and configure that pin in Glow Worm. ADC resolution and usable pins vary by chip; a non ADC pin is not a suitable substitute for analog brightness measurement.
 
-Learn more about [how to change the GPIO in use for LDR](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+Learn more about [how to change the GPIO in use for LDR](https://github.com/sblantipodi/master/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
 
 ---
 
 If you want to reduce eye strain even further, take a look at the  
-[Smoothing feature using Linear Interpolation with Frame Insertion](https://github.com/sblantipodi/toremove/wiki/Smoothing-color-transitions).
+[Smoothing feature using Linear Interpolation with Frame Insertion](https://github.com/sblantipodi/master/wiki/Smoothing-color-transitions).
 
 <!-- Screenshot: current Eye Care controls in Firefly's web interface, including LDR status and calibration. -->

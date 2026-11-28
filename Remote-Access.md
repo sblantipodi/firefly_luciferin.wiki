@@ -15,9 +15,9 @@ For network connections, install **Glow Worm Luciferin FULL** on your LED contro
 
 <img width="450" alt="Open the controller web interface" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/5_webinstaller.png?raw=true">
 
-5. Open the menu in the top right to access firmware settings. Enable **Ethernet** if you have a [compatible Ethernet controller](https://github.com/sblantipodi/toremove/wiki/Compatible-Hardware#ethernet-devices), or **MQTT** if you want to use a broker.
+5. Open the menu in the top right to access firmware settings. Enable **Ethernet** if you have a [compatible Ethernet controller](https://github.com/sblantipodi/master/wiki/Compatible-Hardware#ethernet-devices), or **MQTT** if you want to use a broker.
 
-If the WiFi credentials are incorrect or have changed, use USB provisioning below to update them without reflashing. You can also configure the controller through its [WiFi access point](https://github.com/sblantipodi/toremove/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point).
+If the WiFi credentials are incorrect or have changed, use USB provisioning below to update them without reflashing. You can also configure the controller through its [WiFi access point](https://github.com/sblantipodi/master/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point).
 
 ## Provision directly from Firefly Luciferin
 
@@ -35,7 +35,7 @@ Firefly can configure the controller's WiFi and MQTT settings over USB. This is 
 2. In the **Devices** tab, select the controller in **Output device**.
 3. Enable MQTT in the **Network** tab only if you intend to use it. Configure both Firefly and Glow Worm for the same broker and matching topic settings.
 
-Firefly sends the captured colors to the selected controller over WiFi, Ethernet, or USB. For the complete capture setup, see [Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start).
+Firefly sends the captured colors to the selected controller over WiFi, Ethernet, or USB. For the complete capture setup, see [Quick start](https://github.com/sblantipodi/master/wiki/Quick-start).
 
 <img width="750" alt="Firefly firmware and network settings in an earlier interface" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/enable_wifi_mixed.png?raw=true">
 
@@ -53,7 +53,7 @@ Firefly Luciferin and Glow Worm Luciferin each have a web interface. Use **Firef
 
 Firefly automatically detects whether a desktop environment is available. If none is detected, it starts in **headless mode**, with all control and configuration handled exclusively through the **web interface**. When a desktop environment is available, the dedicated desktop interface provides additional customization options, while the web interface remains accessible.
 
-The **Web / MCP server** setting in the **Mode** tab enables browser control and AI integration. It is enabled by default. For control through an AI assistant, see [MCP and AI Agents](https://github.com/sblantipodi/toremove/wiki/MCP-and-AI-Agents).
+The **Web / MCP server** setting in the **Mode** tab enables browser control and AI integration. It is enabled by default. For control through an AI assistant, see [MCP and AI Agents](https://github.com/sblantipodi/master/wiki/MCP-and-AI-Agents).
 
 If another device already uses `fireflyluciferin.local`, Firefly adds the name of the computer running it, for example `http://fireflyluciferin-livingroom-pc.local:8091/`. Further conflicts add a numeric suffix, such as `fireflyluciferin-livingroom-pc-1.local`. If the computer name is unavailable, Firefly uses a numeric suffix directly, such as `fireflyluciferin-1.local`.
 
@@ -75,4 +75,4 @@ MQTT lets you control Glow Worm through an MQTT client or integrate it with Home
 
 <img align="center" width="800" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ha_luciferin.jpg?raw=true">
 
-For Home Assistant integration, see [Home Assistant](https://github.com/sblantipodi/toremove/wiki/Home-Automation-configs).
+For Home Assistant integration, see [Home Assistant](https://github.com/sblantipodi/master/wiki/Home-Automation-configs).

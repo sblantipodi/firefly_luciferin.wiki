@@ -34,7 +34,7 @@ On the host, open `http://localhost:8091`. From your phone or another computer o
 
 ![Firefly desktop interface on Linux](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linux_ui.png?raw=true)
 
-For a Raspberry Pi with limited RAM, using an operating system without a desktop leaves more resources available for capture. A desktop can offer additional customization options when memory permits. See [Remote Access](https://github.com/sblantipodi/toremove/wiki/Remote-Access) for browser controls.
+For a Raspberry Pi with limited RAM, using an operating system without a desktop leaves more resources available for capture. A desktop can offer additional customization options when memory permits. See [Remote Access](https://github.com/sblantipodi/master/wiki/Remote-Access) for browser controls.
 
 ## Wayland support and Hardware Acceleration
 
@@ -92,7 +92,7 @@ sudo apt install gnome-tweaks
 
 Firefly will start the next time you log in. Other desktops have their own startup application settings.
 
-For HDMI capture on a host without a desktop, follow [Start Firefly as a user service](https://github.com/sblantipodi/toremove/wiki/Start-without-a-desktop-(systemd)). This configures startup without requiring a graphical login.
+For HDMI capture on a host without a desktop, follow [Start Firefly as a user service](https://github.com/sblantipodi/master/wiki/Start-without-a-desktop-(systemd)). This configures startup without requiring a graphical login.
 
 <sub>Thanks to @patrick-blom for the original GNOME startup guide.</sub>
 
