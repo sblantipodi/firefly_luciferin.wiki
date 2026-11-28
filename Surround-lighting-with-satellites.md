@@ -1,39 +1,57 @@
-Discover the next level of immersion with **Luciferin Surround Lighting**.  
-Sync on-screen content through the **Luciferin Satellites Manager** and have your smart lights seamlessly mirror whatever you are watching, playing, or listening to!
+Satellites extend your screen lighting to other LED strips around the room. A light on the left can follow the left side of the image, while another follows the right or the whole scene.
 
-<img align="center" width="650" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/sat1.jpg?raw=true">  
+**Satellites work with both PC screen capture and HDMI capture.** Configure them in Firefly; each controller runs Glow Worm FULL firmware and drives its own LEDs.
 
-The **Satellites Manager** lets you add or remove devices that act as separate channels in your setup.
+<img width="650" alt="Surround lighting with Luciferin satellites" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/sat1.jpg?raw=true">
 
-Satellites receive the same input as the main instance behind your monitor/TV, but can focus on a smaller portion of the display—for example, a **left or right channel**.
+## How the devices connect
 
-<img align="center" width="650" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/sat2.jpg?raw=true">  
+Firefly sends colors directly to the main controller and each satellite controller over the network. The primary controller does not relay those colors to the satellites.
 
----
+```mermaid
+flowchart LR
+    Capture["PC screen or HDMI capture"] --> Firefly["Firefly on PC or Raspberry Pi"]
+    Firefly --> Main["Main ESP32 / Glow Worm"]
+    Firefly --> Sat1["Satellite ESP32 / Glow Worm"]
+    Firefly --> Sat2["Satellite ESP32 / Glow Worm"]
+    Main --> Strip["Primary LED strip"]
+    Sat1 --> LEDs1["Satellite 1 LEDs"]
+    Sat2 --> LEDs2["Satellite 2 LEDs"]
+```
+
+See the [connection overview in Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start#1-choose-your-capture-mode) for an illustrated setup.
+
+<!-- Optional illustration: add a crop of the satellite section from data/img/luciferin-capture-overview-v4.png. -->
+
+<img width="650" alt="Satellites following different parts of the image" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/sat2.jpg?raw=true">
 
 ### How to configure satellites
 
-The **Satellite Manager** is available under the `Devices` tab. Configuration is straightforward:
+Open **Devices → Satellite Manager** in Firefly's dedicated desktop interface, or the satellite settings in its web interface.
 
-1. Enter the **IP address** of the satellite device.
-2. Choose the **display zone** managed by the satellite (e.g., top, right, left, bottom, or all zones).  
-   You can configure a **custom LED zone** in the [Test Image section](https://github.com/sblantipodi/firefly_luciferin/wiki/Test-image-and-latency-test).
-3. Set the **number of LEDs** attached to the satellite.
-4. Choose the **algorithm** to use (average or average on all LEDs).
-5. Click the **`+`** button.
+1. Enter the satellite controller's **IP address**.
+2. Choose its **display zone**, such as left, right, top, bottom, or all zones. For a named custom zone, configure it in the [Test Image](https://github.com/sblantipodi/toremove/wiki/Test-image-and-latency-test).
+3. Enter the **number of LEDs** connected to that controller.
+4. Choose the algorithm:
+   - **Average:** preserves color variation across the selected zone, adapting it to the satellite's LED count.
+   - **Average on all LEDs:** fills the satellite with one average color from its selected zone.
+5. Check the strip orientation, add the device with **+**, and confirm the settings.
 
-<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/satellite_1.jpg?raw=true">  
+<img width="400" alt="Add a satellite controller" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/satellite_1.jpg?raw=true">
 
-Satellites will appear in the **satellites table**:
+<img width="400" alt="Configured satellites" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/satellite_2.jpg?raw=true">
 
-<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/satellite_2.jpg?raw=true">  
+<!-- Screenshot: current desktop Satellite Manager and web satellite settings, including orientation. -->
 
-Click **Ok** and you're done.
+### Split the main strip with a satellite
 
----
+With many LEDs, splitting the screen lighting across **two microcontrollers** can help reduce latency: each controller drives a shorter strip.
+
+In the desktop or web Satellite Manager, select **Split main strip** under **Zones (Start/End)**. Enter the satellite's IP address and set **Led #** to the number of LEDs to assign to it. Choose the direction and algorithm, click **+**, and save.
+
+For example, with **Led # = 50** and **Split main strip** selected as the zone, the first 50 LEDs are driven by the second microcontroller configured as a satellite, while the remaining LEDs are driven by the main microcontroller.
 
 ### Notes
 
-- Satellites **work on Full firmware only** and **require WiFi**.
-- Luciferin can handle **as many satellites as you want** with **no additional performance cost**.
-- Screen capture begins **once all satellites are engaged** by the software.
+- Use **FULL firmware** and **UDP network streaming**. The connection is IP based; WiFi or Ethernet can be used with suitable controllers.
+- Capture starts once the configured satellites are ready. If it does not start, check that every satellite is online and its IP address is correct.

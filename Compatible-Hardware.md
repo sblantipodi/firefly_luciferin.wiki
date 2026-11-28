@@ -1,15 +1,19 @@
+A Luciferin setup has four parts: **a capture host**, **a LED controller**, **an addressable strip**, and **a suitable power supply**. This page covers the controllers and supporting hardware; follow [Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start) for the connections.
+
+## LED controllers
+
 [**Glow Worm Luciferin**](https://github.com/sblantipodi/glow_worm_luciferin) is a firmware designed for **ESP microcontrollers**.
 
-**Supported devices:** ESP8266, ESP32, ESP32-C3, ESP32-C6, ESP32-C5, ESP32-S2, ESP32-S3.    
+**Supported devices:** ESP8266, ESP32, ESP32-C3, ESP32-C6, ESP32-C5, ESP32-S2, ESP32-S3, ESP32-S31.    
 
 > The ESP32-S3 is one of the newest and most powerful ESP32 chips.  
-> The ESP32-C5 supports 5 GHz Wi-Fi 6 and offers higher Wi-Fi performance compared to the other variants.  
-> All ESP32 chips support Ethernet connectivity (with an external PHY where required).  
+> The ESP32-C5 supports 5 GHz WiFi 6 and offers higher WiFi performance compared to the other variants.  
+> Ethernet requires a supported controller and the appropriate external Ethernet hardware; the chip alone does not provide an Ethernet connector.
 
-The **D1 Mini format** is compatible with the [Luciferin Official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB).
-[Luciferin modules](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB#luciferin-module-for-the-official-pcb) for the Official PCB add support for smaller boards than the D1 Mini.
+The **D1 Mini format** is compatible with the [Luciferin Official PCB](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB).
+[Luciferin modules](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB#luciferin-module-for-the-official-pcb) for the Official PCB add support for smaller boards than the D1 Mini.
 
-Below is a list of high-quality microcontrollers from reputable manufacturers, all fully tested with Luciferin.  
+Below is a list of high quality microcontrollers from reputable manufacturers, all fully tested with Luciferin.
 
 ---
 
@@ -55,7 +59,7 @@ Gledopto Series with Ethernet, T-ETH ELite ESP32-S3, T-ETH Lite ESP32-S3, QuinLE
 
 <img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ethernet.jpg?raw=true">  
 
-Thanks to [Arduino Boostrapper](https://github.com/sblantipodi/arduino_bootstrapper), Luciferin can run on many devices. For non-ESP boards, firmware must be compiled manually.
+Thanks to [Arduino Boostrapper](https://github.com/sblantipodi/arduino_bootstrapper), Luciferin can run on many devices. For non ESP boards, firmware must be compiled manually.
 
 ---
 
@@ -71,13 +75,13 @@ Luciferin supports **RGB and RGBW strips**.
 - SK6812 RGBW 5V LED strip
 - WS2812B RGB 5V LED strip
 
-Learn how to configure RGB or RGBW strips [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Temperature-and-White-Balance).
+Learn how to configure RGB or RGBW strips [here](https://github.com/sblantipodi/toremove/wiki/RGB-and-RGBW-support).
 
 ---
 
 ## Power supply for the LED strip
 
-Choose a power supply capable of powering all LEDs:
+Choose a power supply matching the strip voltage and its maximum intended load. These are example sizes for a 5 V setup; verify the actual strip specification:
 
 - **60 LEDs:** 5V / 3A recommended
 - **120 LEDs:** 5V / 6A recommended
@@ -90,32 +94,53 @@ Choose a power supply capable of powering all LEDs:
 
 <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/ambilight_bb.png?raw=true">
 
-- **FULL firmware** adds support for remote control. Must configure [WiFi and MQTT](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access). USB optional.
+- **FULL firmware** adds network control and the controller web interface. Configure [WiFi or Ethernet](https://github.com/sblantipodi/toremove/wiki/Remote-Access); **MQTT is optional**. USB can also be used.
 - **LIGHT firmware** requires USB cable.
 - For FULL firmware without USB, connect **5V pin** to the power supply.
 
 ---
 
 ## Luciferin Official PCB
-#### Unlike other pre-built boards, the official PCB is **upgradable**!
+<a name="unlike-other-pre-built-boards-the-official-pcb-is-upgradable"></a>
 
-<a href="https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/PCB_front.jpg?raw=true"></a>  
-<a href="https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/pre_after.jpg?raw=true"></a>
+#### Unlike other prebuilt boards, the official PCB is **upgradable**!
 
-- If you don’t want to design your own PCB and have a soldering iron, check out [Luciferin’s official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB).
+<a href="https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/PCB_front.jpg?raw=true"></a>  
+<a href="https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB"><img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/pre_after.jpg?raw=true"></a>
+
+- If you prefer building your own controller to using a prebuilt board, [Luciferin's official PCB](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB) lets you assemble it with a soldering iron without designing a PCB.
 
 ---
 
-## Pre-built boards support
+<a name="pre-built-boards-support"></a>
 
-Luciferin supports pre-built boards such as [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/), [QuinLED dig2go](https://quinled.info/quinled-dig2go/), and [Gledopto](https://gledopto.com/).
+## Prebuilt boards support
+
+Luciferin supports prebuilt boards such as [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/), [QuinLED dig2go](https://quinled.info/quinled-dig2go/), and [Gledopto](https://gledopto.com/).
 
 | [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/) | [QuinLED dig2go](https://quinled.info/quinled-dig2go/) | [GLEDOPTO](https://gledopto.com/) |
 |--------------------------------------------------------------------------|--------------------------------------------------------|----------------------------------|
 | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">](https://quinled.info/pre-assembled-quinled-dig-uno/) | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dig2go.jpg?raw=true">](https://quinled.info/quinled-dig2go/) | [<img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/gledopto.png">](https://gledopto.com) |
 
-- **GPIO notes:** DigUno and dig2Go use **GPIO16** by default. Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+- **GPIO notes:** DigUno and dig2Go use **GPIO16** by default. Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
 - Dig2go is limited to 5V / 3A; brightness may be limited with many LEDs.
 
 > Note: Some devices, like certain **GLEDOPTO** models, require the GPIO signal to be **inverted**.  
 > You can enable this option in the GPIO settings.
+
+# Hardware for HDMI Capture
+
+| Hardware | Description |
+|----------|-------------|
+| <img width="300" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ezcoo_splitter.jpg?raw=true"> | **EZCOO HDMI Splitters**<br> are generally considered reliable, rock-solid options. |
+| <img width="300" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/hdmi_capture.jpg?raw=true"> | **MS2130 USB HDMI Capture Devices**<br> are very affordable and, thanks to Firefly Luciferin's [HDR to SDR tone mapping](https://github.com/sblantipodi/toremove/wiki/HDR-to-SDR-and-LUT), offer excellent value for this use case. |
+
+# Raspberry PI
+
+The Raspberry Pi 5 is significantly faster than the Raspberry Pi 4, making it the recommended choice if you're buying a new device.  
+However, if you already own a Raspberry Pi 4, it will work just fine.
+
+Luciferin requires approximately **300 MB of RAM** to run with all its features enabled. In addition, you need to account for the memory used by your operating system and, optionally, your desktop environment.
+
+For this reason, a **Raspberry Pi with at least 2 GB of RAM** is recommended.  
+If you plan to use a desktop environment as well, **4 GB or more is the ideal choice**.

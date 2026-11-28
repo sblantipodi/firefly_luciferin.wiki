@@ -1,4 +1,4 @@
-The **smoothing feature** in Luciferin creates seamless transitions between colors, reducing eye strain caused by rapid flashes in fast-paced games or videos.
+**Smoothing** softens abrupt LED color changes in games and videos. It works with both PC screen capture and HDMI capture. Choose the level in Firefly's **Misc** settings or its web interface.
 
 <img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/smoothing_frame_insertion.jpg?raw=true">
 
@@ -11,14 +11,14 @@ If you prioritize maximum responsiveness, you may want to disable smoothing.
 
 Luciferin uses **two techniques** to smooth transitions:
 
-1. **Multi-Frame Generation using Linear Interpolation**
+1. **Multi Frame Generation using Linear Interpolation**
 2. **Exponential Moving Average (EMA)**
 
 ---
 
-## Multi-Frame Generation using Linear Interpolation
+## Multi Frame Generation using Linear Interpolation
 
-<img align="center" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linear_interpolation_frame_insertion.jpg?raw=true">
+<img align="center" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ema_framegen.png?raw=true">
 
 - Reduces the capture framerate.
 - Inserts interpolated frames between captured frames using **linear interpolation**.
@@ -44,12 +44,15 @@ Luciferin uses **two techniques** to smooth transitions:
 - **EMA** is a smoothing technique that weights recent frames more heavily while still considering past values.
 - Reacts faster than a simple average while keeping transitions smooth.
 
+<img align="center" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ema.png?raw=true">
+
+
 ### Advantages of EMA in Luciferin
 
 - **Even smoother transitions:** EMA prevents sudden color jumps by softly blending recent colors with past ones.
 - **Faster reaction to gradual changes:** It keeps transitions smooth without excessive delay, making it ideal for ambient lighting.
-- **Reduced flickering:** Helps eliminate small, rapid fluctuations that might appear in fast-moving content.
-- **Works alongside frame generation:** EMA does not replace linear interpolation but enhances it, adding extra smoothness without sacrificing responsiveness.
+- **Reduced flickering:** Helps eliminate small, rapid fluctuations that might appear in fast moving content.
+- **Works alongside frame generation:** EMA adds gradual blending to the generated transitions; stronger settings can also delay the lighting's reaction.
 
 By combining Frame Generation and EMA, Luciferin delivers an even more natural and immersive ambient lighting effect while keeping system performance efficient.
 
@@ -72,7 +75,7 @@ Luciferin offers **presets** combining frame generation with EMA:
 | Level 6         | 5 FPS           | 12x            | 60 FPS         | Very Slow   |
 | Custom Smoothing| User defined    | User defined   | User defined   | User defined|
 
-> Level 3 is a well-balanced option for most setups.
+> Level 3 is a well balanced option for most setups.
 
 ---
 
@@ -83,6 +86,7 @@ Access advanced settings through the `☰` button:
 <img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/smoothing_adv.png?raw=true">
 
 - **Exponential Moving Average (EMA):** `Off`, `Very fast`, `Fast`, `Rapid`, `Moderate`, `Slow`, `Very slow`
-- **Capture Framerate:** Read-only. Example: 30 FPS capture * 2x frame generation = 60 FPS target
-- **Multi-Frame Generation:** `Off`, `2x`, `3x`, `4x`, `6x`, `12x`, `30x`
+- **Capture Framerate:** Read only. Example: 30 FPS capture * 2x frame generation = 60 FPS target
+- **Multi Frame Generation:** `Off`, `2x`, `3x`, `4x`, `6x`, `12x`, `30x`
 - **Target Framerate:** `30 FPS`, `60 FPS`, `120 FPS`
+

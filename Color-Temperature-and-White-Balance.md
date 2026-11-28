@@ -1,37 +1,34 @@
-In the simplest words, **white balance** is the setting that allows you to choose the most accurate colors for a scene.
+White balance and gamma help your LED lighting match the picture and your room. They apply to both PC screen capture and HDMI capture.
 
-When we talk about **color temperature**, we refer to the **warmth or coolness of light**.
-- Warmer light → more yellow
-- Cooler light → more blue
+## White balance and color temperature
 
-There is no single “standard” white LED.
-- Candles are very warm, around **2000K** (yellow/orange).
-- Daylight at noon is cool, typically **5500–6500K**.
+Color temperature describes how warm or cool the light looks: lower values are warmer and more yellow; higher values are cooler and more blue. The right setting depends on the strip and the appearance you want.
 
-<img align="center" width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/Lighting-colour-temperature.jpg?raw=true">  
+<img width="700" alt="Warm and cool color temperatures" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/Lighting-colour-temperature.jpg?raw=true">
 
-`Luciferin` lets you **precisely correct the color temperature** by adjusting the **White Balance** in the settings.
+Adjust **White Balance** in Firefly's **Misc** settings, or the corresponding control in the web interface. Start with a white image and move the slider until the LEDs look neutral beside your screen.
 
-<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/whitebalance.png?raw=true">  
+The neutral setting disables the additional color temperature adjustment.
 
-> **Note:** If the slider is in the center, **color temperature adjustment is disabled**.
+## Adaptive Gamma correction
 
----
+<img width="800" alt="White balance controls" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/whitebalance.jpg?raw=true">
 
-## Gamma correction
+Gamma controls how captured brightness translates into LED brightness. In Firefly, a larger gamma value makes dark and mid tone colors darker; a smaller value makes them brighter.
 
-Gamma correction affects how shadows and highlights are displayed.
-- Powers larger than 1 → shadows become darker
-- Powers smaller than 1 → dark regions become lighter
+<img width="100" alt="Gamma curve" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/white_balance/gamma.jpg?raw=true">
 
-<img align="center" width="330" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/white_balance/gamma.jpg?raw=true">  
+**Adaptive gamma** varies that correction with the scene, helping dark content remain visible without using the same fixed curve for every image.
 
-You can read more about **Gamma Correction** [here](https://en.wikipedia.org/wiki/Gamma_correction).
+1. In **Misc**, choose a base **Gamma** value. The standard starting value is **2.2**.
+2. Open the menu button beside Gamma.
+3. Enable **automatic gamma**.
+4. Choose the adjustment level: **Low**, **Medium**, or **High**. Compare a dark scene and a bright one, then save.
 
----
+The corresponding gamma controls are also available in the web interface.
 
-## Conclusion
+<!-- Screenshot: base Gamma control and automatic-gamma dialog showing Low, Medium, and High. -->
 
-The values in the charts are just a **starting point** for your own adjustments.
-- The color of lighting is relative, so adjust according to your preference.
-- For further improvement in color accuracy, explore **Color Grading** (Hue, Saturation, and Lightness tuning) [here](https://github.com/sblantipodi/firefly_luciferin/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning)).
+For a fixed curve, disable automatic gamma and adjust the base value manually. For HDR color conversion, use the separate [HDR to SDR and LUT](https://github.com/sblantipodi/toremove/wiki/HDR-to-SDR-and-LUT) settings; gamma is not a replacement for tone mapping.
+
+For correcting specific colors, see [Color Grading](https://github.com/sblantipodi/toremove/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning)).

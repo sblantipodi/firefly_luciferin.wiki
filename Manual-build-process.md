@@ -1,38 +1,52 @@
-This guide is meant for developers who wants to customize or build **Firefly Luciferin** from sources.
+This guide is for developers building **Firefly Luciferin** from source. For a normal installation, use [Installers and binaries](https://github.com/sblantipodi/toremove/wiki/Installers-and-binaries).
 
-**Firefly Luciferin** uses `Java 14` Package API to create the Windows/Linux installer.
+## Requirements
 
-If you are running Windows 8 or Windows 10 you can use Desktop Duplication API (DDUPL), it's the fastest implementation yet, no lag, no stutter, very small usage of resources. DDUPL is accessed via JNA using the GStreamer bindings for Java.
-`GStreamer` is bundled with the installer thanks for the maven-compiler-plugin. 
+The current `pom.xml` targets **Java 25**. Use a matching JDK and Maven, plus Git. Native dependencies and packaging tools vary with the operating system and architecture.
 
-If you want to use your custom GStreamer SDK you need:
-- GStreamer core
-- GStreamer system plugins
-- GStreamer system plugins for capturing
-
-Wix Toolset binaries is in `/build_tools/wixtools` folder, add it to the path if you want to create the binaries under Windows using jpackage.
+The Maven profiles select platform specific desktop dependencies for Windows, Linux x86-64, and Linux ARM64. Build for the system on which the application will run.
 
 ## Build Firefly Luciferin from source
-- Simply git clone the project.
-- mvn clean
-- mvn package  
 
-Maven will create a `FireflyLuciferin-jar-with-dependencies.jar` that will be bundled with the installer.  
-Generated jar is executable.
+Clone the repository with its packaging submodules:
+
+```bash
+git clone --recurse-submodules https://github.com/sblantipodi/firefly_luciferin.git
+cd firefly_luciferin
+mvn clean package
+```
+
+For an existing checkout, initialize missing submodules before building:
+
+```bash
+git submodule update --init --recursive
+```
+
+The build produces the application artifacts under **target**, including `FireflyLuciferin-jar-with-dependencies.jar`. Running the assembled JAR also requires the appropriate native media libraries and JVM options; the packaged installer supplies a configured launcher.
 
 ## Create Firefly Luciferin binary installer for Windows/Linux
-To create the binary installer, simply run:
-#### For Windows
-`jpackage -i ./target --type exe --main-class org.dpsoftware.JavaFXStarter --main-jar FireflyLuciferin-jar-with-dependencies.jar --icon ./data/img/luciferin_logo.ico --win-menu --win-menu-group Ambilight --copyright "Davide Perini" --name "Firefly Luciferin"  --vendor DPsoftware --win-dir-chooser --win-shortcut --win-per-user-install --win-shortcut --win-shortcut-prompt --java-options "-XX:+UseZGC -Xms64m -Xmx1024m"`  
 
-#### For Linux
-`jpackage -i target --main-class org.dpsoftware.JavaFXStarter --main-jar FireflyLuciferin-jar-with-dependencies.jar --icon data/img/luciferin_logo.png --linux-shortcut --copyright "Davide Perini" --name FireflyLuciferin  --vendor DPsoftware --app-version "${{steps.get-id.outputs.id}}" --java-options "-XX:+UseZGC -Xms64m -Xmx1024m"`
+Firefly uses the JDK's **jpackage** tool. Installer creation includes more than wrapping a JAR:
 
-**Firefly Luciferin** has a [continuos integration pipeline](https://github.com/sblantipodi/firefly_luciferin/actions) that creates the Windows Linux installer on every Git Tag.  
-Another pipeline build the **Glow Worm Luciferin** firmware [here](https://github.com/sblantipodi/glow_worm_luciferin/actions).
+- Platform resources, icons, and native media dependencies.
+- JVM options for the Vector API and native access.
+- Windows WiX tooling or Linux DEB/RPM packaging tools.
+- Architecture specific dependencies and package naming.
+
+Use the commands and preparation steps from the workflow corresponding to your build rather than an older standalone jpackage command:
+
+- [Development build workflow](https://github.com/sblantipodi/firefly_luciferin/blob/master/.github/workflows/build.yml).
+- [Repository workflows](https://github.com/sblantipodi/firefly_luciferin/tree/master/.github/workflows) for release and architecture specific packaging.
+- [Maven configuration](https://github.com/sblantipodi/firefly_luciferin/blob/master/pom.xml) for compiler options and dependencies.
+
+Workflow variables such as the release version must be replaced with concrete local values. A step's historical label mentioning “Java 14 Package API” does not change the current Java 25 requirement.
 
 ## Building Glow Worm Luciferin firmware
 
-Glow Worm Luciferin firmware can be built with the [PlatformIO](https://platformio.org/) platform.
-- `pio pkg outdated`
-- `platformio run`
+Firmware is a separate project built with **PlatformIO**. Clone [Glow Worm Luciferin](https://github.com/sblantipodi/glow_worm_luciferin), select the environment for your board and firmware variant, and build from that repository:
+
+```bash
+pio run -e YOUR_ENVIRONMENT
+```
+
+Use its `platformio.ini` and firmware build workflows to identify the correct environment. A Firefly application build does not build or flash the controller firmware.

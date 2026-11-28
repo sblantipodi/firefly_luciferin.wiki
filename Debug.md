@@ -1,25 +1,54 @@
-`Firefly Luciferin` logs are stored in:  
-Windows: `~\Documents\FireflyLuciferin\logs`   
-Linux: `$XDG_CONFIG_HOME/FireflyLuciferin/logs`
+Logs help identify whether a problem comes from capture, the host, the network, or the controller.
 
-To enable debug mode, edit the configuration file located in the same folder as the log files.
+## Find configuration and logs
 
-At the bottom of the file, locate the following line:  
-`extendedLog: "INFO"`  
-and change it to:  
-`extendedLog: "DEBUG"`  
+| Installation | Configuration folder |
+| --- | --- |
+| Windows | `FireflyLuciferin` inside your Documents folder |
+| Native Linux | `$XDG_CONFIG_HOME/FireflyLuciferin`, normally `~/.config/FireflyLuciferin` |
+| Flatpak / Snap | The application's sandbox configuration folder |
 
-Then restart Firefly Luciferin.  
-The detailed logs will be available in the same logs folder.
+Windows Documents may be redirected, for example to OneDrive. Logs are in the **logs** subfolder; configuration files are in its **parent folder**, not inside logs.
 
-Supported log level are:
-* **TRACE**: The TRACE Level designates finer-grained informational events than the DEBUG.
-* **DEBUG**: The DEBUG Level designates fine-grained informational events that are most useful to debug an application. 
-* **INFO**: `The INFO level designates informational messages that highlight the progress of the application at coarse-grained level. (This is the DEFAULT log level)`
-* **WARN**: The WARN level designates potentially harmful situations.
-* **ERROR**: The ERROR level designates error events that might still allow the application to continue running.
-* **FATAL**: The FATAL level designates very severe error events that will presumably lead the application to abort.
-* **ALL**: The ALL has the lowest possible rank and is intended to turn on all logging.
-* **OFF**: The OFF has the highest possible rank and is intended to turn off logging
+The default configuration is `FireflyLuciferin.yaml`. Additional monitor instances use `FireflyLuciferin_2.yaml` and `FireflyLuciferin_3.yaml`; profiles have their own saved configuration.
 
-Alternatively, the log level specified in the configuration file can be overridden by setting the `LUCIFERIN_LOG_LEVEL` environment variable to one of the supported levels.
+## Enable debug logging
+
+1. Stop Firefly so it does not overwrite your manual edit.
+2. Back up the configuration file used by the affected instance/profile.
+3. Set:
+
+```yaml
+runtimeLogLevel: "DEBUG"
+```
+
+4. Restart Firefly and reproduce the problem.
+5. Read the resulting files in **logs**. Restore **INFO** when finished.
+
+Older configurations used `extendedLog`; current Firefly migrates that key to `runtimeLogLevel`.
+
+You can also override the configured level with the **LUCIFERIN_LOG_LEVEL** environment variable. For a native Linux launch:
+
+```bash
+LUCIFERIN_LOG_LEVEL=DEBUG /opt/fireflyluciferin/bin/FireflyLuciferin
+```
+
+| Level | Purpose |
+| --- | --- |
+| TRACE | Most detailed diagnostics. **Debug only, resource-intensive.** |
+| DEBUG | Detailed troubleshooting |
+| INFO | Normal operation; default |
+| WARN | Conditions that may need attention |
+| ERROR | Errors encountered during operation |
+| ALL | Enable all logging |
+| OFF | Disable logging |
+
+## What to check first
+
+- **Black or missing HDMI picture:** check the splitter/capture-card connections and the selected USB input. Use web live preview to inspect the incoming picture.
+- **Screen capture problems:** start with **AUTO**, then compare a compatible alternate backend. On Wayland, check the screen sharing prompt.
+- **Controller missing:** check its network or USB connection, selected output device, and [discovery/firewall settings](https://github.com/sblantipodi/toremove/wiki/Static-IP-and-auto-discovery).
+- **Web interface unavailable:** confirm Firefly is running, the Web / MCP server setting is enabled, and you are using the host's IP with port **8091**.
+- **Service startup problems:** use `journalctl --user -u luciferin.service` as well as the application logs.
+
+When requesting help, include the Firefly/Glow Worm versions, operating system, capture source and method, connection type, and relevant log excerpt. Remove passwords or broker credentials from configuration files before sharing them.

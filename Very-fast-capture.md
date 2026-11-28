@@ -1,25 +1,25 @@
 ## What is the Performance Impact on your System?
-Firefly Luciferin is a very optimized software and it has **nearly no impact on your system performance**.  
-By default Firefly Luciferin captures at 30FPS, if you want you can unlock the framerate.
 
-If you are using a slow microcontroller, capturing at a very high framerate will not help. If you right click the tray icon and then click `FPS`,
-you can see the output as shown in the image below. In that output you can see how fast the software is capturing the screen (producing)
-and how fast your microcontroller is able to process (consume) this data.
+Firefly is optimized to keep capture and color processing efficient. Hardware acceleration depends on the platform and capture source, with paths including **DirectX 12**, **OpenGL**, **NVIDIA CUDA**, **AMD/Intel video acceleration**, and **HIP**. Leave **Capture method** on **AUTO** to select a suitable backend.
+
+Actual load depends on resolution, capture quality, frame rate, LED layout, and hardware. Direct screen capture on your gaming PC avoids an additional capture card and host. For HDMI sources beside a TV, an ARM64 host such as Raspberry Pi can process the USB capture input.
+
+## Capture and controller frame rates
+
+The default capture target is **30 FPS**; smoothing presets may use a different capture rate and generate additional LED frames. Use **FPS** in the desktop tray or the available web diagnostics to compare capture, Firefly output, and controller consumption.
 
 <p align="center">
-  <img width="450" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/info_screen.png">
+  <img width="450" alt="Capture and controller frame-rate information" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/info_screen.png">
 </p>
 
-Increase `baud rate` accordingly to your microcontroller's serial speed, 500K is generally more than enough for 30FPS. Producers framerate should not exceed the consuming one, all data that is not consumed in time, is lost.
-Higher baud rate allows for higher framerates when driving LEDs using USB cable but it can cause flickering.
-Increasing baud rate is not required if driving LEDs via WiFi or via Ethernet.
+A higher capture target helps only if the host, connection, and controller can keep up. Frames that cannot be consumed in time may be dropped rather than building a queue of delayed lighting updates.
 
-Producer framerate should not exceed the consuming one, all data that is not consumed in time, is lost and may cause stuttering.   
-A good WiFi signal strength is required for wireless stream.
+- **USB serial:** use a baud rate supported by the controller and serial adapter.
+- **WiFi/Ethernet:** baud rate does not control the network stream. Keep the connection stable and check controller throughput.
+- **Large strips:** [grouping](https://github.com/sblantipodi/toremove/wiki/Group-LEDs) and [lossless compression](https://github.com/sblantipodi/toremove/wiki/Lossless-compression-and-overlay) reduce processing or transmitted data in different ways.
+- **Smoothing:** an independent output worker can generate LED updates between captured frames; this is separate from browser live preview.
 
-**Wireless stream using UDP stream is faster than USB cable and it is generally recommended when using the FULL firmware.**
-
-Please check what is the [best GPIO](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate) for your use case for increased performance.
+For controller wiring, see [Supported GPIO and Baud Rate](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate).
 
 ### ESP8266 performance.
 
@@ -74,20 +74,31 @@ These benchmarks can help you understand what is best for your use case.
 When the GPU is under heavy load, for example, when running a video game, using anti-lag technologies like `NVIDIA Reflex-Boost` or `AMD Anti-Lag` can help maximize Luciferin’s response.
 
 ## GPU hardware acceleration using Java Native Access
-Screen capturing is pretty slow and very CPU intensive in Windows systems (Linux is much more efficient in this regard),
-for this reason I wrapped the Windows GDI32 C class using [Java Native Access](https://github.com/java-native-access/jna) to access Windows hardware acceleration.
 
-This API captures and delivers captured frames in GPU memory.
+Windows desktop capture uses native Desktop Duplication backends, including **DX12 GPU** and **DX11 GPU**. GDI based capture is a separate compatibility path, not the same GPU capture API.
 
-If you are running Windows 8 or Windows 10/11 you can use `Desktop Duplication API (DDUPL)`, it's the fastest implementation yet, no lag,
-no stutter, very small usage of resources. DDUPL is accessed via [JNA](https://github.com/java-native-access/jna) using the [GStreamer bindings for Java](https://gstreamer.freedesktop.org/bindings/java.html).
+On Linux, available accelerated methods depend on X11/Wayland or USB capture and the installed drivers/media libraries. See [Linux support](https://github.com/sblantipodi/toremove/wiki/Linux-support#wayland-support-and-hardware-acceleration).
 
 ## CPU acceleration using AVX SIMD extensions
-Firefly Luciferin detects your CPU capabilities and uses the best ones available.
 
-<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/simd.png?raw=true">
+Firefly uses the Java Vector API to process several color values in parallel. On x86 this can use available AVX vector widths; on ARM64 it can use the host's available vector support. Keep **AUTO** selected unless troubleshooting a specific machine.
 
-`Advanced Vector Extensions` are `Single Instruction, Multiple Data` extensions to the x86 instruction set architecture for microprocessors from Intel and Advanced Micro Devices (AMD).  
-AVX 512 and AVX 256 offer great performance and resource optimization benefits.  
-The Info menu displays the current CPU latency. Lower values indicate better performance. This value can be influenced by your screen resolution, capture area dimensions, CPU/RAM overclocking, and AVX extensions available on the CPU.
-Auto settings is the recommended option.
+<img width="400" alt="SIMD processing settings" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/simd.png?raw=true">
+
+CPU processing time depends on capture dimensions, zones, memory, and vector support. It is one part of total lighting latency, not an end to end latency measurement.
+
+## SIMD Benchmark
+
+When SIMD processing is available, Firefly compares **FULL_VECTOR** and **DOUBLE_VECTOR** strategies on captured data and selects the faster strategy for the session. The vector width and number of pixels processed together depend on the host; there is no universal fixed pixel count.
+
+### Override
+
+For advanced diagnosis, these environment variable values override the benchmark:
+
+| Environment variable | Effect |
+| --- | --- |
+| `LUCIFERIN_SIMD_STRATEGY_OVERRIDE=FULL_VECTOR` | Force the full vector strategy |
+| `LUCIFERIN_SIMD_STRATEGY_OVERRIDE=DOUBLE_VECTOR` | Force the double vector strategy |
+| Not set | Use automatic strategy selection |
+
+<!-- Screenshot: current FPS/CPU information and AUTO capture selection. -->

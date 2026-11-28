@@ -1,12 +1,12 @@
-`Luciferin` supports various **LED effects**.
+Choose an effect in Firefly's **Misc** settings, web interface, or supported controller controls. Effects can follow captured video, react to audio, or run as standalone lighting.
 
 <img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/effects.jpg?raw=true">
 
 ### Bias Light
-Captures the screen to read colors and adjust LED backlights accordingly.
+Uses colors from **PC screen capture or an HDMI capture card** to make the LED lighting follow the picture. Firefly must be running on the capturing PC or Raspberry Pi.
 
 ### Music Mode
-There are **three music-driven effects**:
+There are **three music driven effects**:
 
 - **VU Meter:**  
   Displays audio signal levels with **green** for RMS and **red/yellow** for peaks.
@@ -17,13 +17,13 @@ There are **three music-driven effects**:
 - **Rainbow Music:**  
   Rainbow colors driven by the music.
 
-Other effects are **static** and do not require screen or audio capture.
+Standalone effects, such as solid colors or animated rainbow effects, do not require video or audio capture. Glow Worm's own web interface can control its standalone lighting with FULL firmware.
 
 <img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/misc_tab_color.jpg?raw=true">  
 
-`Luciferin` is designed with simplicity in mind—less is more.
+`Luciferin` is designed with simplicity in mind. Less is more.
 
-**No configuration is needed to activate audio mode. Simply select an audio effect to enjoy it.**
+Select an audio effect and check the selected audio input. Music effects react to audio available **on the host running Firefly**. With an HDMI source, do not assume its audio is available to Firefly simply because the video is captured; choose the appropriate recording/loopback source if your setup provides one.
 
 ---
 

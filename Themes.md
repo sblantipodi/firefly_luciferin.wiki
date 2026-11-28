@@ -1,4 +1,4 @@
-`Firefly Luciferin` supports multiple themes to match your preferred look and environment.
+Firefly's **dedicated desktop interface** offers multiple themes, including **Modern dark orange**. Select the appearance you prefer without changing your lighting configuration.
 
 You can change the theme directly from the **Mode** tab:
 
@@ -11,3 +11,9 @@ You can change the theme directly from the **Mode** tab:
 ### Dark Theme
 
 ![Dark theme](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dark_theme.png?raw=true)
+
+### Modern Theme
+
+![Modern theme](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/modern_theme.png?raw=true)
+
+

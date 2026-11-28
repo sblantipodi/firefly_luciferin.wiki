@@ -1,14 +1,28 @@
-**Installing a BETA is not recommended unless you are explicitly want to try a new feature.**
-_(You are not going to lose current config that remains stored in ~/Documents/FireflyLuciferin folder)_.
+Use a **BETA/development build** when you want to test an upcoming feature or help investigate a problem. Use stable releases for a setup you want to keep on the regular release channel.
 
-To install a new BETA you need to do the following:
-1) `Download the latest Firefly Luciferin BETA` from [here](https://github.com/sblantipodi/firefly_luciferin/actions/workflows/build.yml). _You need to be logged into GitHub._
-2) `Start Firefly Luciferin software` and enjoy the new BETA features.
-3) If a BETA firmware is available, Firefly Luciferin BETA will update all the connected devices automatically (full firmware only).
+## Before installing
 
-> BETA software and firmware will be automatically updated to the latest stable as soon as a new stable version is available.
-> Once the BETA switches to the stable version, Luciferin will continue to use the stable channel ignoring new BETAs.
+Back up your Firefly configuration folder, including profiles and custom `cube_lut` files. Installation normally keeps your configuration, but a development build can migrate settings.
 
-----
+Find the folder through [Debug](https://github.com/sblantipodi/toremove/wiki/Debug#find-configuration-and-logs). Check the build's notes for any required Glow Worm firmware update.
 
-If you want to manually update to a BETA firmware, you can install the new BETA Glow Worm Luciferin firmware using [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin). _To install the BETA firmware you need to select the "BETA Version" in the drop down menu on the web installer page instead of the default "Latest stable version"._
+## Install a development build
+
+1. Open the [Firefly build workflow](https://github.com/sblantipodi/firefly_luciferin/actions/workflows/build.yml) and select a successful run for the feature/branch you want to test. GitHub sign in is required to download its artifacts.
+2. Download the artifact matching your system: Windows, Linux x86-64, or Linux ARM64.
+3. Extract the artifact and install the package. Stop the running application or service first.
+4. Start Firefly and verify capture and controller connectivity.
+
+For Flatpak or Snap, follow the distribution's available channels rather than assuming a workflow artifact updates the store package.
+
+## Development firmware
+
+The [Glow Worm Web Installer](https://sblantipodi.github.io/glow_worm_luciferin) lets you select a BETA version when one is available.
+
+FULL firmware may also be updated through Firefly when the build selects that firmware channel and the controller supports automatic updates. LIGHT firmware is updated manually. See [Update management](https://github.com/sblantipodi/toremove/wiki/Luciferin-update-management).
+
+## Return to stable
+
+Install the current stable Firefly release and its compatible Glow Worm firmware. The updater can offer stable versions as they become available; this does not mean every future development build will be installed automatically.
+
+If older software cannot read settings migrated by a development build, restore your configuration backup with Firefly stopped.

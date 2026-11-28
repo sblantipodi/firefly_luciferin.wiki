@@ -1,36 +1,27 @@
-It may happen that your **Glow Worm Luciferin** device stops responding because your WiFi or MQTT password has changed and it can no longer connect to the network.
+If your Glow Worm controller goes offline after a WiFi or MQTT password change, first **update its connection settings**. A changed password does not normally require erasing or reinstalling firmware.
 
-If this happens, you can **reset your device and set a new password** using one of the following methods:
+### 1) Provision directly from Firefly Luciferin
 
----
+Connect the controller by USB and open **Network → Provisioning** in Firefly. Follow the [USB provisioning guide](https://github.com/sblantipodi/toremove/wiki/Remote-Access#provision-directly-from-firefly-luciferin) to update WiFi and MQTT settings.
 
-### 1) Using USB and Web Installer
+### 2) Using the ESP WiFi Access Point (no USB required)
 
-- Plug the ESP into your computer with a USB cable.
-- Reinstall the firmware using the  
-[![Web Installer](https://img.shields.io/website/https/sblantipodi.github.io/glow_worm_luciferin.svg?label=Web%20Installer&down_color=red&down_message=offline&up_color=4bc51d&up_message=online&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAD1BMVEUAAAD%2F%2F%2F%2F%2F%2F%2F%2F%2FVyL%2F%2F%2F8bK2t7AAAAA3RSTlMAARYXuUDOAAAAhklEQVR42u3WyQ2AMAwEQAz9lxxCCRCuONHse2XPy3JsS98EAAAAAAAAQDpAfLywAgAADAuoJ716dw4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAwgLcCAACQH%2FB3AAAAAAAAAPoDWovrxYdjBwAAmA7QerAKAADANICnD0sBAADIDjgAPijZuQgZskEAAAAASUVORK5CYII%3D)](https://sblantipodi.github.io/glow_worm_luciferin)
+FULL firmware provides a recovery path when the saved network cannot be reached:
 
----
+1. Power the controller on and let it attempt to reconnect.
+2. After repeated connection failures and the recovery delay, the LEDs turn **red**.
+3. Reboot during the recovery sequence to advance through **green**, **blue**, and finally **orange**.
+4. When orange appears, connect your phone or computer to the controller's WiFi access point.
+5. Open [http://192.168.4.1](http://192.168.4.1) and store the corrected settings.
 
-### 2) Provision directly from Firefly Luciferin
+The initial red state is followed by three recovery reboots; the colors are the useful indication of the current step. If normal connectivity returns, the recovery sequence is cleared.
 
-- Plug the ESP into your computer with a USB cable.
-- Provision the firmware directly from [**Firefly Luciferin**](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access#provision-directly-from-firefly-luciferin).
+<img width="450" alt="Controller connection settings" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/7_webinstaller.png?raw=true">
 
----
+See [Access Point configuration](https://github.com/sblantipodi/toremove/wiki/WiFi-and-MQTT-configuration-using-the-Luciferin-Access-Point) for the available settings.
 
-### 3) Using the ESP WiFi Access Point (no USB required)
+### 3) Using USB and Web Installer
 
-If your ESP is far from your PC and you cannot connect a USB cable:
+If provisioning or recovery does not resolve the problem, use the [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin) to reinstall the firmware matching your board.
 
-1. Power off the ESP device.
-2. Luciferin will attempt to connect to the old network using the old password for **3 minutes**.
-   - After 3 minutes, if the connection fails, the LEDs will **turn red for 3 minutes**.
-   - LEDs will stay on for 3 minutes, then turn off if no action is taken.
-3. Reboot the ESP **three times**. On each reboot, the LEDs will light up in a different color: **Red, Green, Blue, Orange**.
-4. When the LEDs turn **orange**, Luciferin will start a **WiFi access point**.
-5. Connect your PC or phone to the **Luciferin WiFi network**.
-6. Open a browser and navigate to: [http://192.168.4.1](http://192.168.4.1)
-7. You can now **reset your Luciferin device with new settings**.
-
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/web_installer/7_webinstaller.png?raw=true">
+Select an erase option only when you intend to clear saved settings. After erasing, configure the controller and its network connection again.

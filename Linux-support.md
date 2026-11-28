@@ -1,110 +1,136 @@
-**Firefly Luciferin** has a complete Linux support.  
-Install packages come in two flavours, **RPM** and **DEB**, but you can also get it sandboxed on Flathub and Snap Store.  
+Firefly Luciferin supports **x86-64 and ARM64 Linux**, including Raspberry Pi with a 64-bit operating system. It can capture a Linux desktop or video from a USB capture card connected to an HDMI source.
 
-Due to dependencies, using sandboxed versions like Flatpak or Snap is recommended on Linux.
+## Installation
 
-![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linux_ui.png?raw=true)
+Choose a native **DEB/RPM** package from [Firefly releases](https://github.com/sblantipodi/firefly_luciferin/releases), or install through [Flathub](https://flathub.org/apps/org.dpsoftware.FireflyLuciferin) or the [Snap Store](https://snapcraft.io/fireflyluciferin). Store packages bundle dependencies and can simplify setup.
 
-**Install via RPM:**
-```
-rpm -Uvh FireflyLuciferinLinux.rpm
-```
+For an x86-64 native package, run the appropriate command from the download directory:
 
-**Install via DEB:**
-```
-dpkg -i FireflyLuciferinLinux.deb
+```bash
+sudo dpkg -i FireflyLuciferinLinux.deb
 ```
 
-Once installed you can find the executable binary in:
-/opt/FireflyLuciferin/bin
+or:
 
-**Install via Flathub:**
+```bash
+sudo rpm -Uvh FireflyLuciferinLinux.rpm
+```
 
-<a href='https://flathub.org/apps/org.dpsoftware.FireflyLuciferin'><img width='196' alt='Download on Flathub' src='data/img/flathub-badge-en.svg'/></a>
+On ARM64, use the matching `FireflyLuciferinLinux_arm64.deb` or `FireflyLuciferinLinux_arm64.rpm` filename instead.
 
-**Install via Snap Store:**
+Native packages install the executable at:
 
-<a href='https://snapcraft.io/fireflyluciferin'><img width='196' alt='Download on Snap Store' src='data/img/snap-badge.svg'/></a>
+```text
+/opt/fireflyluciferin/bin/FireflyLuciferin
+```
 
-NOTE: Arch Linux [AUR package](https://aur.archlinux.org/packages/firefly-luciferin-git) is built from official sources but it's not an official supported package.
+This path does not apply to Flatpak or Snap installations. The Arch Linux [AUR package](https://aur.archlinux.org/packages/firefly-luciferin-git) is not officially supported.
 
----
+## Desktop or browser control
+
+Firefly automatically detects whether a desktop is available. With a desktop, you can use the **dedicated desktop interface** as well as the **web interface**. Without a desktop, use the web interface from another device.
+
+On the host, open `http://localhost:8091`. From your phone or another computer on the same network, use the host's IP address, for example `http://192.168.1.50:8091`. Browser control requires the **Web / MCP server** setting to remain enabled.
+
+![Firefly desktop interface on Linux](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linux_ui.png?raw=true)
+
+For a Raspberry Pi with limited RAM, using an operating system without a desktop leaves more resources available for capture. A desktop can offer additional customization options when memory permits. See [Remote Access](https://github.com/sblantipodi/toremove/wiki/Remote-Access) for browser controls.
+
+## Wayland support and Hardware Acceleration
+
+On Wayland, Firefly uses PipeWire and the desktop's screen sharing portal for desktop capture. **AUTO** selects the appropriate capture method; approve the screen sharing prompt if your desktop presents one.
+
+Hardware acceleration reduces the CPU work needed to prepare frames for the LEDs. The available paths depend on your capture source, GPU, drivers, and installed media libraries. A CPU fallback is available when an accelerated path cannot be used.
+
+<img width="450" alt="Linux capture backend selection" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linuxpipelines.png?raw=true">
+
+<!-- Replace with a current capture-method screenshot showing AUTO and the available GPU options. -->
+
+Start with **AUTO**. If you need to troubleshoot or compare performance, select one of the available methods manually. Options include **NVIDIA GPU**, **AMD/NVIDIA HIP GPU**, **AMD/INTEL GPU**, **OpenGL GPU**, and **CPU only**; the list changes with the selected source and desktop session.
+
+### NVIDIA CUDA optimizations
+
+The **NVIDIA GPU** methods use CUDA acceleration for supported capture paths, including X11 desktop capture, Wayland capture, and USB video.
+
+Use a compatible GPU and working NVIDIA drivers. Native installations may also need the CUDA runtime and suitable [GStreamer plugins](https://gstreamer.freedesktop.org/documentation/installing/on-linux.html?gi-language=c). The Flatpak package bundles CUDA libraries; compatible host drivers are still needed.
+
+### AMD and Intel optimizations
+
+The **AMD/INTEL GPU** methods accelerate supported Wayland and USB capture paths. Install the appropriate graphics drivers and video acceleration libraries for your distribution.
+
+Where supported, **AMD/NVIDIA HIP GPU** provides an additional acceleration path. Leave selection on **AUTO** unless you need to choose a specific backend.
+
+You may find it useful to install the following libraries:  
+`mesa-va-drivers intel-media-va-driver-non-free gstreamer1.0-vaapi gstreamer1.0-plugins-base gstreamer1.0-plugins-good`
+
+### OpenGL/Vulkan optimizations
+
+**OpenGL GPU** is another option for supported Wayland and USB capture sources. If GPU methods do not work on your system, try **CPU only**.
+
+You may find it useful to install the following libraries:  
+`mesa-va-drivers mesa-vulkan-drivers gstreamer1.0-vaapi vainfo`
 
 ## How to configure Luciferin autostart
 
-If you are a Gnome user, you can start `Luciferin` after login / boot with a few clicks. The simplest way to run programs on startup is to use
-the gnome-tweaks tool.
+For a desktop setup, configure Firefly to start **after login** using your desktop's startup applications settings. On GNOME versions that provide this feature in **GNOME Tweaks**:
 
-<img width="700" src="data/img/gnome-tweaks.png">
+1. Install GNOME Tweaks if needed. On Debian based systems:
 
-You can simply install it using apt with the following command:
-
-```
-~ » sudo apt install gnome-tweaks 
+```bash
+sudo apt install gnome-tweaks
 ```
 
-- Configure `Luciferin` and ensure to enable `Turn LED ON`
+<img width="700" alt="GNOME Tweaks" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gnome-tweaks.png?raw=true">
 
-<img width="400" src="data/img/autostart-capture.png">
+2. Configure Firefly and enable **Turn LED ON** if you want lighting to start with the application.
 
-- Start gnome-tweaks and navigate to `Startup Applications`
-- Click the large "+"-Button and search for `Firefly Luciferin`
+<img width="400" alt="Enable lighting on startup" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/autostart-capture.png?raw=true?raw=true">
 
-<img width="700" src="data/img/gnome-tweaks-autostart.png">
+3. Open **Startup Applications**, click **+**, select **Firefly Luciferin**, and add it.
 
-- Click add and close gnome-tweaks
+<img width="700" alt="Add Firefly to GNOME startup applications" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/gnome-tweaks-autostart.png?raw=true">
 
-On the next login / boot `Luciferin` will start automatically
+Firefly will start the next time you log in. Other desktops have their own startup application settings.
 
-<sub>(Thanks to @patrick-blom for this Wiki page)</sub>
+For HDMI capture on a host without a desktop, follow [Start Firefly as a user service](https://github.com/sblantipodi/toremove/wiki/Start-without-a-desktop-(systemd)). This configures startup without requiring a graphical login.
 
----
+<sub>Thanks to @patrick-blom for the original GNOME startup guide.</sub>
 
 ## Firewall
-If you are using the full firmware, Luciferin uses various ports for devices auto discovery.  
-If Firefly Luciferin does not find your Glow Worm device, you may need to open this ports on your Firewall:
-- 4210
-- 5001
-- 5002
-- 5003
 
----
+If controller discovery, streaming, or browser access does not work, check the host's firewall rules for the local network.
+
+| Port | Protocol | Purpose |
+| --- | --- | --- |
+| 4210 | UDP | Send LED colors to the controller |
+| 5001, 5002, 5003 | UDP | Device discovery and broadcasts |
+| 8091 | TCP | Firefly web interface |
+| 8092 | TCP | Live preview WebRTC signaling |
+| 50000–50010 | UDP | Live preview WebRTC video and ICE connectivity checks |
+
+For live preview access with UFW, allow the following incoming traffic on the PC running Firefly Luciferin. Replace `192.168.1.0/24` with your local subnet:
+
+```bash
+sudo ufw allow proto tcp from 192.168.1.0/24 to any port 8091:8092
+sudo ufw allow proto udp from 192.168.1.0/24 to any port 50000:50010
+```
+
+The fixed UDP range requires a Firefly build that includes this change. Earlier builds use dynamically assigned WebRTC ports.
+
+MQTT uses your broker's configured port and is only needed if you enable MQTT.
 
 ## Audio features
-Audio features require audio capture. Be sure to select the correct audio device for recording in your audio mixer.
 
----
-
-## Luciferin supports Wayland
-
-If you use Wayland you must use the `PIPEWIREXDG` capture method, not `XIMAGESRC`.
-
-<img align="center" width="450" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/linuxpipelines.jpg?raw=true">
-
----
-
-## NVIDIA CUDA
-
-If you are using an `NVIDIA GPU` you can use the CUDA-specific pipeline implemented in the `XIMAGESRC (NVIDIA)` and `PIPEWIREXDG (NVIDIA)` capture methods.  
-If you want to use NVIDIA CUDA you need to have a capable GPU and you need [additional libs from GStreamer](https://gstreamer.freedesktop.org/documentation/installing/on-linux.html?gi-language=c).
-
-You need to install the NVIDIA CUDA Toolkit before proceeding.
-
----
+Music effects require audio capture. Select the correct recording source in your system's audio mixer. To react to audio playing on the host, select a suitable playback monitor or loopback source rather than a microphone.
 
 ## Native Tray Icon
 
-Luciferin supports modern libraries for tray icons by creating a binding to them.  
-Most Linux distributions bundle `libayatana-appindicator3` or `libappindicator3` libraries.  
-If Luciferin detects either of these libraries, it automatically enables the tray icon feature.
+Firefly automatically uses `libayatana-appindicator3` or `libappindicator3` when available. Your desktop environment must also support application indicators for the tray icon to appear.
 
-![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/libayatana_appindicator.png?raw=true)
-
----
+![Firefly Linux tray integration](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/libayatana_appindicator.png?raw=true)
 
 ## Native Notifications
 
-Luciferin supports modern libraries for notifications by creating a binding to them.  
-If your distribution bundles `libnotify`, Luciferin automatically enables non intrusive notifications.
+When `libnotify` is available, Firefly uses the desktop's native notifications.
 
-![Linux UI](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/libnotify.png?raw=true)
+![Firefly Linux notifications](https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/libnotify.png?raw=true)

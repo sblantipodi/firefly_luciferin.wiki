@@ -1,8 +1,10 @@
+These settings adjust lighting comfort for **PC or HDMI capture**. Configure them in **Misc** in Firefly's dedicated desktop interface, or through its web interface when using a host without a desktop.
+
 ## Night Mode
 
 Luciferin offers several **eye care** features, starting with **Night Mode**, which can be enabled directly from the **Misc** tab.
 
-By setting a percentage above **0%**, Night Mode becomes active and gradually reduces brightness within the configured time interval, based on the selected percentage.
+Set a reduction percentage above **0%** and a start/end time. During that interval, Firefly reduces LED brightness by the chosen percentage; **0%** disables Night Mode.
 
 <img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/night_mode.jpg?raw=true">  
 
@@ -14,9 +16,9 @@ By clicking the **`☰`** button, you can access the **Eye Care** dialog, where 
 
 The Eye Care dialog provides the following features:
 
-- **Night light:** Uses warmer colors to reduce blue light exposure. Increasing the level blocks more blue light. The **Auto** option synchronizes with your operating system’s night light setting.
+- **Night light:** Uses warmer colors to reduce blue light exposure. Increasing the level blocks more blue light. The **Auto** option follows the host operating system's night light state where supported. For a Raspberry Pi without a desktop or a system without that integration, use an explicit setting instead.
 - **Luminosity threshold:** Prevents LEDs from turning completely off during black scenes, using a soft and gentle light instead.
-- **Peak brightness limit:** Limits peak brightness without affecting low-brightness scenes.
+- **Peak brightness limit:** Limits peak brightness without affecting low brightness scenes.
 - **Light Dependent Resistor (LDR):** Automatically adjusts LED brightness based on ambient light using an external sensor.  
   The following options require an LDR sensor:
   - **Room brightness:** Current brightness level detected by the LDR.
@@ -38,7 +40,7 @@ The **GL5516** LDR is a good choice for this purpose.
 
 ### Wiring
 
-If you are using the [Luciferin Official PCB](https://github.com/sblantipodi/firefly_luciferin/wiki/Ready-to-print-PCB), simply connect:
+If you are using the [Luciferin Official PCB](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB), simply connect:
 - the LDR to the **R5** silkscreen
 - the 10 kΩ resistor to the **R4** silkscreen
 
@@ -47,12 +49,13 @@ Once automatic brightness control is enabled, **manual brightness adjustment is 
 If your room is not particularly bright and you want to use the current ambient light as the maximum brightness reference, you can calibrate the LDR by clicking the **`✔`** button.  
 The current room brightness will then be used as the maximum reference level for LED brightness adjustment.
 
-> NOTE: If your microcontroller supports an ADC (Analog-to-Digital Converter) on the pin where you connect the LDR resistor, you will get very accurate readings, with up to 4096 distinct levels.
-> If the pin you use for the LDR does not support ADC, then you will only get two possible readings: high brightness or low brightness.
+> Connect the LDR circuit to an **ADC capable pin** supported by your board and configure that pin in Glow Worm. ADC resolution and usable pins vary by chip; a non ADC pin is not a suitable substitute for analog brightness measurement.
 
-Learn more about [how to change the GPIO in use for LDR](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+Learn more about [how to change the GPIO in use for LDR](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
 
 ---
 
 If you want to reduce eye strain even further, take a look at the  
-[Smoothing feature using Linear Interpolation with Frame Insertion](https://github.com/sblantipodi/firefly_luciferin/wiki/Smoothing-color-transitions).
+[Smoothing feature using Linear Interpolation with Frame Insertion](https://github.com/sblantipodi/toremove/wiki/Smoothing-color-transitions).
+
+<!-- Screenshot: current Eye Care controls in Firefly's web interface, including LDR status and calibration. -->

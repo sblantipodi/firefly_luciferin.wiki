@@ -2,9 +2,9 @@
 
 <img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/power_saving.jpg?raw=true">
 
-`Luciferin` can detect inactivity on the LED strip and automatically turn off the LEDs after a configurable number of minutes.  
-The **energy-saving feature** is also activated when the screensaver is on.  
-If this feature is enabled, LEDs will automatically turn off when you turn off the PC.
+Firefly can turn off the LEDs after the captured colors remain unchanged for a configurable time. Select the power saving timeout in **Misc** or the web interface.
+
+This also applies to HDMI capture: a paused picture or static source can trigger the timeout even if the TV is still on. Screensaver detection is a separate Windows desktop feature. A normal host shutdown can turn the LEDs off; abruptly removing host power is not the same as a clean shutdown.
 
 ---
 
@@ -32,16 +32,16 @@ Even with an integrated relay, you must configure the **relay GPIO** in Luciferi
 - Sends a **HIGH signal** to the GPIO a few milliseconds **before** the LEDs are turned on
 - Sends a **LOW signal** a few seconds **after** the LEDs are turned off
 
-Default relay GPIOs:
-- **ESP8266:** GPIO12
-- **ESP32:** GPIO12 and GPIO22
+Relay GPIOs depend on the chip, board, and any module wiring. Check [Supported GPIO and Baud Rate](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate) or your prebuilt board documentation before configuring the relay.
 
 > Note: Some devices, like certain **GLEDOPTO** models, require the GPIO signal to be **inverted**.  
 > You can enable this option in the GPIO settings.
 
-Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
 
 ---
 
-**⚠️ PLEASE DOUBLE-CHECK YOUR RELAY RATING BEFORE USING IT**
+**Check the relay rating before using it.**
 - DC rating is usually different from AC rating
+
+<!-- Screenshot: current power-saving timeout and controller relay settings. -->

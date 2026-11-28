@@ -1,5 +1,7 @@
 ## Official Printed Circuit Board for Luciferin
-#### Unlike other pre-built boards, the official PCB is **upgradable**!
+<a name="unlike-other-pre-built-boards-the-official-pcb-is-upgradable"></a>
+
+#### Unlike other prebuilt boards, the official PCB is **upgradable**!
 <p align="center">
   <a href="https://raw.githubusercontent.com/sblantipodi/glow_worm_luciferin/refs/heads/master/assets/CAD_schematics/luciferin_official_pcb/img/PCB_front.jpg">
     <img width="900" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/CAD_schematics/luciferin_official_pcb/img/PCB_front.jpg?raw=true">
@@ -7,23 +9,23 @@
   <em>(click the image to zoom)</em>
 </p>
 
-If you don't want to design your own PCB and you have a soldering iron, you might find **Luciferin's official PCB** interesting.  
+If you prefer assembling a controller to buying a prebuilt board, **Luciferin's official PCB** provides a ready to manufacture design. You need a soldering iron and the listed components; no PCB design work is required.
 
 ---
 
 ## How to Create Your Luciferin PCB
 
-> 1. Download the 👉 [GERBER file for the Luciferin Official PCB](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_official_pcb/Gerber_Luciferin_ESP8266_PCB_V1.1_final.zip)
+> 1. Download the [GERBER file for the Luciferin Official PCB](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_official_pcb/Gerber_Luciferin_ESP8266_PCB_V1.1_final.zip)
 
 2. Upload the GERBER file to your favorite PCB manufacturer.  
-   If you want to use **JLCPCB**, follow 👉 [this guide](https://jlcpcb.com/help/article/how-do-i-place-an-order).
+   If you want to use **JLCPCB**, follow [this guide](https://jlcpcb.com/help/article/how-do-i-place-an-order).
 
 3. Order all the required components.
 
 ## Bill of Materials (BOM)
 
 ### Main Board
-- **D1 Mini–format board with a ESP32 or ESP8266 chip**, for example.
+- **D1 Mini format board with a ESP32 or ESP8266 chip**, for example.
   - Lolin ESP32-S3 Mini
   - Lolin ESP32-C3 Mini
   - Lolin ESP32-S2 Mini
@@ -33,13 +35,13 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
   For new purchases, preference should be given to newer chips such as the ESP32-S3 or ESP32-C6/C5 families.
 
 ### Electronic Components
-- 74AHCT125N (logic level converter 3.3V → 5V) ⚠️ **Align the notch correctly before soldering**
+- 74AHCT125N (logic level converter 3.3V → 5V) **Align the notch correctly before soldering**
 - 1500 µF 16V capacitor
 - 100 nF capacitor
 - 3 × 330 Ω resistors (R1, R2, R3)
 - WS2812B 5V LED strip
 - Fuse holder (Keystone Electronics **3557-2**)
-- Full-size **ATO fuses**
+- Full size **ATO fuses**
     - WS2812B consumption: up to **0.060 A per LED**
     - Example: 100 LEDs → ~6 A, Recommended fuse: **7.5 A**
 - Header pins (2.54 mm)
@@ -49,12 +51,12 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 ### Optional (Auto Brightness)
 - LDR **GL5516** (R5)
 - 10 kΩ resistor (R4)  
-  👉 [Auto brightness documentation](https://github.com/sblantipodi/firefly_luciferin/wiki/Eye-care-and-night-mode#automatic-brightness-control-using-ldr)
+  [Auto brightness documentation](https://github.com/sblantipodi/toremove/wiki/Eye-care-and-night-mode#automatic-brightness-control-using-ldr)
 
 ## Assembly
 
 4. Solder all components following the PCB silkscreen.
-5. Enjoy 🎉
+5. Check the connections and configured GPIOs, install Glow Worm firmware, then follow [Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start).
 
 ---
 
@@ -80,10 +82,10 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 - Connect the LED strip power to the **second and third terminal blocks** (+ OUT −)
 - Connect the **data pin** of the LED strip to the **fourth or fifth terminal block**
     - Using the **ALL** position allows GPIO switching via jumper
-- Configure GPIOs: 👉 [documentation here](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)
-- Optional relay support: 👉 [documentation here](https://github.com/sblantipodi/firefly_luciferin/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip)
+- Configure GPIOs: [documentation here](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate)
+- Optional relay support: [documentation here](https://github.com/sblantipodi/toremove/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip)
 
-⚠️ **Do NOT place a jumper on USB pins if using a USB cable**. Add the jumper only when USB is not used.
+**Do NOT place a jumper on USB pins if using a USB cable**. Add the jumper only when USB is not used.
 
 ---
 
@@ -104,7 +106,7 @@ If you don't want to design your own PCB and you have a soldering iron, you migh
 
 ## PCB Upgradeability
 
-Luciferin PCBs are designed to be **future-proof and fully upgradable**.
+Luciferin PCBs are designed to be **future proof and fully upgradable**.
 
 If your original build uses an **ESP8266**, you can later upgrade to:
 - ESP32
@@ -113,8 +115,7 @@ If your original build uses an **ESP8266**, you can later upgrade to:
 - ESP32-S3
 - Other compatible boards in **D1 Mini format**
 
-✔️ No PCB redesign required  
-✔️ Just replace the microcontroller
+No PCB redesign is required for a compatible replacement. Match the wiring and GPIO configuration when replacing the microcontroller.
 
 ---
 
@@ -126,7 +127,7 @@ The Luciferin Official PCB requires a "D1 Mini format" board. With the new Lucif
   <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/pcb_noeth.jpg?raw=true">
 </p>
 
-> Download the 👉 [GERBER file for the Luciferin Module for the Official PCB](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_modules/standard/2.1/Gerber_PCB_Luciferin_Module_V2.1_final_PCB_Luciferin_Module_V2.1_final.zip)
+> Download the [GERBER file for the Luciferin Module for the Official PCB](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_modules/standard/2.1/Gerber_PCB_Luciferin_Module_V2.1_final_PCB_Luciferin_Module_V2.1_final.zip)
 
 If you prefer a board that is:
 - smaller than D1 Mini
@@ -160,7 +161,7 @@ Luciferin supports **both software and hardware configuration**.
 
 Using **Glow Worm Luciferin firmware**, GPIOs can be remapped to match your board layout.
 
-✔️ No PCB changes required
+No PCB changes are needed for supported GPIO remapping.
 
 ### Hardware (Power and Ground)
 
@@ -176,13 +177,13 @@ Board layout:
 - 3V3 → first pin (left)
 
 Solder bridges:
-- **L1 – 5V**
-- **L2 – GND**
-- **R1 – 3V3**
+- **L1: 5V**
+- **L2: GND**
+- **R1: 3V3**
 
 This adapts the module power routing to your board.
 
-The LDR hole (top-right of the PCB) is a flexible connection point for the LDR sensor's ADC pin.
+The LDR hole (top right of the PCB) is a flexible connection point for the LDR sensor's ADC pin.
 
 If you solder the solder joint → the LDR sensor is automatically connected to the default ADC pin (the one printed on the silkscreen). No extra wiring needed.
 If you leave the solder joint open → the default connection is broken, and you can run a wire from any ADC pin you prefer to that LDR hole. This lets you choose a different ADC pin than the default one.
@@ -195,7 +196,7 @@ If you leave the solder joint open → the default connection is broken, and you
   <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/pcb_eth.jpg?raw=true">
 </p>
 
-> Download the 👉 [GERBER file for the Luciferin Ethernet Module for the Official PCB](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_modules/ethernet/2.1/Gerber_PCB_Luciferin_Module_V2.1_ETH_final_PCB_Luciferin_Module_V2.1_ETH_final.zip)
+> Download the [GERBER file for the Luciferin Ethernet Module for the Official PCB](https://github.com/sblantipodi/glow_worm_luciferin/raw/master/assets/CAD_schematics/luciferin_modules/ethernet/2.1/Gerber_PCB_Luciferin_Module_V2.1_ETH_final_PCB_Luciferin_Module_V2.1_ETH_final.zip)
 
 The **Luciferin Ethernet Module** adds Ethernet support to the official PCB.
 
@@ -204,8 +205,12 @@ The **Luciferin Ethernet Module** adds Ethernet support to the official PCB.
 - ESP32 (or newer, ESP32-S3 is one of the best option for the ethernet module)
 - W5500 Lite Ethernet board
 
+<p align="center">
+  <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/module_eth.jpg?raw=true">
+</p>
+
 ### Configuration
-Enable Ethernet from the **Luciferin web interface** or from the **Network tab** and configure:
+Enable Ethernet in the **Glow Worm controller's web interface**, or through Firefly's supported network/device settings, and configure:
 - MISO
 - MOSI
 - SCLK
@@ -223,7 +228,7 @@ Enable Ethernet from the **Luciferin web interface** or from the **Network tab**
   <img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/luciferin_case_4_photos.png?raw=true">
 </p>
 
-- Supports Wi-Fi and USB installations
+- Supports WiFi and USB installations
 - Compatible with ESP8266 and Tiny Pico ESP32 upgrades
 
 ### Variants
@@ -236,12 +241,11 @@ Enable Ethernet from the **Luciferin web interface** or from the **Network tab**
 - Layer height: 0.2 mm
 - Supports: Yes
 
-Luciferin Case is Designed by  
-[@pbl0m (Patrick Blom)](https://github.com/patrick-blom)
+The original Luciferin Case was designed by [Patrick Blom (@pbl0m)](https://github.com/patrick-blom). Download the 3D printing files from [Thingiverse](https://www.thingiverse.com/thing:5220580) or [Thangs](https://thangs.com/pbl0m/Luciferin%2520Case-51051).
 
-Downloads:
-- Thingiverse: https://www.thingiverse.com/thing:5220580
-- Thangs: https://thangs.com/pbl0m/Luciferin%2520Case-51051
+### VESA 100 Mount
+
+A version designed for VESA 100 mounting, created by **VanyokIPivo**, is available on [Printables](https://www.printables.com/model/1899727-luciferin-case-vesa-100).
 
 ---
 
@@ -251,7 +255,7 @@ Join the community on Discord:
 [![Discord](https://img.shields.io/discord/747247942074892328.svg?label=LUCIFERIN&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/aXf9jeN)
 
 This PCB and kit are provided for **educational and hobby use only**.  
-They are **not certified** for commercial or safety-critical applications.
+They are **not certified** for commercial or safety critical applications.
 
 By manufacturing this PCB, you acknowledge that:
 - Assembly and usage are your responsibility

@@ -1,15 +1,37 @@
-If you don't want to use the [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin/),
-you can use the tool you prefer, in this example we will show how to flash the firmware via esptool.
+For a guided installation, use the [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin/). For manual flashing, these examples use **esptool 5.x** and its hyphenated command names.
 
-1) Install [Python](https://www.python.org/downloads/).
-2) Install esptool with this command: `pip install esptool`.
-3) Download [Glow Worm Luciferin firmware](https://github.com/sblantipodi/glow_worm_luciferin/releases).
-4) Install firmware with this two commands:  
-- `esptool --chip auto --port COM5 erase-flash` (this is optional, it erase your flash/settings)  
-- `esptool --chip auto --port COM5 --baud 115200 --before default_reset --after hard_reset write_flash -z --flash-mode dio --flash-freq 20m --flash-size detect 0x0 firmware_name_based_on_your_device.bin`
+## Prepare
 
+Install [Python](https://www.python.org/downloads/), then:
 
+```bash
+python -m pip install "esptool>=5,<6"
+```
 
+Download the matching [Glow Worm firmware](https://github.com/sblantipodi/glow_worm_luciferin/releases). Check the chip, board, FULL/LIGHT variant, and whether the binary is a **merged image** or an application image.
 
+Connect by USB and close applications using its serial port.
 
+## Flash
 
+For a **merged image documented for offset 0x0**, replace the port and filename:
+
+```text
+python -m esptool --chip auto --port COM5 --baud 115200 write-flash 0x0 firmware_merged.bin
+```
+
+On Linux, replace `COM5` with the actual port, such as `/dev/ttyUSB0`.
+
+For separate binaries or application only images, use the **offsets specified by that firmware release**. Do not assume every ESP32/ESP8266 image belongs at 0x0 or force one flash mode/frequency for all boards.
+
+## Optional erase
+
+Erasing clears firmware settings as well as flash contents:
+
+```text
+python -m esptool --chip auto --port COM5 erase-flash
+```
+
+Use it only when needed, then flash and reconfigure the controller.
+
+See Espressif's [basic commands](https://docs.espressif.com/projects/esptool/en/latest/esp32/esptool/basic-commands.html) and [v5 migration guide](https://docs.espressif.com/projects/esptool/en/latest/esp32/migration-guide.html) for command syntax.

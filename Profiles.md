@@ -1,4 +1,6 @@
-Add and remove profiles for fast switching between modes via the tray icon or the profile combo box.
+Profiles save different lighting setups so you can switch quickly: for example, separate settings for gaming, movies, or a different capture source. Manage and apply them from Firefly's web interface, or use the profile selector and tray menu when a desktop is available.
+
+<!-- Screenshot: profile selection, creation, and apply controls in the web interface. -->
 
 <img width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/profiles.jpg?raw=true">
 
@@ -28,3 +30,19 @@ You can configure the following triggers:
 - Monitor a running process (for example `steam.exe`) and apply the profile when it is detected
 - Monitor the active window and apply the profile when it enters fullscreen mode
 - Monitor CPU and GPU load and apply the profile when a specified threshold is exceeded
+
+### Starting a profile from the command line
+
+You can start Luciferin with a specific profile directly from the command line:
+
+```text
+FireflyLuciferin.exe 1 "profilename"
+```
+
+Where:
+
+* `FireflyLuciferin.exe` is the Luciferin executable
+* `1` is the instance number (1,2 or 3 for the three monitors)
+* `"profilename"` is the profile name
+
+Add `-h` at the end only if you want to force operation without the desktop interface. Normally Firefly detects desktop availability automatically; web control is available in either mode.

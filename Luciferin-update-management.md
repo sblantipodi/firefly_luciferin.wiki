@@ -1,55 +1,43 @@
-**Luciferin** is a suite composed of:
-- A PC software: **Firefly Luciferin**
-- A firmware: **Glow Worm Luciferin**
+Luciferin has two components to keep compatible: **Firefly**, running on your PC or Raspberry Pi, and **Glow Worm firmware**, running on each LED controller.
 
-You can find the **Devices** tab under the `Settings` menu.  
-From this screen, you can check the currently installed versions of both Firefly Luciferin and Glow Worm Luciferin.
+Check installed versions in Firefly's **Devices** tab. When upgrading Firefly, follow the release notes for the required controller firmware.
 
-<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/device_tab.jpg?raw=true">
+<img width="400" alt="Devices and installed versions" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/device_tab.jpg?raw=true">
 
 ### Automatic Updates
 
-As soon as Firefly Luciferin starts, it automatically checks for updates for:
-- The PC software
-- All connected Glow Worm Luciferin devices
+The **Check for updates** setting is in the **Mode** tab. When enabled, Firefly checks for new application and controller versions. You can also request a check through **Update** in the desktop tray menu.
 
-When updates are available, a **changelog** is shown highlighting new features and improvements.
+<img width="700" alt="Update changelog" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/update_changelog.jpg?raw=true">
 
-<img align="center" width="700" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/update_changelog.jpg?raw=true">
+With a desktop, Firefly displays the available update and guides you through the download and installation. Updates can stop capture and restart components.
 
-The download and update process is handled **automatically**.
+<img width="400" alt="Update download progress" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/downloading.jpg?raw=true">
 
-<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/downloading.jpg?raw=true">
+<!-- Screenshot: current Check for updates setting in Mode and update controls/status in the web interface. -->
 
-> **NOTE:**  
-> Updates can also be triggered manually via the tray icon using the `Update` menu.  
-> Automatic update checks can be disabled from the **Devices tab** in the `Settings` menu.
+## Application updates without a desktop
 
----
+Without a desktop, Firefly reports an available application update in its status/logs rather than launching a graphical installer. Install the new package using the same method you used originally, stopping the application or service first.
+
+For **Flatpak, Snap, or other package managed installations**, update through the package manager or store. Do not expect a native DEB/RPM installer to update a sandboxed application.
 
 ## Full Firmware Updates
 
-When Firefly Luciferin starts, it also searches for **firmware updates**.  
-If a new firmware version is available, Firefly Luciferin automatically updates **all connected devices**.
+Firefly can update compatible **FULL** controllers over the network, including multiple detected controllers in one update operation.
 
-If you have multiple Glow Worm Luciferin devices connected, **all of them are updated in a single operation**.
+<img width="400" alt="Firmware update available" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/new_version.jpg?raw=true">
 
-<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/new_version.jpg?raw=true">
+With a desktop, follow the firmware update dialog. Without a desktop, eligible controllers can be updated automatically when update checks are enabled. Controllers that are too old or do not support this update path require a manual update.
 
-The firmware update process:
-- Runs in the background
-- Supports **rollback** for error management
-- Notifies the user once the update is completed
+Capture is paused during the operation. Keep controllers powered and connected until the update completes.
 
-<img align="center" width="400" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/upgrade_success.jpg?raw=true">
+<img width="400" alt="Firmware update result" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/upgrade_success.jpg?raw=true">
 
----
+If an update fails, check the reported status and controller connectivity before retrying. Do not assume every board provides automatic rollback.
 
 ## Light Firmware Updates
 
-The **Light firmware** must be upgraded manually.
+Update **LIGHT** firmware manually through the [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin) or use the matching binary from [Glow Worm releases](https://github.com/sblantipodi/glow_worm_luciferin/releases) with the [esptool guide](https://github.com/sblantipodi/toremove/wiki/How-to-flash-Glow-Worm-Luciferin-firmware-via-esptool).
 
-You can:
-- Use the official web installer  
-[![Web Installer](https://img.shields.io/website/https/sblantipodi.github.io/glow_worm_luciferin.svg?label=Web%20Installer&down_color=red&down_message=offline&up_color=4bc51d&up_message=online&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAD1BMVEUAAAD%2F%2F%2F%2F%2F%2F%2F%2F%2FVyL%2F%2F%2F8bK2t7AAAAA3RSTlMAARYXuUDOAAAAhklEQVR42u3WyQ2AMAwEQAz9lxxCCRCuONHse2XPy3JsS98EAAAAAAAAQDpAfLywAgAADAuoJ716dw4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAwgLcCAACQH%2FB3AAAAAAAAAPoDWovrxYdjBwAAmA7QerAKAADANICnD0sBAADIDjgAPijZuQgZskEAAAAASUVORK5CYII%3D)](https://sblantipodi.github.io/glow_worm_luciferin)  
-- Or download the firmware from the [releases page](https://github.com/sblantipodi/glow_worm_luciferin/releases) and flash it using your favourite tool
+For development versions, see [How to install a BETA](https://github.com/sblantipodi/toremove/wiki/How-to-install-a-BETA).
