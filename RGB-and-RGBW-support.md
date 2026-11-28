@@ -41,7 +41,7 @@ Luciferin supports many color orders:
 - GWRB
 - WBRG
 
-Select **Color Order** in Firefly's **Devices** tab or web device settings. FULL controllers also expose it in the [Glow Worm web interface](https://github.com/sblantipodi/master/wiki/Remote-Access#luciferin-web-interface).
+Select **Color Order** in Firefly's **Devices** tab or web device settings. FULL controllers also expose it in the [Glow Worm web interface](https://github.com/sblantipodi/toremove/wiki/Remote-Access#luciferin-web-interface).
 
 If a red test appears green or blue, check color order first. RGB/RGBW mode controls the channels in use; color order determines which channel each transmitted value reaches.
 

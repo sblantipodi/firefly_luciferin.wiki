@@ -9,9 +9,9 @@ Luciferin has two parts, designed to work together:
 | **Firefly Luciferin** | A Windows or Linux PC, or a supported Linux ARM64 system such as Raspberry Pi | Captures the video, calculates the lighting colors, and sends them to your LED controller. |
 | **Glow Worm Luciferin** | A compatible microcontroller, such as an ESP32 | Receives those colors and drives the LED strip. |
 
-In either setup, Firefly sends colors to Glow Worm over **WiFi, Ethernet, or USB**, depending on your controller and firmware. You can also add [satellites](https://github.com/sblantipodi/master/wiki/Surround-lighting-with-satellites) to extend the lighting beyond the main strip.
+In either setup, Firefly sends colors to Glow Worm over **WiFi, Ethernet, or USB**, depending on your controller and firmware. You can also add [satellites](https://github.com/sblantipodi/toremove/wiki/Surround-lighting-with-satellites) to extend the lighting beyond the main strip.
 
-[![Luciferin connection overview: direct PC screen capture, HDMI capture through a splitter and USB card, and optional satellite lighting](https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/luciferin_schema.jpg)](https://github.com/sblantipodi/master/wiki/Quick-start)
+[![Luciferin connection overview: direct PC screen capture, HDMI capture through a splitter and USB card, and optional satellite lighting](https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/luciferin_schema.jpg)](https://github.com/sblantipodi/toremove/wiki/Quick-start)
 
 ## 1. Choose your capture mode
 
@@ -31,7 +31,7 @@ Firefly runs on your Windows or Linux PC and captures the selected monitor:
 
 **PC screen → Firefly → Glow Worm controller → LED strip**
 
-You do not need a capture card or an HDMI splitter. For multiple monitors, start with one screen, then follow the [multi monitor guide](https://github.com/sblantipodi/master/wiki/Multi-monitor-support).
+You do not need a capture card or an HDMI splitter. For multiple monitors, start with one screen, then follow the [multi monitor guide](https://github.com/sblantipodi/toremove/wiki/Multi-monitor-support).
 
 ### Option 2: capture an HDMI source
 
@@ -54,7 +54,7 @@ Each satellite uses its own Glow Worm controller and LEDs. Firefly sends colors 
 
 Configure them in Firefly's **Devices → Satellite Manager**, or through its web interface. Each satellite requires **FULL firmware** and **UDP network streaming**.
 
-See the [satellite setup guide](https://github.com/sblantipodi/master/wiki/Surround-lighting-with-satellites) for detailed instructions.
+See the [satellite setup guide](https://github.com/sblantipodi/toremove/wiki/Surround-lighting-with-satellites) for detailed instructions.
 
 ## 2. Gather the hardware
 
@@ -62,12 +62,12 @@ For either capture mode, you need:
 
 - **A host for Firefly:** your Windows/Linux PC, or a Raspberry Pi with a supported 64-bit Linux installation for HDMI capture.
 - **A compatible LED controller:** ESP8266 or ESP32, with ESP32-S3 or ESP32-C5 recommended for a new setup.
-- **An addressable LED strip:** SK6812 is recommended; see [RGB and RGBW support](https://github.com/sblantipodi/master/wiki/RGB-and-RGBW-support).
+- **An addressable LED strip:** SK6812 is recommended; see [RGB and RGBW support](https://github.com/sblantipodi/toremove/wiki/RGB-and-RGBW-support).
 - **A suitable power supply** for your strip and controller, plus the required wiring.
 
 For HDMI capture, also include the capture card, HDMI cables, and splitter described above.
 
-See [**compatible hardware**](https://github.com/sblantipodi/master/wiki/Compatible-Hardware) for controllers, strips, and power supplies. You can also use an [**official PCB**](https://github.com/sblantipodi/master/wiki/Ready-to-print-PCB) to simplify assembly or use a [prebuilt board](https://github.com/sblantipodi/master/wiki/Compatible-Hardware#prebuilt-boards-support).
+See [**compatible hardware**](https://github.com/sblantipodi/toremove/wiki/Compatible-Hardware) for controllers, strips, and power supplies. You can also use an [**official PCB**](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB) to simplify assembly or use a [prebuilt board](https://github.com/sblantipodi/toremove/wiki/Compatible-Hardware#prebuilt-boards-support).
 
 **MQTT and Home Assistant are optional.** You do not need either to get video synchronized lighting working.
 
@@ -83,17 +83,17 @@ Choose the firmware matching your board and the connection you want to use.
 | **FULL** | Requires WiFi or Ethernet; USB is optional | For network streaming, controller web access, satellites, and automatic firmware updates |
 | **LIGHT** | USB between the Firefly host and controller | For a basic setup without controller network features |
 
-For FULL firmware, configure the controller's WiFi or Ethernet connection. The [network setup guide](https://github.com/sblantipodi/master/wiki/Remote-Access) walks through installation and configuration with screenshots.
+For FULL firmware, configure the controller's WiFi or Ethernet connection. The [network setup guide](https://github.com/sblantipodi/toremove/wiki/Remote-Access) walks through installation and configuration with screenshots.
 
-Alternatively, download firmware from the [Glow Worm releases](https://github.com/sblantipodi/glow_worm_luciferin/releases) and [flash it with esptool](https://github.com/sblantipodi/master/wiki/How-to-flash-Glow-Worm-Luciferin-firmware-via-esptool).
+Alternatively, download firmware from the [Glow Worm releases](https://github.com/sblantipodi/glow_worm_luciferin/releases) and [flash it with esptool](https://github.com/sblantipodi/toremove/wiki/How-to-flash-Glow-Worm-Luciferin-firmware-via-esptool).
 
 ## 4. Connect and position the LED strip
 
-Below is a basic wiring diagram for connecting the ESP to the LED strip, useful if you want to build the LED controller yourself instead of using the [**official PCB**](https://github.com/sblantipodi/master/wiki/Ready-to-print-PCB) or a [**prebuilt board**](https://github.com/sblantipodi/master/wiki/Compatible-Hardware#prebuilt-boards-support).
+Below is a basic wiring diagram for connecting the ESP to the LED strip, useful if you want to build the LED controller yourself instead of using the [**official PCB**](https://github.com/sblantipodi/toremove/wiki/Ready-to-print-PCB) or a [**prebuilt board**](https://github.com/sblantipodi/toremove/wiki/Compatible-Hardware#prebuilt-boards-support).
 
 <img width="700" src="https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/ambilight_bb.png?raw=true">
 
-- Connect the strip's data input to the configured controller GPIO, and connect the grounds together. See [supported GPIO and baud rate](https://github.com/sblantipodi/master/wiki/Supported-GPIO-and-Baud-Rate).
+- Connect the strip's data input to the configured controller GPIO, and connect the grounds together. See [supported GPIO and baud rate](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate).
 - Match the power supply voltage to your hardware. The diagram illustrates a 5V setup; follow your board's power specifications.
 - If the controller will run without USB power, provide power through the appropriate input for that board.
 - Depending on your hardware, a capacitor, resistor, or logic level converter may be needed for a stable signal.
@@ -106,8 +106,8 @@ Note the number of LEDs along each edge, the strip direction, and the position o
 
 ## 5. Install Firefly on the capture host
 
-- **Windows:** use the [Firefly installer](https://github.com/sblantipodi/master/wiki/Installers-and-binaries).
-- **Linux or Raspberry Pi:** use the package matching your system and architecture; see [Linux support](https://github.com/sblantipodi/master/wiki/Linux-support).
+- **Windows:** use the [Firefly installer](https://github.com/sblantipodi/toremove/wiki/Installers-and-binaries).
+- **Linux or Raspberry Pi:** use the package matching your system and architecture; see [Linux support](https://github.com/sblantipodi/toremove/wiki/Linux-support).
 
 ### Using Firefly on Raspberry Pi
 
@@ -142,7 +142,7 @@ Open the **Devices** tab:
 - **FULL firmware:** Firefly discovers controllers on the network. Select the intended **Output device**, particularly if you have more than one.
 - **LIGHT firmware:** connect the controller to the Firefly host over USB and select its serial port.
 
-Baud rate and output device settings are now in the **Devices** tab. For network discovery, ensure the host and controller can communicate on your local network; see [auto discovery](https://github.com/sblantipodi/master/wiki/Static-IP-and-auto-discovery) if the device is missing.
+Baud rate and output device settings are now in the **Devices** tab. For network discovery, ensure the host and controller can communicate on your local network; see [auto discovery](https://github.com/sblantipodi/toremove/wiki/Static-IP-and-auto-discovery) if the device is missing.
 
 <!-- SCREENSHOT: Devices tab showing output device selection, serial connection settings, and detected controller. -->
 
@@ -150,7 +150,7 @@ Baud rate and output device settings are now in the **Devices** tab. For network
 
 Open the **LED** tab and set the LED counts for each edge, **Orientation**, and **First LED offset** to match your installation. Configure a **Bottom Gap** if your strip has a gap along the bottom edge.
 
-Save the configuration. With a desktop available, use **Test image** to check that each part of the image maps to the correct part of the strip; see the [Test Image guide](https://github.com/sblantipodi/master/wiki/Test-image-and-latency-test) for adjustments. Without a desktop, use web live preview to verify the capture input and check the LEDs while playing a familiar scene.
+Save the configuration. With a desktop available, use **Test image** to check that each part of the image maps to the correct part of the strip; see the [Test Image guide](https://github.com/sblantipodi/toremove/wiki/Test-image-and-latency-test) for adjustments. Without a desktop, use web live preview to verify the capture input and check the LEDs while playing a familiar scene.
 
 <!-- SCREENSHOT: LED tab with a simple four-sided layout and the Test image button. -->
 
@@ -165,7 +165,7 @@ If the result is incorrect, check these first:
 - **Wrong image or no captured image:** verify the selected monitor or USB capture card and its connections.
 - **Controller not found:** check the network connection for FULL firmware, or the USB connection and serial port for LIGHT firmware.
 - **Colors appear on the wrong edge:** check orientation, LED counts, and first LED offset with Test Image.
-- **Red, green, or blue are swapped:** check the controller's color order and strip type. See [RGB and RGBW support](https://github.com/sblantipodi/master/wiki/RGB-and-RGBW-support).
+- **Red, green, or blue are swapped:** check the controller's color order and strip type. See [RGB and RGBW support](https://github.com/sblantipodi/toremove/wiki/RGB-and-RGBW-support).
 
 ## Control Firefly from your phone
 
@@ -177,7 +177,7 @@ The dedicated **Firefly web interface** lets you configure and control the runni
 
 On the host itself, open `http://localhost:8091/` or choose **Web interface** from the tray menu.
 
-**Firefly and Glow Worm have separate web interfaces:** the address above controls Firefly on the PC or Raspberry Pi. The controller's own IP address opens the Glow Worm firmware interface. See [remote access](https://github.com/sblantipodi/master/wiki/Remote-Access) for controller configuration.
+**Firefly and Glow Worm have separate web interfaces:** the address above controls Firefly on the PC or Raspberry Pi. The controller's own IP address opens the Glow Worm firmware interface. See [remote access](https://github.com/sblantipodi/toremove/wiki/Remote-Access) for controller configuration.
 
 <!-- SCREENSHOT: Firefly web interface on a phone, showing lighting controls and settings. -->
 
@@ -192,6 +192,6 @@ Click the image to watch Luciferin in action.
 
 ## Need help?
 
-Visit the [Discord community](https://github.com/sblantipodi/master/wiki/Luciferin-Discord-server) or check [known issues](https://github.com/sblantipodi/master/wiki/Known-Issues).
+Visit the [Discord community](https://github.com/sblantipodi/toremove/wiki/Luciferin-Discord-server) or check [known issues](https://github.com/sblantipodi/toremove/wiki/Known-Issues).
 
 Curiosity: The name *Luciferin* comes from the light emitting compounds found in organisms such as fireflies and glow worms.

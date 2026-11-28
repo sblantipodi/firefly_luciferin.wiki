@@ -21,14 +21,14 @@ The Test Image also provides access to advanced calibration and diagnostic tools
 
 1. **Editing Color Grading (Hue, Saturation and Lightness tuning)**  
    Fine tune individual colors directly from the test image.
-   [Learn more](https://github.com/sblantipodi/master/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning))
+   [Learn more](https://github.com/sblantipodi/toremove/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning))
 
 2. **Latency Test**  
    This test displays colors in rapid succession to help you evaluate the latency between the image shown on your monitor and the color displayed on the LED strip.
 
     - Increasing the framerate helps reduce latency
     - The test can be run at **10 different speeds**
-    - Useful when selecting the right [**smoothing level**](https://github.com/sblantipodi/master/wiki/Smoothing-color-transitions) for your setup
+    - Useful when selecting the right [**smoothing level**](https://github.com/sblantipodi/toremove/wiki/Smoothing-color-transitions) for your setup
 
 ---
 
@@ -39,7 +39,7 @@ Using the Test Image, you can manually define **custom LED zones** in addition t
 Custom LED layouts are useful when:
 - Avoiding persistent on screen overlays (e.g., minimaps or HUD elements)
 - Creating specific capture areas
-- Assigning dedicated zones to [satellite devices](https://github.com/sblantipodi/master/wiki/Surround-lighting-with-satellites)
+- Assigning dedicated zones to [satellite devices](https://github.com/sblantipodi/toremove/wiki/Surround-lighting-with-satellites)
 
 [<img width="900" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/test_anim.gif?raw=true">](https://youtu.be/j7IV9rQr7J8)
 
@@ -62,7 +62,7 @@ Each profile can be automatically activated when a specific application or video
 - Click the + icon on an LED zone to duplicate it, and the square icon to resize it
 - Select all the LEDs you want to modify, resize them to your desired size, and then press SHIFT + TAB to space them automatically
 - Press TAB repeatedly on the selected zones to resize them while keeping the spacing
-- When creating a new LED zone, you can assign a [custom name that satellites can use as a zone identifier](https://github.com/sblantipodi/master/wiki/Surround-lighting-with-satellites)
+- When creating a new LED zone, you can assign a [custom name that satellites can use as a zone identifier](https://github.com/sblantipodi/toremove/wiki/Surround-lighting-with-satellites)
 - Click an LED number to toggle it on or off
 
 ## Live LED overlay
@@ -71,7 +71,7 @@ Start capture, then select **Overlay** in the Test Image calibration panel. The 
 
 <img alt="Live LED output and compression overlay" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/ovelay.jpg?raw=true">
 
-The overlay requires a desktop session. For background information, see [Lossless compression and overlay](https://github.com/sblantipodi/master/wiki/Lossless-compression-and-overlay).
+The overlay requires a desktop session. For background information, see [Lossless compression and overlay](https://github.com/sblantipodi/toremove/wiki/Lossless-compression-and-overlay).
 
 ## Live Preview
 

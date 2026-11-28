@@ -51,12 +51,12 @@ If you prefer assembling a controller to buying a prebuilt board, **Luciferin's 
 ### Optional (Auto Brightness)
 - LDR **GL5516** (R5)
 - 10 kΩ resistor (R4)  
-  [Auto brightness documentation](https://github.com/sblantipodi/master/wiki/Eye-care-and-night-mode#automatic-brightness-control-using-ldr)
+  [Auto brightness documentation](https://github.com/sblantipodi/toremove/wiki/Eye-care-and-night-mode#automatic-brightness-control-using-ldr)
 
 ## Assembly
 
 4. Solder all components following the PCB silkscreen.
-5. Check the connections and configured GPIOs, install Glow Worm firmware, then follow [Quick start](https://github.com/sblantipodi/master/wiki/Quick-start).
+5. Check the connections and configured GPIOs, install Glow Worm firmware, then follow [Quick start](https://github.com/sblantipodi/toremove/wiki/Quick-start).
 
 ---
 
@@ -82,8 +82,8 @@ If you prefer assembling a controller to buying a prebuilt board, **Luciferin's 
 - Connect the LED strip power to the **second and third terminal blocks** (+ OUT −)
 - Connect the **data pin** of the LED strip to the **fourth or fifth terminal block**
     - Using the **ALL** position allows GPIO switching via jumper
-- Configure GPIOs: [documentation here](https://github.com/sblantipodi/master/wiki/Supported-GPIO-and-Baud-Rate)
-- Optional relay support: [documentation here](https://github.com/sblantipodi/master/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip)
+- Configure GPIOs: [documentation here](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate)
+- Optional relay support: [documentation here](https://github.com/sblantipodi/toremove/wiki/Power-saving-features#add-a-relay-to-cut-power-to-the-led-strip)
 
 **Do NOT place a jumper on USB pins if using a USB cable**. Add the jumper only when USB is not used.
 

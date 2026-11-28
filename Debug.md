@@ -47,7 +47,7 @@ LUCIFERIN_LOG_LEVEL=DEBUG /opt/fireflyluciferin/bin/FireflyLuciferin
 
 - **Black or missing HDMI picture:** check the splitter/capture-card connections and the selected USB input. Use web live preview to inspect the incoming picture.
 - **Screen capture problems:** start with **AUTO**, then compare a compatible alternate backend. On Wayland, check the screen sharing prompt.
-- **Controller missing:** check its network or USB connection, selected output device, and [discovery/firewall settings](https://github.com/sblantipodi/master/wiki/Static-IP-and-auto-discovery).
+- **Controller missing:** check its network or USB connection, selected output device, and [discovery/firewall settings](https://github.com/sblantipodi/toremove/wiki/Static-IP-and-auto-discovery).
 - **Web interface unavailable:** confirm Firefly is running, the Web / MCP server setting is enabled, and you are using the host's IP with port **8091**.
 - **Service startup problems:** use `journalctl --user -u luciferin.service` as well as the application logs.
 

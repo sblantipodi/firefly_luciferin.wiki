@@ -38,6 +38,6 @@ If an update fails, check the reported status and controller connectivity before
 
 ## Light Firmware Updates
 
-Update **LIGHT** firmware manually through the [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin) or use the matching binary from [Glow Worm releases](https://github.com/sblantipodi/glow_worm_luciferin/releases) with the [esptool guide](https://github.com/sblantipodi/master/wiki/How-to-flash-Glow-Worm-Luciferin-firmware-via-esptool).
+Update **LIGHT** firmware manually through the [Web Installer](https://sblantipodi.github.io/glow_worm_luciferin) or use the matching binary from [Glow Worm releases](https://github.com/sblantipodi/glow_worm_luciferin/releases) with the [esptool guide](https://github.com/sblantipodi/toremove/wiki/How-to-flash-Glow-Worm-Luciferin-firmware-via-esptool).
 
-For development versions, see [How to install a BETA](https://github.com/sblantipodi/master/wiki/How-to-install-a-BETA).
+For development versions, see [How to install a BETA](https://github.com/sblantipodi/toremove/wiki/How-to-install-a-BETA).

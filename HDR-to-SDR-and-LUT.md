@@ -46,4 +46,4 @@ You can also add LUTs manually. Locate Firefly’s configuration folder and copy
 | **White balance** | Make the lighting warmer or cooler |
 | **Color grading** | Correct individual color ranges |
 
-Change one setting at a time so you can see its effect. See [White balance and gamma](https://github.com/sblantipodi/master/wiki/Color-Temperature-and-White-Balance) and [Color grading](https://github.com/sblantipodi/master/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning)).
+Change one setting at a time so you can see its effect. See [White balance and gamma](https://github.com/sblantipodi/toremove/wiki/Color-Temperature-and-White-Balance) and [Color grading](https://github.com/sblantipodi/toremove/wiki/Color-Grading-(Hue-Saturation-and-Lightness-tuning)).

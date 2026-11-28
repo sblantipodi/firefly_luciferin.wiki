@@ -32,12 +32,12 @@ Even with an integrated relay, you must configure the **relay GPIO** in Luciferi
 - Sends a **HIGH signal** to the GPIO a few milliseconds **before** the LEDs are turned on
 - Sends a **LOW signal** a few seconds **after** the LEDs are turned off
 
-Relay GPIOs depend on the chip, board, and any module wiring. Check [Supported GPIO and Baud Rate](https://github.com/sblantipodi/master/wiki/Supported-GPIO-and-Baud-Rate) or your prebuilt board documentation before configuring the relay.
+Relay GPIOs depend on the chip, board, and any module wiring. Check [Supported GPIO and Baud Rate](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate) or your prebuilt board documentation before configuring the relay.
 
 > Note: Some devices, like certain **GLEDOPTO** models, require the GPIO signal to be **inverted**.  
 > You can enable this option in the GPIO settings.
 
-Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/master/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
+Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/toremove/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
 
 ---
 
