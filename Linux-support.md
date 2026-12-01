@@ -1,30 +1,14 @@
 Firefly Luciferin supports **x86-64 and ARM64 Linux**, including Raspberry Pi with a 64-bit operating system. It can capture a Linux desktop or video from a USB capture card connected to an HDMI source.
 
-## Installation
+## Choose an installation method
 
-Choose a native **DEB/RPM** package from [Firefly releases](https://github.com/sblantipodi/firefly_luciferin/releases), or install through [Flathub](https://flathub.org/apps/org.dpsoftware.FireflyLuciferin) or the [Snap Store](https://snapcraft.io/fireflyluciferin). Store packages bundle dependencies and can simplify setup.
+Choose the package that fits your Linux distribution and CPU architecture. Prefer Flatpak or Snap when available for your architecture. Both run Firefly in a sandbox and provide many of the libraries it needs through the package and its runtime. This reduces installation and startup errors caused by missing libraries or incompatible versions on the host.
 
-For an x86-64 native package, run the appropriate command from the download directory:
+<a href="https://flathub.org/apps/org.dpsoftware.FireflyLuciferin"><img width="150" alt="Download on Flathub" src="data/img/flathub-badge-en.svg"></a>   <a href="https://snapcraft.io/fireflyluciferin"><img width="150" alt="Download on Snap Store" src="data/img/snap-badge.svg"></a>
 
-```bash
-sudo dpkg -i FireflyLuciferinLinux.deb
-```
+Use a [native DEB or RPM package](https://github.com/sblantipodi/firefly_luciferin/releases) if you prefer to install Firefly through your distribution's package manager. Your distribution supplies the system dependencies for these packages.
 
-or:
-
-```bash
-sudo rpm -Uvh FireflyLuciferinLinux.rpm
-```
-
-On ARM64, use the matching `FireflyLuciferinLinux_arm64.deb` or `FireflyLuciferinLinux_arm64.rpm` filename instead.
-
-Native packages install the executable at:
-
-```text
-/opt/fireflyluciferin/bin/FireflyLuciferin
-```
-
-This path does not apply to Flatpak or Snap installations. The Arch Linux [AUR package](https://aur.archlinux.org/packages/firefly-luciferin-git) is not officially supported.
+The Arch Linux [AUR package](https://aur.archlinux.org/packages/firefly-luciferin-git) is built from the official sources but is not an officially supported package.
 
 ## Desktop or browser control
 

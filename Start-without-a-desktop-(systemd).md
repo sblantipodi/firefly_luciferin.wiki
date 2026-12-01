@@ -1,32 +1,57 @@
-Run Firefly as a **user service** when you want HDMI capture to start on a Linux host without logging into a desktop. This suits a Raspberry Pi beside the TV, controlled through Firefly's web interface.
-
+Run Firefly as a **user service** when you want HDMI capture to start on a Linux host without logging into a desktop. This suits a Raspberry Pi beside the TV, controlled through Firefly's web interface.  
 For PC screen capture, use [desktop autostart](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support#how-to-configure-luciferin-autostart) instead: capturing a desktop requires an active graphical session.
 
-## Prepare the setup
+## Choose an installation method
 
-Install Firefly and verify that capture works before enabling the service. Enable **Turn LED ON** if capture should start with Firefly, and keep **Web / MCP server** enabled.
+Choose the package that fits your Linux distribution and CPU architecture. Prefer Flatpak or Snap when available for your architecture. Both run Firefly in a sandbox and provide many of the libraries it needs through the package and its runtime. This reduces installation and startup errors caused by missing libraries or incompatible versions on the host.
 
-Run the following commands as the user who will own the configuration. Avoid starting a second Firefly instance manually while the service is running.
+<a href="https://flathub.org/apps/org.dpsoftware.FireflyLuciferin"><img width="150" alt="Download on Flathub" src="data/img/flathub-badge-en.svg"></a>   <a href="https://snapcraft.io/fireflyluciferin"><img width="150" alt="Download on Snap Store" src="data/img/snap-badge.svg"></a>
 
-## First launch in headless mode
+Use a [native DEB or RPM package](https://github.com/sblantipodi/firefly_luciferin/releases) if you prefer to install Firefly through your distribution's package manager. Your distribution supplies the system dependencies for these packages.
 
-Start Firefly once using the command for your installation:
+The Arch Linux [AUR package](https://aur.archlinux.org/packages/firefly-luciferin-git) is built from the official sources but is not an officially supported package.
 
-**Native DEB/RPM installation:**
+## Install and first launch in headless mode
+
+**Native DEB/RPM installation method**
+
+Download the package for your architecture from [GitHub Releases](https://github.com/sblantipodi/firefly_luciferin/releases). Run the matching command from the download directory.
 
 ```bash
+# Debian, Ubuntu and similar
+sudo apt install ./FireflyLuciferinLinux.deb
+```
+```bash
+# Fedora and similar
+sudo dnf install ./FireflyLuciferinLinux.rpm
+```
+
+On ARM64 or Raspberry Pi, use `FireflyLuciferinLinux_arm64.deb` or `FireflyLuciferinLinux_arm64.rpm`.
+
+```bash
+# Once installed via DEB/RPM, start Firefly Luciferin
 /opt/fireflyluciferin/bin/FireflyLuciferin
 ```
 
-**Flatpak:**
-
+**Flatpak installation method**
 ```bash
+# Install via Flatpak instllation method
+flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo;
+flatpak install --user flathub org.dpsoftware.FireflyLuciferin;
+```
+```bash
+# Once installed via Flatpak, start Firefly Luciferin
 flatpak run org.dpsoftware.FireflyLuciferin
 ```
 
-**Snap:**
+**Snap installation method**
 
 ```bash
+# Install via Snap instllation method
+sudo snap install fireflyluciferin
+```
+```bash
+# Once installed via Snap, start Firefly Luciferin
 snap run fireflyluciferin
 ```
 
@@ -98,4 +123,3 @@ If no other user services need to run without login, you can also disable linger
 sudo loginctl disable-linger "$USER"
 ```
 
-See the [systemd loginctl documentation](https://www.freedesktop.org/software/systemd/man/latest/loginctl.html) for the behavior of lingering.
