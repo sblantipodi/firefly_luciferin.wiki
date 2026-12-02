@@ -38,6 +38,9 @@ The **NVIDIA GPU** methods use CUDA acceleration for supported capture paths, in
 
 Use a compatible GPU and working NVIDIA drivers. Native installations may also need the CUDA runtime and suitable [GStreamer plugins](https://gstreamer.freedesktop.org/documentation/installing/on-linux.html?gi-language=c). The Flatpak package bundles CUDA libraries; compatible host drivers are still needed.
 
+You may find useful to install the following libraries:  
+`cuda-nvrtc-dev-13-3`
+
 ### AMD and Intel optimizations
 
 The **AMD/INTEL GPU** methods accelerate supported Wayland and USB capture paths. Install the appropriate graphics drivers and video acceleration libraries for your distribution.
