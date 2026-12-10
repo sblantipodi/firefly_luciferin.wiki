@@ -116,11 +116,11 @@ Choose a power supply matching the strip voltage and its maximum intended load. 
 
 ## Prebuilt boards support
 
-Luciferin supports prebuilt boards such as [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/), [QuinLED dig2go](https://quinled.info/quinled-dig2go/), and [Gledopto](https://gledopto.com/).
+Luciferin supports prebuilt boards such as [Gledopto](https://gledopto.com/) and [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/), [QuinLED dig2go](https://quinled.info/quinled-dig2go/).
 
-| [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/) | [QuinLED dig2go](https://quinled.info/quinled-dig2go/) | [GLEDOPTO](https://gledopto.com/) |
+| [GLEDOPTO](https://gledopto.com/) | [QuinLED-Dig-Uno](https://quinled.info/pre-assembled-quinled-dig-uno/) | [QuinLED dig2go](https://quinled.info/quinled-dig2go/) |
 |--------------------------------------------------------------------------|--------------------------------------------------------|----------------------------------|
-| [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">](https://quinled.info/pre-assembled-quinled-dig-uno/) | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dig2go.jpg?raw=true">](https://quinled.info/quinled-dig2go/) | [<img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/gledopto.png">](https://gledopto.com) |
+| [<img width="400" src="https://raw.githubusercontent.com/sblantipodi/firefly_luciferin/master/data/img/gledopto.png">](https://gledopto.com) | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/quinled.png?raw=true">](https://quinled.info/pre-assembled-quinled-dig-uno/) | [<img width="500" src="https://github.com/sblantipodi/firefly_luciferin/blob/master/data/img/dig2go.jpg?raw=true">](https://quinled.info/quinled-dig2go/) |
 
 - **GPIO notes:** DigUno and dig2Go use **GPIO16** by default. Learn more about [how to change the GPIO in use](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate#how-to-change-the-gpio-in-use).
 - Dig2go is limited to 5V / 3A; brightness may be limited with many LEDs.
