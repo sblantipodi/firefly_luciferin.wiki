@@ -1,6 +1,8 @@
 Run Firefly as a **user service** when you want HDMI capture to start on a Linux host without logging into a desktop. This suits a Raspberry Pi beside the TV, controlled through Firefly's web interface.  
 For PC screen capture, use [desktop autostart](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support#how-to-configure-luciferin-autostart) instead: capturing a desktop requires an active graphical session.
 
+> NOTE: Headless mode requires FULL firmware.
+
 ## Choose an installation method
 
 Choose the package that fits your Linux distribution and CPU architecture. Prefer Flatpak or Snap when available for your architecture. Both run Firefly in a sandbox and provide many of the libraries it needs through the package and its runtime. This reduces installation and startup errors caused by missing libraries or incompatible versions on the host.
